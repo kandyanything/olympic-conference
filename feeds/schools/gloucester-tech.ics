@@ -2906,6 +2906,15 @@ SUMMARY:Gloucester Twp. Tech vs Collingswood High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Volleyball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105863680@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T154500
+DTEND;TZID=America/New_York:20270505T174500
+SUMMARY:Gloucester Twp. Tech vs Pennsauken High School (Junior Varsity Bo
+ ys Boys Volleyball)
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102439614@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270505T154500
@@ -2913,5 +2922,32 @@ DTEND;TZID=America/New_York:20270505T174500
 SUMMARY:Gloucester Twp. Tech at Burlington County Institute of Technology
   Medford (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105863678@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T170000
+DTEND;TZID=America/New_York:20270505T190000
+SUMMARY:Gloucester Twp. Tech vs Pennsauken High School (Varsity Boys Boys
+  Volleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105863891@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270507T154500
+DTEND;TZID=America/New_York:20270507T174500
+SUMMARY:Gloucester Twp. Tech at Cinnaminson High School (Junior Varsity B
+ oys Boys Volleyball)
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105863897@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270507T170000
+DTEND;TZID=America/New_York:20270507T190000
+SUMMARY:Gloucester Twp. Tech at Cinnaminson High School (Varsity Boys Boy
+ s Volleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Away - 5:00 PM
 END:VEVENT
 END:VCALENDAR
