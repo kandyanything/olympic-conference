@@ -2112,11 +2112,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104014525@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;TZID=America/New_York:20261212T140000
+DTEND;TZID=America/New_York:20261212T160000
 SUMMARY:Bishop Eustace Prep vs Conwell-Egan Catholic HS (Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105437452@conference
@@ -2215,6 +2215,15 @@ SUMMARY:Bishop Eustace Prep vs Camden (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105895562@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T103000
+DTEND;TZID=America/New_York:20261226T123000
+SUMMARY:Bishop Eustace Prep vs BCIT-Westampton (Freshman Boys Boys Basket
+ ball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105716899@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261226T123000
@@ -2229,6 +2238,24 @@ DTSTART;TZID=America/New_York:20261226T123000
 DTEND;TZID=America/New_York:20261226T143000
 SUMMARY:Bishop Eustace Prep at TBD (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105895714@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T103000
+DTEND;TZID=America/New_York:20261227T123000
+SUMMARY:Bishop Eustace Prep at Timber Creek High School (Freshman Boys Bo
+ ys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105896054@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T140000
+SUMMARY:Bishop Eustace Prep vs Timber Creek High School (Junior Varsity B
+ oys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104757662@conference
@@ -2270,6 +2297,15 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Bishop Eustace Prep at TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105895799@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T123000
+SUMMARY:Bishop Eustace Prep vs Gloucester Catholic (Junior Varsity Boys B
+ oys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101426349@conference

@@ -50,6 +50,14 @@ SUMMARY:Eastern Regional at Egg Harbor Township High School (Freshman Boy
 DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105894742@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270317T154500
+DTEND;TZID=America/New_York:20270317T174500
+SUMMARY:Eastern Regional vs Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104023783@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270320T100000
@@ -78,11 +86,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104513162@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270322T154500
-DTEND;TZID=America/New_York:20270322T174500
+DTSTART;TZID=America/New_York:20270322T160000
+DTEND;TZID=America/New_York:20270322T180000
 SUMMARY:Eastern Regional at Clearview Regional High School (Varsity Boys 
  Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away - 3:45 PM
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102543423@conference
@@ -441,6 +449,23 @@ DTSTART;TZID=America/New_York:20270506T154500
 DTEND;TZID=America/New_York:20270506T174500
 SUMMARY:Eastern Regional vs Shawnee (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894791@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:Eastern Regional at Sterling High School (Junior Varsity Boys Bas
+ eball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894789@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:Eastern Regional at Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101570347@conference

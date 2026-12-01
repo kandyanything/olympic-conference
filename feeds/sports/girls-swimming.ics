@@ -41,14 +41,6 @@ SUMMARY:Moorestown vs Rancocas Valley Regional High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105359839@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261201T191500
-DTEND;TZID=America/New_York:20261201T211500
-SUMMARY:Camden Catholic vs Seneca (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105426705@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261201T193000
@@ -132,6 +124,14 @@ DTSTART;TZID=America/New_York:20261211T173000
 DTEND;TZID=America/New_York:20261211T193000
 SUMMARY:Cherry Hill East vs Lenape (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105359839@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T191500
+DTEND;TZID=America/New_York:20261211T211500
+SUMMARY:Camden Catholic vs Seneca (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105428317@conference
@@ -351,6 +351,14 @@ DTEND;TZID=America/New_York:20270112T211500
 SUMMARY:Camden Catholic at Haddon Township High School (Varsity Girls Gir
  ls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105886969@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T193000
+DTEND;TZID=America/New_York:20270112T213000
+SUMMARY:Cherokee at Moorestown (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102802557@conference

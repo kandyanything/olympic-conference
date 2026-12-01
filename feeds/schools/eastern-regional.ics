@@ -4417,6 +4417,14 @@ SUMMARY:Cherokee at Eastern Regional (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102541009@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T154500
+DTEND;TZID=America/New_York:20270112T174500
+SUMMARY:Cherokee at Eastern Regional (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104928395@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T161500
@@ -4424,14 +4432,6 @@ DTEND;TZID=America/New_York:20270112T181500
 SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Girls Girls Basketba
  ll)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102541009@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T171500
-DTEND;TZID=America/New_York:20270112T191500
-SUMMARY:Cherokee at Eastern Regional (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102541003@conference
@@ -5073,6 +5073,14 @@ DTEND;TZID=America/New_York:20270127T200000
 SUMMARY:Eastern Regional vs Bishop Eustace Prep (Varsity Boys Boys Wrestl
  ing)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104949144@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270128T150000
+DTEND;TZID=America/New_York:20270128T170000
+SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102924719@conference
@@ -6003,6 +6011,14 @@ SUMMARY:Eastern Regional at Egg Harbor Township High School (Freshman Boy
 DESCRIPTION:Freshman Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105894742@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270317T154500
+DTEND;TZID=America/New_York:20270317T174500
+SUMMARY:Eastern Regional vs Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104226989@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270318T154500
@@ -6091,11 +6107,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104513162@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270322T154500
-DTEND;TZID=America/New_York:20270322T174500
+DTSTART;TZID=America/New_York:20270322T160000
+DTEND;TZID=America/New_York:20270322T180000
 SUMMARY:Eastern Regional at Clearview Regional High School (Varsity Boys 
  Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away - 3:45 PM
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102543423@conference
@@ -7571,6 +7587,23 @@ DTEND;TZID=America/New_York:20270508T130000
 SUMMARY:Eastern Regional at Egg Harbor Township High School (Varsity Girl
  s Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894791@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:Eastern Regional at Sterling High School (Junior Varsity Boys Bas
+ eball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894789@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:Eastern Regional at Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103441862@conference

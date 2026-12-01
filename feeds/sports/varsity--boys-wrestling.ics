@@ -419,6 +419,14 @@ SUMMARY:Cherry Hill East at Hunterdon Central Reg. High School (Varsity B
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105759286@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T110000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104108563@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T090000
@@ -436,12 +444,12 @@ SUMMARY:Seneca at Egg Harbor Township High School (Varsity Boys Boys Wres
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105759286@conference
+UID:arb:105839214@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T130000
+SUMMARY:Shawnee at Delran High School (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102385249@conference

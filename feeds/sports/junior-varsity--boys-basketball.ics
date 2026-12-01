@@ -216,7 +216,7 @@ SUMMARY:Bishop Eustace Prep vs Eastside (Junior Varsity Boys Boys Basketb
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102126586@conference
+UID:arb:105903079@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T171500
 DTEND;TZID=America/New_York:20261217T191500
@@ -380,6 +380,24 @@ DTSTART;TZID=America/New_York:20261226T123000
 DTEND;TZID=America/New_York:20261226T143000
 SUMMARY:Bishop Eustace Prep at TBD (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105896054@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T140000
+SUMMARY:Bishop Eustace Prep vs Timber Creek High School (Junior Varsity B
+ oys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105895799@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T123000
+SUMMARY:Bishop Eustace Prep vs Gloucester Catholic (Junior Varsity Boys B
+ oys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105690110@conference
@@ -620,6 +638,14 @@ SUMMARY:Gloucester Twp. Tech at Pennsville Memorial High School (Junior V
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102541009@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T154500
+DTEND;TZID=America/New_York:20270112T174500
+SUMMARY:Cherokee at Eastern Regional (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104288082@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
@@ -654,14 +680,6 @@ DTEND;TZID=America/New_York:20270112T191500
 SUMMARY:Camden vs Paul VI High School (Junior Varsity Boys Boys Basketbal
  l)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102541009@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T171500
-DTEND;TZID=America/New_York:20270112T191500
-SUMMARY:Cherokee at Eastern Regional (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104775290@conference
@@ -1409,11 +1427,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105526653@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270208T171500
-DTEND;TZID=America/New_York:20270208T191500
+DTSTART;TZID=America/New_York:20270208T154500
+DTEND;TZID=America/New_York:20270208T174500
 SUMMARY:Pennsauken Tech at Riverside High School (Junior Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:15 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105213625@conference

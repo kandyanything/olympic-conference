@@ -1921,22 +1921,6 @@ SUMMARY:Camden Catholic at Paul VI High School (Varsity Boys Football)
 DESCRIPTION:Varsity Boys Football - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105359839@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261201T191500
-DTEND;TZID=America/New_York:20261201T211500
-SUMMARY:Camden Catholic vs Seneca (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105360012@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261201T192000
-DTEND;TZID=America/New_York:20261201T212000
-SUMMARY:Camden Catholic vs Seneca (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:20 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104341992@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261202T154500
@@ -2078,6 +2062,22 @@ DTEND;TZID=America/New_York:20261211T191500
 SUMMARY:Camden Catholic vs Eastern Regional (Junior Varsity Boys Boys Bas
  ketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105359839@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T191500
+DTEND;TZID=America/New_York:20261211T211500
+SUMMARY:Camden Catholic vs Seneca (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105360012@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T192000
+DTEND;TZID=America/New_York:20261211T212000
+SUMMARY:Camden Catholic vs Seneca (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105790489@conference
@@ -2233,7 +2233,7 @@ SUMMARY:Camden Catholic vs Paul VI High School (Freshman Girls Girls Bask
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102126586@conference
+UID:arb:105903079@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T171500
 DTEND;TZID=America/New_York:20261217T191500
@@ -2516,6 +2516,14 @@ SUMMARY:Camden Catholic vs Eastern Regional (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105897592@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T154500
+DTEND;TZID=America/New_York:20270105T174500
+SUMMARY:Camden at Camden Catholic (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104342479@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
@@ -2530,6 +2538,14 @@ DTSTART;TZID=America/New_York:20270105T154500
 DTEND;TZID=America/New_York:20270105T174500
 SUMMARY:Camden Catholic vs Cherokee (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105897579@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T193000
+SUMMARY:Camden at Camden Catholic (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104204567@conference
@@ -3127,20 +3143,20 @@ SUMMARY:Camden Catholic at Paul VI High School (Varsity Girls Girls Baske
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105515640@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T193000
-DTEND;TZID=America/New_York:20270126T213000
-SUMMARY:Camden Catholic vs Cherokee (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105515601@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T193000
 DTEND;TZID=America/New_York:20270126T213000
 SUMMARY:Camden Catholic vs Cherokee (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105515640@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T193500
+DTEND;TZID=America/New_York:20270126T213500
+SUMMARY:Camden Catholic vs Cherokee (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104342810@conference

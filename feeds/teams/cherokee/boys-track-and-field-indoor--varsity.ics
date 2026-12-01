@@ -25,10 +25,10 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:arb:104982000@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
+DTSTART;TZID=America/New_York:20261212T080000
+DTEND;TZID=America/New_York:20261212T100000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982875@conference
@@ -42,26 +42,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982234@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART;TZID=America/New_York:20261221T163000
+DTEND;TZID=America/New_York:20261221T183000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982243@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T100000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982424@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T190000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982888@conference
@@ -75,35 +75,43 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982429@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T110000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982447@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T203000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105900456@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270129T170000
+DTEND;TZID=America/New_York:20270129T190000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982570@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
+DTSTART;TZID=America/New_York:20270203T190000
+DTEND;TZID=America/New_York:20270203T210000
 SUMMARY:Cherokee at La Salle College High School (Varsity Boys Boys Track
   & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982620@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
+DTSTART;TZID=America/New_York:20270205T163000
+DTEND;TZID=America/New_York:20270205T183000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982897@conference
@@ -116,25 +124,25 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982640@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
+DTSTART;TZID=America/New_York:20270215T090000
+DTEND;TZID=America/New_York:20270215T110000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982711@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
+DTSTART;TZID=America/New_York:20270220T100000
+DTEND;TZID=America/New_York:20270220T120000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982732@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
+DTSTART;TZID=America/New_York:20270307T100000
+DTEND;TZID=America/New_York:20270307T120000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 END:VCALENDAR

@@ -31,11 +31,12 @@ SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105689798@conference
+UID:arb:105889714@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T150000
 DTEND;TZID=America/New_York:20270111T170000
-SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+SUMMARY:Cherokee vs Cinnaminson High School (Unified Coed Basketball - Ad
+ apted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -59,7 +60,39 @@ UID:arb:104949144@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899506@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T150000
+DTEND;TZID=America/New_York:20270201T170000
+SUMMARY:Cherokee at Moorestown (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899543@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T110000
+SUMMARY:Cherokee at TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899570@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270208T150000
+DTEND;TZID=America/New_York:20270208T170000
+SUMMARY:Cherokee at Lenape (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899668@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T150000
+DTEND;TZID=America/New_York:20270218T170000
+SUMMARY:Cherokee at TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
 END:VEVENT
 END:VCALENDAR

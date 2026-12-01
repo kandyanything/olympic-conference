@@ -26674,28 +26674,12 @@ SUMMARY:Moorestown vs Rancocas Valley Regional High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:05 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105359839@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261201T191500
-DTEND;TZID=America/New_York:20261201T211500
-SUMMARY:Camden Catholic vs Seneca (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104287994@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261201T192000
 DTEND;TZID=America/New_York:20261201T212000
 SUMMARY:Seneca at TBD (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:20 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105360012@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261201T192000
-DTEND;TZID=America/New_York:20261201T212000
-SUMMARY:Camden Catholic vs Seneca (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:20 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105426705@conference
@@ -27271,11 +27255,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105209604@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261207T173000
-DTEND;TZID=America/New_York:20261207T193000
+DTSTART;TZID=America/New_York:20261207T173500
+DTEND;TZID=America/New_York:20261207T193500
 SUMMARY:Lenape vs Haddonfield Memorial High School (Varsity Boys Boys Swi
  mming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 5:30 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 5:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105583251@conference
@@ -27348,6 +27332,15 @@ SUMMARY:Gloucester Twp. Tech vs Northern Burlington Regional High School
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105741536@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T154500
+DTEND;TZID=America/New_York:20261208T174500
+SUMMARY:Moorestown at Riverside High School (Middle School Boys Boys Wres
+ tling)
+DESCRIPTION:Middle School Boys Boys Wrestling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104345026@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
@@ -27392,6 +27385,24 @@ SUMMARY:Camden Catholic vs Cinnaminson High School (Varsity Girls Girls B
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105882922@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T160000
+DTEND;TZID=America/New_York:20261208T180000
+SUMMARY:Cherokee at Washington Township High School (Varsity Girls Girls 
+ Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105882867@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T160000
+DTEND;TZID=America/New_York:20261208T180000
+SUMMARY:Cherokee at Washington Township High School (Varsity Boys Boys Bo
+ wling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104913288@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T160000
@@ -27426,15 +27437,6 @@ DTEND;TZID=America/New_York:20261208T180000
 SUMMARY:Gloucester Twp. Tech at Oakcrest High School (Junior Varsity Boys
   Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105741536@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T160000
-DTEND;TZID=America/New_York:20261208T180000
-SUMMARY:Moorestown at Riverside High School (Middle School Boys Boys Wres
- tling)
-DESCRIPTION:Middle School Boys Boys Wrestling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105182963@conference
@@ -28112,6 +28114,14 @@ SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105889566@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T170000
+DTEND;TZID=America/New_York:20261211T190000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105703580@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T170000
@@ -28162,6 +28172,22 @@ SUMMARY:Cherry Hill East vs Lenape (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105359839@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T191500
+DTEND;TZID=America/New_York:20261211T211500
+SUMMARY:Camden Catholic vs Seneca (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105360012@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T192000
+DTEND;TZID=America/New_York:20261211T212000
+SUMMARY:Camden Catholic vs Seneca (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:20 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105790489@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T080000
@@ -28177,6 +28203,14 @@ DTSTART;TZID=America/New_York:20261212T080000
 DTEND;TZID=America/New_York:20261212T100000
 SUMMARY:Camden Catholic vs TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Home - 8:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982000@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T080000
+DTEND;TZID=America/New_York:20261212T100000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104954984@conference
@@ -28357,6 +28391,15 @@ SUMMARY:Lenape at Hillsborough High School (Varsity Girls Girls Basketbal
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104014525@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T140000
+DTEND;TZID=America/New_York:20261212T160000
+SUMMARY:Bishop Eustace Prep vs Conwell-Egan Catholic HS (Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105429271@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T160000
@@ -28380,31 +28423,6 @@ DTSTART;TZID=America/New_York:20261212T224500
 DTEND;TZID=America/New_York:20261212T004500
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104014525@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Bishop Eustace Prep vs Conwell-Egan Catholic HS (Varsity Boys Boy
- s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983356@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982000@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105260183@conference
@@ -29118,6 +29136,14 @@ SUMMARY:Pennsauken Tech vs Doane Academy (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105882758@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261216T160000
+DTEND;TZID=America/New_York:20261216T180000
+SUMMARY:Cherokee vs TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104958676@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T160000
@@ -29125,6 +29151,15 @@ DTEND;TZID=America/New_York:20261216T180000
 SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
  or)
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105885034@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261216T160000
+DTEND;TZID=America/New_York:20261216T180000
+SUMMARY:Cherokee vs Cinnaminson High School (Varsity Coed Coed Track & Fi
+ eld - Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104983839@conference
@@ -29477,7 +29512,7 @@ SUMMARY:Camden at Cherry Hill West (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102126586@conference
+UID:arb:105903079@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T171500
 DTEND;TZID=America/New_York:20261217T191500
@@ -29692,6 +29727,14 @@ SUMMARY:Winslow Township vs LEAP Academy University Charter (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983370@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T170000
+DTEND;TZID=America/New_York:20261218T190000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104746288@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T170000
@@ -29706,6 +29749,14 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T170000
 DTEND;TZID=America/New_York:20261218T190000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105889625@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T170000
+DTEND;TZID=America/New_York:20261218T190000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -29804,14 +29855,6 @@ DTEND;TZID=America/New_York:20261218T200000
 SUMMARY:Eastern Regional vs Pennsauken High School (Varsity Boys Boys Wre
  stling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983370@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105784353@conference
@@ -30004,6 +30047,14 @@ DTEND;TZID=America/New_York:20261219T123000
 SUMMARY:Winslow Township vs Bridgeton High School (Freshman Boys Boys Bas
  ketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105881627@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T130000
+SUMMARY:Lenape vs Hillsborough High School (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101289102@conference
@@ -30333,6 +30384,23 @@ SUMMARY:Gloucester Twp. Tech vs Bordentown Regional High School (Varsity
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104153078@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T154500
+DTEND;TZID=America/New_York:20261221T174500
+SUMMARY:Pennsauken Tech vs Delran High School (Varsity Girls Girls Bowlin
+ g)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104153051@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T154500
+DTEND;TZID=America/New_York:20261221T174500
+SUMMARY:Pennsauken Tech vs Delran High School (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104204119@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T160000
@@ -30376,6 +30444,22 @@ DTEND;TZID=America/New_York:20261221T180000
 SUMMARY:Seneca at Triton Regional High School (Freshman Boys Boys Basketb
  all)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104983381@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T163000
+DTEND;TZID=America/New_York:20261221T183000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982234@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T163000
+DTEND;TZID=America/New_York:20261221T183000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104788408@conference
@@ -30612,22 +30696,6 @@ DTEND;VALUE=DATE:20261222
 SUMMARY:Camden Catholic vs Freire Charter School (Varsity Girls Girls Bas
  ketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983381@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982234@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105034147@conference
@@ -31236,6 +31304,15 @@ SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105895562@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T103000
+DTEND;TZID=America/New_York:20261226T123000
+SUMMARY:Bishop Eustace Prep vs BCIT-Westampton (Freshman Boys Boys Basket
+ ball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105716899@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261226T123000
@@ -31258,6 +31335,24 @@ DTSTART;TZID=America/New_York:20261227T090000
 DTEND;TZID=America/New_York:20261227T110000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105895714@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T103000
+DTEND;TZID=America/New_York:20261227T123000
+SUMMARY:Bishop Eustace Prep at Timber Creek High School (Freshman Boys Bo
+ ys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105896054@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261227T120000
+DTEND;TZID=America/New_York:20261227T140000
+SUMMARY:Bishop Eustace Prep vs Timber Creek High School (Junior Varsity B
+ oys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104757662@conference
@@ -31316,6 +31411,14 @@ DTSTART;TZID=America/New_York:20261228T080000
 DTEND;TZID=America/New_York:20261228T100000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 8:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105520473@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T110000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105516886@conference
@@ -31416,6 +31519,14 @@ SUMMARY:Pennsauken Tech at Gloucester City Jr-Sr High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105897572@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T120000
+DTEND;TZID=America/New_York:20261228T140000
+SUMMARY:Cherokee at Gloucester Catholic (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104775086@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T120000
@@ -31474,14 +31585,6 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Bishop Eustace Prep at TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105520473@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105076647@conference
@@ -31605,6 +31708,14 @@ SUMMARY:Winslow Township vs Paulsboro High School (Varsity Girls Girls Ba
 DESCRIPTION:Varsity Girls Girls Basketball - Home
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105759286@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T090000
+DTEND;TZID=America/New_York:20261230T110000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104108563@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T090000
@@ -31621,6 +31732,14 @@ SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105839219@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T100000
+DTEND;TZID=America/New_York:20261230T120000
+SUMMARY:Shawnee at Delran High School (Junior Varsity Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105325417@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T103000
@@ -31628,6 +31747,32 @@ DTEND;TZID=America/New_York:20261230T123000
 SUMMARY:Seneca at Egg Harbor Township High School (Varsity Boys Boys Wres
  tling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105839214@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T130000
+SUMMARY:Shawnee at Delran High School (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105897702@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T120000
+DTEND;TZID=America/New_York:20261230T140000
+SUMMARY:Cherokee at Egg Harbor Township High School (Varsity Girls Girls 
+ Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105885535@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T133000
+DTEND;TZID=America/New_York:20261230T153000
+SUMMARY:Cherokee at Highland Regional High School (Varsity Boys Boys Bask
+ etball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105174920@conference
@@ -31669,14 +31814,6 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Bishop Eustace Prep at TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105759286@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105786853@conference
@@ -31730,6 +31867,15 @@ SUMMARY:Winslow Township vs Paulsboro High School (Varsity Girls Girls Ba
 DESCRIPTION:Varsity Girls Girls Basketball - Home
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105895799@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T123000
+SUMMARY:Bishop Eustace Prep vs Gloucester Catholic (Junior Varsity Boys B
+ oys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104777358@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261231T120000
@@ -31746,6 +31892,22 @@ DTEND;TZID=America/New_York:20261231T153000
 SUMMARY:Cherry Hill East vs Cherry Hill West (Varsity Boys Boys Basketbal
  l)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104983395@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T100000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 8:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982243@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T080000
+DTEND;TZID=America/New_York:20270102T100000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 8:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104746385@conference
@@ -31850,22 +32012,6 @@ DTEND;TZID=America/New_York:20270102T150000
 SUMMARY:Eastern Regional at Bishop Eustace Prep (Varsity Boys Boys Basket
  ball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983395@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982243@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105693617@conference
@@ -32095,6 +32241,14 @@ SUMMARY:Winslow Township vs TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105897592@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T154500
+DTEND;TZID=America/New_York:20270105T174500
+SUMMARY:Camden at Camden Catholic (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104342479@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
@@ -32263,12 +32417,36 @@ SUMMARY:Lenape vs Moorestown (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983409@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T190000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982424@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T190000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104788533@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T170000
 DTEND;TZID=America/New_York:20270105T190000
 SUMMARY:Cherry Hill East at TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105889683@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T170000
+DTEND;TZID=America/New_York:20270105T190000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105717195@conference
@@ -32356,6 +32534,14 @@ DTEND;TZID=America/New_York:20270105T193000
 SUMMARY:Bishop Eustace Prep at LEAP Academy University Charter (Varsity B
  oys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105897579@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T173000
+DTEND;TZID=America/New_York:20270105T193000
+SUMMARY:Camden at Camden Catholic (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103023292@conference
@@ -32464,22 +32650,6 @@ DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T213000
 SUMMARY:Moorestown at Shawnee (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983409@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982424@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105722415@conference
@@ -32875,6 +33045,14 @@ SUMMARY:Shawnee vs Rancocas Valley Regional High School (Freshman Girls G
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105883125@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T180000
+SUMMARY:Cherokee vs TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105722607@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T160000
@@ -32925,6 +33103,15 @@ DTEND;TZID=America/New_York:20270107T180000
 SUMMARY:Camden Catholic at Moorestown (Junior Varsity Boys Boys Basketbal
  l)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105887635@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T160000
+DTEND;TZID=America/New_York:20270107T180000
+SUMMARY:Cherokee vs Cinnaminson High School (Varsity Coed Coed Track & Fi
+ eld - Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104983856@conference
@@ -33976,6 +34163,14 @@ SUMMARY:Seneca at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105900504@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T190000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104788608@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T170000
@@ -33992,6 +34187,14 @@ SUMMARY:Cherry Hill West at TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105889843@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270110T170000
+DTEND;TZID=America/New_York:20270110T190000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105717532@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270110T170000
@@ -34000,11 +34203,12 @@ SUMMARY:Seneca at TBD (Varsity Girls Girls Track & Field - Indoor)
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105689798@conference
+UID:arb:105889714@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T150000
 DTEND;TZID=America/New_York:20270111T170000
-SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+SUMMARY:Cherokee vs Cinnaminson High School (Unified Coed Basketball - Ad
+ apted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -34286,6 +34490,14 @@ SUMMARY:Cherokee at Eastern Regional (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:102541009@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T154500
+DTEND;TZID=America/New_York:20270112T174500
+SUMMARY:Cherokee at Eastern Regional (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104775615@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
@@ -34481,14 +34693,6 @@ SUMMARY:Camden vs Paul VI High School (Junior Varsity Boys Boys Basketbal
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102541009@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T171500
-DTEND;TZID=America/New_York:20270112T191500
-SUMMARY:Cherokee at Eastern Regional (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104775290@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T171500
@@ -34673,6 +34877,22 @@ DTEND;TZID=America/New_York:20270112T211500
 SUMMARY:Camden Catholic at Haddon Township High School (Varsity Boys Boys
   Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105886969@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T193000
+DTEND;TZID=America/New_York:20270112T213000
+SUMMARY:Cherokee at Moorestown (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105886958@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T193000
+DTEND;TZID=America/New_York:20270112T213000
+SUMMARY:Cherokee at Moorestown (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105668230@conference
@@ -35381,14 +35601,6 @@ SUMMARY:Moorestown vs Warren Hills Regional High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104983429@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270115T120000
-DTEND;TZID=America/New_York:20270115T140000
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105765845@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T150000
@@ -35449,12 +35661,28 @@ SUMMARY:Moorestown vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983429@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T163000
+DTEND;TZID=America/New_York:20270115T183000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104788642@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T163000
 DTEND;TZID=America/New_York:20270115T183000
 SUMMARY:Cherry Hill East at TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105889911@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T163000
+DTEND;TZID=America/New_York:20270115T183000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105717962@conference
@@ -35551,14 +35779,6 @@ SUMMARY:Shawnee vs Haddonfield Memorial High School (Varsity Boys Boys Sw
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104982429@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104687858@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T073000
@@ -35599,6 +35819,14 @@ DTSTART;TZID=America/New_York:20270116T090000
 DTEND;TZID=America/New_York:20270116T110000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982429@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270116T090000
+DTEND;TZID=America/New_York:20270116T110000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105040267@conference
@@ -35989,16 +36217,16 @@ UID:arb:105518568@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T090000
 DTEND;TZID=America/New_York:20270118T110000
-SUMMARY:Cherokee vs TBD (Varsity Girls Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Home - 9:00 AM
+SUMMARY:Cherry Hill East at Cherokee (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105517384@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T090000
 DTEND;TZID=America/New_York:20270118T110000
-SUMMARY:Cherokee vs TBD (Junior Varsity Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 9:00 AM
+SUMMARY:Cherry Hill East at Cherokee (Junior Varsity Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102693001@conference
@@ -36689,14 +36917,6 @@ SUMMARY:Camden Catholic at Cherokee (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105879325@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270120T180000
-DTEND;TZID=America/New_York:20270120T200000
-SUMMARY:Cherokee at Lenape (Varsity Girls Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104107261@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T180000
@@ -36732,6 +36952,22 @@ SUMMARY:Seneca vs Haddon Heights Jr/Sr High School (Varsity Boys Boys Wre
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983436@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T203000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982447@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T203000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104789149@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T183000
@@ -36746,6 +36982,14 @@ DTSTART;TZID=America/New_York:20270120T183000
 DTEND;TZID=America/New_York:20270120T203000
 SUMMARY:Cherry Hill West at TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 6:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105890492@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270120T183000
+DTEND;TZID=America/New_York:20270120T203000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105717584@conference
@@ -36804,22 +37048,6 @@ DTSTART;TZID=America/New_York:20270120T190000
 DTEND;TZID=America/New_York:20270120T210000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983436@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982447@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270120
-DTEND;VALUE=DATE:20270121
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102801033@conference
@@ -37524,6 +37752,14 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T090000
 DTEND;TZID=America/New_York:20270123T110000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105890530@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T090000
+DTEND;TZID=America/New_York:20270123T110000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -38646,20 +38882,20 @@ SUMMARY:Camden Catholic at Paul VI High School (Varsity Girls Girls Baske
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105515640@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T193000
-DTEND;TZID=America/New_York:20270126T213000
-SUMMARY:Camden Catholic vs Cherokee (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105515601@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T193000
 DTEND;TZID=America/New_York:20270126T213000
 SUMMARY:Camden Catholic vs Cherokee (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Home - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105515640@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270126T193500
+DTEND;TZID=America/New_York:20270126T213500
+SUMMARY:Camden Catholic vs Cherokee (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105667979@conference
@@ -38867,6 +39103,14 @@ SUMMARY:Camden Catholic vs Moorestown (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105879325@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T200000
+SUMMARY:Cherokee at Lenape (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105077091@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T180000
@@ -38922,7 +39166,7 @@ UID:arb:104949144@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -39404,12 +39648,12 @@ SUMMARY:Camden at TBD (Varsity Girls Girls Track & Field - Indoor)
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104983453@conference
+UID:arb:105900456@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T190000
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104789426@conference
@@ -39434,6 +39678,14 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T190000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105890604@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270129T170000
+DTEND;TZID=America/New_York:20270129T190000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -39538,6 +39790,14 @@ DTEND;TZID=America/New_York:20270129T210000
 SUMMARY:Gloucester Twp. Tech at Gloucester City Jr-Sr High School (Varsit
  y Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105898230@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104960585@conference
@@ -39845,6 +40105,14 @@ SUMMARY:Lenape at Doane Academy (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105898234@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105290621@conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270130
@@ -39883,6 +40151,14 @@ DTSTART;TZID=America/New_York:20270201T150000
 DTEND;TZID=America/New_York:20270201T170000
 SUMMARY:Moorestown vs TBD (Junior Varsity Coed Coed Basketball)
 DESCRIPTION:Junior Varsity Coed Coed Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899506@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T150000
+DTEND;TZID=America/New_York:20270201T170000
+SUMMARY:Cherokee at Moorestown (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105719638@conference
@@ -40025,6 +40301,14 @@ SUMMARY:Cherokee vs Bridgeton High School (Junior Varsity Boys Boys Baske
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983488@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T163000
+DTEND;TZID=America/New_York:20270201T183000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105261123@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T163000
@@ -40108,14 +40392,6 @@ DTSTART;TZID=America/New_York:20270201T190000
 DTEND;TZID=America/New_York:20270201T210000
 SUMMARY:Camden at Camden Catholic (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983488@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104364717@conference
@@ -40630,11 +40906,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982570@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
+DTSTART;TZID=America/New_York:20270203T190000
+DTEND;TZID=America/New_York:20270203T210000
 SUMMARY:Cherokee at La Salle College High School (Varsity Boys Boys Track
   & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105883663@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T140000
+DTEND;TZID=America/New_York:20270204T160000
+SUMMARY:Gloucester Twp. Tech at Delran High School (Varsity Girls Girls B
+ owling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105883624@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T140000
+DTEND;TZID=America/New_York:20270204T160000
+SUMMARY:Gloucester Twp. Tech at Delran High School (Varsity Boys Boys Bow
+ ling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102800814@conference
@@ -41094,6 +41388,22 @@ SUMMARY:Pennsauken Tech at Collingswood High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983540@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T163000
+DTEND;TZID=America/New_York:20270205T183000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982620@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270205T163000
+DTEND;TZID=America/New_York:20270205T183000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104789509@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270205T163000
@@ -41245,20 +41555,12 @@ SUMMARY:Bishop Eustace Prep vs Seneca (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104983540@conference
+UID:arb:105898240@conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982620@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270205
-DTEND;VALUE=DATE:20270206
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105252238@conference
@@ -41275,6 +41577,30 @@ DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Cherry Hill West vs TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104959459@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270206T080000
+DTEND;TZID=America/New_York:20270206T100000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 8:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104955561@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270206T080000
+DTEND;TZID=America/New_York:20270206T100000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 8:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899543@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270206T090000
+DTEND;TZID=America/New_York:20270206T110000
+SUMMARY:Cherokee at TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105784656@conference
@@ -41526,22 +41852,6 @@ SUMMARY:Cherry Hill West at Hightstown High School (Varsity Boys Boys Bas
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104959459@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104955561@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105252246@conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270206
@@ -41574,12 +41884,28 @@ SUMMARY:Shawnee vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105890618@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270207T153000
+DTEND;TZID=America/New_York:20270207T173000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105717775@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270207T153000
 DTEND;TZID=America/New_York:20270207T173000
 SUMMARY:Seneca at TBD (Varsity Girls Girls Track & Field - Indoor)
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105898247@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105252248@conference
@@ -41604,6 +41930,23 @@ DTSTART;TZID=America/New_York:20270208T150000
 DTEND;TZID=America/New_York:20270208T170000
 SUMMARY:Lenape vs TBD (Unified Coed Basketball)
 DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899570@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270208T150000
+DTEND;TZID=America/New_York:20270208T170000
+SUMMARY:Cherokee at Lenape (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105526653@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270208T154500
+DTEND;TZID=America/New_York:20270208T174500
+SUMMARY:Pennsauken Tech at Riverside High School (Junior Varsity Boys Boy
+ s Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104292362@conference
@@ -41674,15 +42017,6 @@ DTEND;TZID=America/New_York:20270208T191500
 SUMMARY:Pennsauken Tech at Riverside High School (Varsity Boys Boys Baske
  tball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105526653@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270208T171500
-DTEND;TZID=America/New_York:20270208T191500
-SUMMARY:Pennsauken Tech at Riverside High School (Junior Varsity Boys Boy
- s Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102801874@conference
@@ -41817,6 +42151,14 @@ SUMMARY:Shawnee at Cinnaminson High School (Freshman Girls Girls Basketba
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105882932@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270209T160000
+DTEND;TZID=America/New_York:20270209T180000
+SUMMARY:Cherokee vs TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105722715@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270209T160000
@@ -41840,6 +42182,15 @@ DTEND;TZID=America/New_York:20270209T180000
 SUMMARY:Bishop Eustace Prep vs Cherokee (Junior Varsity Girls Girls Baske
  tball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105888129@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270209T160000
+DTEND;TZID=America/New_York:20270209T180000
+SUMMARY:Cherokee vs Cinnaminson High School (Varsity Coed Coed Track & Fi
+ eld - Indoor)
+DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104983882@conference
@@ -42497,6 +42848,14 @@ SUMMARY:Seneca at Audubon High School (Junior Varsity Boys Boys Basketbal
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105890644@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270212T163000
+DTEND;TZID=America/New_York:20270212T183000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105718000@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270212T163000
@@ -42845,10 +43204,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104982640@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
+DTSTART;TZID=America/New_York:20270215T090000
+DTEND;TZID=America/New_York:20270215T110000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105785475@conference
@@ -43035,6 +43394,14 @@ DTSTART;TZID=America/New_York:20270217T154500
 DTEND;TZID=America/New_York:20270217T174500
 SUMMARY:Eastern Regional vs Moorestown (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105899668@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270218T150000
+DTEND;TZID=America/New_York:20270218T170000
+SUMMARY:Cherokee at TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102807240@conference
@@ -43245,6 +43612,22 @@ SUMMARY:Lenape at Shawnee (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983552@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270220T100000
+DTEND;TZID=America/New_York:20270220T120000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982711@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270220T100000
+DTEND;TZID=America/New_York:20270220T120000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104789534@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270220T100000
@@ -43429,22 +43812,6 @@ SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104983552@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982711@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105252283@conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270220
@@ -43564,6 +43931,14 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Seneca at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105890731@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270221T100000
+DTEND;TZID=America/New_York:20270221T120000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105718063@conference
@@ -43884,6 +44259,14 @@ SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104983561@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270302T160000
+DTEND;TZID=America/New_York:20270302T180000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105261712@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270302T163000
@@ -43901,20 +44284,28 @@ SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104983561@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270302
-DTEND;VALUE=DATE:20270303
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105667740@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270303T143000
 DTEND;TZID=America/New_York:20270303T163000
 SUMMARY:Moorestown at Pennsauken High School (Unified Coed Bowling)
 DESCRIPTION:Unified Coed Bowling - Away - 2:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104983796@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270307T100000
+DTEND;TZID=America/New_York:20270307T120000
+SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104982732@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270307T100000
+DTEND;TZID=America/New_York:20270307T120000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104799149@conference
@@ -43931,6 +44322,14 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270307T100000
 DTEND;TZID=America/New_York:20270307T120000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105891450@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270307T100000
+DTEND;TZID=America/New_York:20270307T120000
+SUMMARY:Seneca at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -43965,22 +44364,6 @@ DTSTART;TZID=America/New_York:20270307T170000
 DTEND;TZID=America/New_York:20270307T190000
 SUMMARY:Cherry Hill West at TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104983796@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Cherokee at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104982732@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105761516@conference
@@ -44173,6 +44556,14 @@ DTEND;TZID=America/New_York:20270317T174500
 SUMMARY:Cherry Hill West at Sterling High School (Varsity Boys Boys Lacro
  sse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894742@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270317T154500
+DTEND;TZID=America/New_York:20270317T174500
+SUMMARY:Eastern Regional vs Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104606538@conference
@@ -44427,15 +44818,6 @@ SUMMARY:Eastern Regional at Clearview Regional High School (Junior Varsit
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104513162@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270322T154500
-DTEND;TZID=America/New_York:20270322T174500
-SUMMARY:Eastern Regional at Clearview Regional High School (Varsity Boys 
- Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105785942@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270322T154500
@@ -44452,6 +44834,15 @@ DTEND;TZID=America/New_York:20270322T174500
 SUMMARY:Pennsauken Tech at Northern Burlington Regional High School (Vars
  ity Boys Boys Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104513162@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270322T160000
+DTEND;TZID=America/New_York:20270322T180000
+SUMMARY:Eastern Regional at Clearview Regional High School (Varsity Boys 
+ Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102543423@conference
@@ -47990,6 +48381,23 @@ DTEND;TZID=America/New_York:20270510T174500
 SUMMARY:Pennsauken Tech vs Burlington Township High School (Varsity Boys 
  Boys Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894791@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:Eastern Regional at Sterling High School (Junior Varsity Boys Bas
+ eball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894789@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:Eastern Regional at Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103441862@conference

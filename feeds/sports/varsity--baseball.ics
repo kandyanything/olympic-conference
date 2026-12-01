@@ -41,6 +41,14 @@ SUMMARY:Gloucester Twp. Tech at Gateway Regional High School (Varsity Boy
 DESCRIPTION:Varsity Boys Baseball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105894742@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270317T154500
+DTEND;TZID=America/New_York:20270317T174500
+SUMMARY:Eastern Regional vs Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104579907@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270317T160000
@@ -95,11 +103,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104513162@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270322T154500
-DTEND;TZID=America/New_York:20270322T174500
+DTSTART;TZID=America/New_York:20270322T160000
+DTEND;TZID=America/New_York:20270322T180000
 SUMMARY:Eastern Regional at Clearview Regional High School (Varsity Boys 
  Baseball)
-DESCRIPTION:Varsity Boys Baseball - Away - 3:45 PM
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104377094@conference
@@ -498,6 +506,14 @@ DTEND;TZID=America/New_York:20270508T120000
 SUMMARY:Camden Catholic at Washington Township High School (Varsity Boys 
  Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105894789@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T160000
+DTEND;TZID=America/New_York:20270510T180000
+SUMMARY:Eastern Regional at Sterling High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105682082@conference

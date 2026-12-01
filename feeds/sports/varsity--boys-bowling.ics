@@ -183,6 +183,15 @@ SUMMARY:Pennsauken Tech vs Burlington County Institute of Technology Medf
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105882867@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T160000
+DTEND;TZID=America/New_York:20261208T180000
+SUMMARY:Cherokee at Washington Township High School (Varsity Boys Boys Bo
+ wling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101466529@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T153000
@@ -357,6 +366,14 @@ DTSTART;TZID=America/New_York:20261221T154500
 DTEND;TZID=America/New_York:20261221T174500
 SUMMARY:Gloucester Twp. Tech vs Bordentown Regional High School (Varsity 
  Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104153051@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T154500
+DTEND;TZID=America/New_York:20261221T174500
+SUMMARY:Pennsauken Tech vs Delran High School (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -925,6 +942,15 @@ SUMMARY:Camden Catholic vs Shawnee (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105883624@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T140000
+DTEND;TZID=America/New_York:20270204T160000
+SUMMARY:Gloucester Twp. Tech at Delran High School (Varsity Boys Boys Bow
+ ling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102800723@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T153000
@@ -968,9 +994,9 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104955561@conference
 DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
+DTSTART;TZID=America/New_York:20270206T080000
+DTEND;TZID=America/New_York:20270206T100000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 8:00 AM
 END:VEVENT
 END:VCALENDAR
