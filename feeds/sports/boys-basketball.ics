@@ -130,9 +130,9 @@ UID:arb:105040870@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T163000
 DTEND;TZID=America/New_York:20261207T183000
-SUMMARY:Bishop Eustace Prep vs Hunterdon Central Reg. High School (Varsit
+SUMMARY:Bishop Eustace Prep at Hunterdon Central Reg. High School (Varsit
  y Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:30 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101433289@conference
@@ -1461,6 +1461,15 @@ SUMMARY:Shawnee at Haddonfield Memorial High School (Varsity Boys Boys Ba
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105921649@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T144500
+DTEND;TZID=America/New_York:20261229T164500
+SUMMARY:Winslow Township at Glassboro High School (Varsity Boys Boys Bask
+ etball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:100977133@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T190000
@@ -1909,18 +1918,20 @@ UID:arb:105190297@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T154500
 DTEND;TZID=America/New_York:20270108T174500
-SUMMARY:Cherry Hill West at Gloucester County Institute of Technology (Fr
- eshman Boys Boys Basketball)
+SUMMARY:[Canceled] Cherry Hill West at Gloucester County Institute of Tec
+ hnology (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105190117@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T154500
 DTEND;TZID=America/New_York:20270108T174500
-SUMMARY:Cherry Hill West at Gloucester County Institute of Technology (Va
- rsity Boys Boys Basketball)
+SUMMARY:[Canceled] Cherry Hill West at Gloucester County Institute of Tec
+ hnology (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104288069@conference
@@ -1963,9 +1974,10 @@ UID:arb:105190209@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T171500
 DTEND;TZID=America/New_York:20270108T191500
-SUMMARY:Cherry Hill West at Gloucester County Institute of Technology (Ju
- nior Varsity Boys Boys Basketball)
+SUMMARY:[Canceled] Cherry Hill West at Gloucester County Institute of Tec
+ hnology (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:15 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104287644@conference
@@ -3563,22 +3575,6 @@ DTEND;TZID=America/New_York:20270127T193000
 SUMMARY:Gloucester Twp. Tech vs Delran High School (Junior Varsity Boys B
  oys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101439440@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Eastern Regional at TBD (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101432629@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Eastern Regional at TBD (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105410241@conference

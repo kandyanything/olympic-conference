@@ -259,6 +259,32 @@ SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105924730@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional vs Mastery High School of Camden (Varsity Boys B
+ aseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105913114@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T160000
+DTEND;TZID=America/New_York:20270325T180000
+SUMMARY:Lenape at Haddon Heights Jr/Sr High School (Junior Varsity Boys B
+ aseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105913113@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T160000
+DTEND;TZID=America/New_York:20270325T180000
+SUMMARY:Lenape at Haddon Heights Jr/Sr High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105609563@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T160000
@@ -1167,6 +1193,14 @@ DTSTART;TZID=America/New_York:20270517T154500
 DTEND;TZID=America/New_York:20270517T174500
 SUMMARY:Camden Catholic vs Palmyra High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105917233@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T163000
+DTEND;TZID=America/New_York:20270518T183000
+SUMMARY:Eastern Regional vs Bayonne High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563970@conference

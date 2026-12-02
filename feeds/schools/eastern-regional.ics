@@ -4517,22 +4517,6 @@ SUMMARY:Eastern Regional at Rancocas Valley Regional High School (Unified
 DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101528833@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T153000
-DTEND;TZID=America/New_York:20270114T173000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101466533@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T153000
-DTEND;TZID=America/New_York:20270114T173000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104956296@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
@@ -4613,19 +4597,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104746466@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270116T090000
-DTEND;TZID=America/New_York:20270116T110000
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T120000
 SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Track & Field - Indo
  or)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 9:00 AM
+DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104746444@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270116T090000
-DTEND;TZID=America/New_York:20270116T110000
+DTSTART;TZID=America/New_York:20270116T100000
+DTEND;TZID=America/New_York:20270116T120000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 9:00 AM
+DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101014255@conference
@@ -5107,22 +5091,6 @@ DTEND;TZID=America/New_York:20270128T173000
 SUMMARY:Eastern Regional at Saint Augustine Prep School (Varsity Boys Boy
  s Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101439440@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Eastern Regional at TBD (Junior Varsity Boys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101432629@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Eastern Regional at TBD (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104589142@conference
@@ -6156,6 +6124,15 @@ DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 SUMMARY:Eastern Regional vs TBD (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105924730@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional vs Mastery High School of Camden (Varsity Boys B
+ aseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104704751@conference
@@ -7831,6 +7808,14 @@ DTSTART;TZID=America/New_York:20270518T154500
 DTEND;TZID=America/New_York:20270518T174500
 SUMMARY:Eastern Regional vs TBD (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105917233@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T163000
+DTEND;TZID=America/New_York:20270518T183000
+SUMMARY:Eastern Regional vs Bayonne High School (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101564010@conference

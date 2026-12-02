@@ -415,9 +415,10 @@ UID:arb:105190297@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T154500
 DTEND;TZID=America/New_York:20270108T174500
-SUMMARY:Cherry Hill West at Gloucester County Institute of Technology (Fr
- eshman Boys Boys Basketball)
+SUMMARY:[Canceled] Cherry Hill West at Gloucester County Institute of Tec
+ hnology (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105085861@conference
@@ -805,14 +806,6 @@ DTEND;TZID=America/New_York:20270126T180000
 SUMMARY:Lenape vs Rancocas Valley Regional High School (Freshman Boys Boy
  s Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101432629@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Eastern Regional at TBD (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105410241@conference
