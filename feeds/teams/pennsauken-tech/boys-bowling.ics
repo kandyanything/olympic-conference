@@ -68,6 +68,14 @@ SUMMARY:Pennsauken Tech at Cinnaminson High School (Varsity Boys Boys Bow
 DESCRIPTION:Varsity Boys Boys Bowling - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105944422@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T170000
+SUMMARY:Pennsauken Tech at Doane Academy (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101740052@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T140000
@@ -116,6 +124,14 @@ DTSTART;TZID=America/New_York:20270115T153000
 DTEND;TZID=America/New_York:20270115T173000
 SUMMARY:Pennsauken Tech vs Doane Academy (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941237@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T130000
+SUMMARY:Pennsauken Tech at TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104343796@conference

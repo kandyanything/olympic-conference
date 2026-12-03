@@ -3234,18 +3234,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104828696@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T160000
 SUMMARY:Seneca vs Shawnee (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104819715@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T160000
 SUMMARY:Seneca vs Shawnee (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105174186@conference
@@ -3809,14 +3809,6 @@ SUMMARY:Cherokee at Shawnee (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105253563@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T173000
-DTEND;TZID=America/New_York:20270105T193000
-SUMMARY:Moorestown at Shawnee (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104915444@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T180000
@@ -3825,12 +3817,20 @@ SUMMARY:Cherokee vs Shawnee (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105253522@conference
+UID:arb:105253563@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T213000
+SUMMARY:Moorestown at Shawnee (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105253522@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T193500
+DTEND;TZID=America/New_York:20270105T213500
 SUMMARY:Moorestown at Shawnee (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101453650@conference
@@ -4244,6 +4244,24 @@ SUMMARY:Cherry Hill East at Cherokee (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101501638@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270118T100000
+DTEND;TZID=America/New_York:20270118T120000
+SUMMARY:Shawnee at Haddon Township High School (Junior Varsity Girls Girl
+ s Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101506166@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270118T113000
+DTEND;TZID=America/New_York:20270118T133000
+SUMMARY:Shawnee at Haddon Township High School (Varsity Girls Girls Baske
+ tball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104798551@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270119T153000
@@ -4460,6 +4478,14 @@ DTSTART;TZID=America/New_York:20270123T120000
 DTEND;TZID=America/New_York:20270123T140000
 SUMMARY:Shawnee vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105944405@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T120000
+DTEND;TZID=America/New_York:20270123T140000
+SUMMARY:Shawnee at Barnegat High School (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103669350@conference
@@ -4922,20 +4948,20 @@ SUMMARY:Shawnee at Sterling High School (Freshman Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105161506@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270211T154500
-DTEND;TZID=America/New_York:20270211T174500
-SUMMARY:Shawnee at Winslow Township (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103023196@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T154500
 DTEND;TZID=America/New_York:20270211T174500
 SUMMARY:Shawnee vs Winslow Township (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105161506@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270211T160000
+DTEND;TZID=America/New_York:20270211T180000
+SUMMARY:Shawnee at Winslow Township (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103023159@conference
@@ -4977,6 +5003,14 @@ DTSTART;TZID=America/New_York:20270212T163000
 DTEND;TZID=America/New_York:20270212T183000
 SUMMARY:Shawnee vs TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105102883@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270213T090000
+DTEND;TZID=America/New_York:20270213T110000
+SUMMARY:Cherry Hill East at Seneca (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102924017@conference
@@ -6012,6 +6046,14 @@ SUMMARY:Eastside at Shawnee (Varsity Boys Boys Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:103851143@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T160000
+DTEND;TZID=America/New_York:20270513T180000
+SUMMARY:Eastern Regional at Shawnee (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105222508@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T170000
@@ -6026,6 +6068,14 @@ DTSTART;TZID=America/New_York:20270513T171500
 DTEND;TZID=America/New_York:20270513T191500
 SUMMARY:Eastern Regional vs Shawnee (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103851188@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T173000
+DTEND;TZID=America/New_York:20270513T193000
+SUMMARY:Eastern Regional at Shawnee (Junior Varsity Boys Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105222557@conference

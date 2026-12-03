@@ -3187,18 +3187,18 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104828696@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T160000
 SUMMARY:Seneca vs Shawnee (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104819715@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T160000
 SUMMARY:Seneca vs Shawnee (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105174186@conference
@@ -3248,6 +3248,14 @@ DTSTART;TZID=America/New_York:20261211T192000
 DTEND;TZID=America/New_York:20261211T212000
 SUMMARY:Camden Catholic vs Seneca (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:20 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945117@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261213T100000
+DTEND;TZID=America/New_York:20261213T120000
+SUMMARY:Seneca at TBD (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104009099@conference
@@ -3563,14 +3571,6 @@ SUMMARY:Seneca at Pemberton Township High School (Junior Varsity Boys Boy
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105702218@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T173000
-DTEND;TZID=America/New_York:20261222T193000
-SUMMARY:Seneca at TBD (Junior Varsity Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104664333@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
@@ -3595,14 +3595,6 @@ DTEND;TZID=America/New_York:20261222T200000
 SUMMARY:Seneca at Pemberton Township High School (Varsity Boys Boys Wrest
  ling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105702059@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T183000
-DTEND;TZID=America/New_York:20261222T203000
-SUMMARY:Seneca at TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105325417@conference
@@ -4101,14 +4093,6 @@ DTSTART;TZID=America/New_York:20270118T090000
 DTEND;TZID=America/New_York:20270118T110000
 SUMMARY:Cherry Hill East at Cherokee (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105076166@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Seneca at TBD (Junior Varsity Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105679524@conference
@@ -4910,8 +4894,8 @@ UID:arb:105102883@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T110000
-SUMMARY:Seneca vs TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+SUMMARY:Cherry Hill East at Seneca (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105034195@conference

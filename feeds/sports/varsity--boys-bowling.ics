@@ -192,19 +192,19 @@ SUMMARY:Cherokee at Washington Township High School (Varsity Boys Boys Bo
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104819715@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T160000
+SUMMARY:Seneca vs Shawnee (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101466529@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T153000
 DTEND;TZID=America/New_York:20261209T173000
 SUMMARY:Eastern Regional vs Lenape (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104819715@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
-SUMMARY:Seneca vs Shawnee (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -283,15 +283,6 @@ SUMMARY:Cherokee vs Shawnee (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102737373@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T154500
-DTEND;TZID=America/New_York:20261214T174500
-SUMMARY:Gloucester Twp. Tech at Maple Shade High School (Varsity Boys Boy
- s Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105757281@conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261214
@@ -301,12 +292,29 @@ SUMMARY:Pennsauken Tech at Cinnaminson High School (Varsity Boys Boys Bow
 DESCRIPTION:Varsity Boys Boys Bowling - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105944422@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T170000
+SUMMARY:Pennsauken Tech at Doane Academy (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101740052@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T140000
 DTEND;TZID=America/New_York:20261216T160000
 SUMMARY:Camden Catholic at Eastern Regional (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102737373@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T154500
+DTEND;TZID=America/New_York:20261217T174500
+SUMMARY:Gloucester Twp. Tech at Maple Shade High School (Varsity Boys Boy
+ s Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104343590@conference
@@ -416,14 +424,6 @@ DTEND;TZID=America/New_York:20270105T174500
 SUMMARY:Eastern Regional vs Saint Augustine Prep School (Varsity Boys Boy
  s Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101466530@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T153000
-DTEND;TZID=America/New_York:20270107T173000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104820114@conference
@@ -681,6 +681,14 @@ DTEND;TZID=America/New_York:20270119T174500
 SUMMARY:Gloucester Twp. Tech vs BCIT-Westampton (Varsity Boys Boys Bowlin
  g)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941237@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T130000
+SUMMARY:Pennsauken Tech at TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102800649@conference

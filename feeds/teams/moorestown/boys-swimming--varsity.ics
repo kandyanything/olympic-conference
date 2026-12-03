@@ -34,18 +34,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105427714@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T180500
-DTEND;TZID=America/New_York:20261208T200500
+DTSTART;TZID=America/New_York:20261210T191500
+DTEND;TZID=America/New_York:20261210T211500
 SUMMARY:Eastern Regional at Moorestown (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:05 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105209658@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T193500
 DTEND;TZID=America/New_York:20261215T213500
-SUMMARY:Moorestown vs Rancocas Valley Regional High School (Varsity Boys 
- Boys Swimming)
+SUMMARY:Moorestown vs TBD (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -67,10 +66,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105253522@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T193000
-DTEND;TZID=America/New_York:20270105T213000
+DTSTART;TZID=America/New_York:20270105T193500
+DTEND;TZID=America/New_York:20270105T213500
 SUMMARY:Moorestown at Shawnee (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105886958@conference
@@ -96,6 +95,14 @@ DTEND;TZID=America/New_York:20270121T213000
 SUMMARY:Moorestown vs Haddonfield Memorial High School (Varsity Boys Boys
   Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105944915@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Moorestown vs TBD (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104089357@conference

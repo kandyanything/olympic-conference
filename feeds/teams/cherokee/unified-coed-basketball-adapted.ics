@@ -60,7 +60,7 @@ UID:arb:104949144@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball - Adapted)
+SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -70,6 +70,14 @@ DTSTART;TZID=America/New_York:20270201T150000
 DTEND;TZID=America/New_York:20270201T170000
 SUMMARY:Cherokee at Moorestown (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945800@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T150000
+DTEND;TZID=America/New_York:20270204T170000
+SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105899543@conference

@@ -27482,22 +27482,6 @@ SUMMARY:Camden vs Thrive Charter School (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105427693@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T180000
-DTEND;TZID=America/New_York:20261208T200000
-SUMMARY:Eastern Regional at Moorestown (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105427714@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T180500
-DTEND;TZID=America/New_York:20261208T200500
-SUMMARY:Eastern Regional at Moorestown (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:05 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102799212@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T191500
@@ -27515,6 +27499,22 @@ SUMMARY:Cherry Hill East vs Cherry Hill West (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104828696@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T160000
+SUMMARY:Seneca vs Shawnee (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104819715@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T140000
+DTEND;TZID=America/New_York:20261209T160000
+SUMMARY:Seneca vs Shawnee (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101528826@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T153000
@@ -27528,22 +27528,6 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T153000
 DTEND;TZID=America/New_York:20261209T173000
 SUMMARY:Eastern Regional vs Lenape (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104828696@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
-SUMMARY:Seneca vs Shawnee (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104819715@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
-SUMMARY:Seneca vs Shawnee (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -27659,6 +27643,15 @@ SUMMARY:Camden at Woodbury Junior Senior High School (Varsity Boys Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105939097@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T160000
+DTEND;TZID=America/New_York:20261209T180000
+SUMMARY:Cherry Hill West vs Haddon Township High School (Varsity Boys Boy
+ s Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104190092@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
@@ -27693,6 +27686,14 @@ DTEND;TZID=America/New_York:20261209T200000
 SUMMARY:Moorestown vs Clearview Regional High School (Varsity Boys Boys B
  asketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105427693@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T200000
+DTEND;TZID=America/New_York:20261209T220000
+SUMMARY:Eastern Regional at Moorestown (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 8:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105761022@conference
@@ -27939,6 +27940,14 @@ DTEND;TZID=America/New_York:20261210T200000
 SUMMARY:Bishop Eustace Prep vs Moorestown Friends School (Varsity Coed Co
  ed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105427714@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T191500
+DTEND;TZID=America/New_York:20261210T211500
+SUMMARY:Eastern Regional at Moorestown (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103522043@conference
@@ -28433,6 +28442,14 @@ SUMMARY:Cherry Hill West at TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105945117@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261213T100000
+DTEND;TZID=America/New_York:20261213T120000
+SUMMARY:Seneca at TBD (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105757286@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T033000
@@ -28558,24 +28575,6 @@ DTEND;TZID=America/New_York:20261214T174500
 SUMMARY:Cherry Hill West at Cinnaminson High School (Junior Varsity Girls
   Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102737523@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T154500
-DTEND;TZID=America/New_York:20261214T174500
-SUMMARY:Gloucester Twp. Tech at Maple Shade High School (Varsity Girls Gi
- rls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102737373@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T154500
-DTEND;TZID=America/New_York:20261214T174500
-SUMMARY:Gloucester Twp. Tech at Maple Shade High School (Varsity Boys Boy
- s Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104288058@conference
@@ -28735,6 +28734,22 @@ DTEND;VALUE=DATE:20261215
 SUMMARY:Pennsauken Tech at Cinnaminson High School (Varsity Boys Boys Bow
  ling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105944478@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T170000
+SUMMARY:Pennsauken Tech at Doane Academy (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105944422@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T170000
+SUMMARY:Pennsauken Tech at Doane Academy (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105161764@conference
@@ -29081,8 +29096,7 @@ UID:arb:105209658@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T193500
 DTEND;TZID=America/New_York:20261215T213500
-SUMMARY:Moorestown vs Rancocas Valley Regional High School (Varsity Boys 
- Boys Swimming)
+SUMMARY:Moorestown vs TBD (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -29254,6 +29268,14 @@ SUMMARY:Eastern Regional at Seneca (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105939986@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261216T180000
+DTEND;TZID=America/New_York:20261216T200000
+SUMMARY:Lenape at Paul VI High School (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105543375@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T180000
@@ -29363,6 +29385,24 @@ DTSTART;TZID=America/New_York:20261217T154500
 DTEND;TZID=America/New_York:20261217T174500
 SUMMARY:Eastern Regional vs Shawnee (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102737523@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T154500
+DTEND;TZID=America/New_York:20261217T174500
+SUMMARY:Gloucester Twp. Tech at Maple Shade High School (Varsity Girls Gi
+ rls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102737373@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T154500
+DTEND;TZID=America/New_York:20261217T174500
+SUMMARY:Gloucester Twp. Tech at Maple Shade High School (Varsity Boys Boy
+ s Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104589081@conference
@@ -29922,10 +29962,9 @@ UID:arb:105325251@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T113000
-SUMMARY:[Canceled] Cherokee at Absegami High School (Junior Varsity Boys 
- Boys Wrestling)
+SUMMARY:Cherokee at Absegami High School (Junior Varsity Boys Boys Wrestl
+ ing)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:30 AM
-STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105343939@conference
@@ -30049,6 +30088,14 @@ SUMMARY:Pennsauken Tech vs Gateway Regional High School (Junior Varsity B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101508150@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T113000
+DTEND;TZID=America/New_York:20261219T133000
+SUMMARY:Eastern Regional vs TBD (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104202624@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
@@ -30073,15 +30120,6 @@ DTEND;TZID=America/New_York:20261219T133000
 SUMMARY:Cherry Hill West vs West Deptford High School (Varsity Girls Girl
  s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101508150@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T113000
-DTEND;TZID=America/New_York:20261219T133000
-SUMMARY:Eastern Regional vs Winslow Township (Junior Varsity Girls Girls 
- Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105326102@conference
@@ -30157,6 +30195,15 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T140000
 DTEND;TZID=America/New_York:20261219T160000
 SUMMARY:Bishop Eustace Prep at TBD (Varsity Coed Coed Swimming)
+DESCRIPTION:Varsity Coed Coed Swimming - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105942525@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T140000
+DTEND;TZID=America/New_York:20261219T160000
+SUMMARY:Bishop Eustace Prep at Delran High School (Varsity Coed Coed Swim
+ ming)
 DESCRIPTION:Varsity Coed Coed Swimming - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -30242,11 +30289,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104935091@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T190000
-DTEND;TZID=America/New_York:20261219T210000
+DTSTART;TZID=America/New_York:20261219T193000
+DTEND;TZID=America/New_York:20261219T213000
 SUMMARY:Eastern Regional at Middle Township High School (Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105249970@conference
@@ -30811,15 +30858,6 @@ SUMMARY:Seneca at Shawnee (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105722155@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T154500
-DTEND;TZID=America/New_York:20261222T174500
-SUMMARY:Winslow Township at Williamstown High School (Junior Varsity Boys
-  Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102971797@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T160000
@@ -30933,32 +30971,6 @@ SUMMARY:Gloucester Twp. Tech vs Pennsauken Tech (Varsity Girls Girls Bask
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101818028@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T171500
-DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:Moorestown vs Paul VI High School (Junior Varsity Girls Girls Bas
- ketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105722143@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T171500
-DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:Winslow Township at Williamstown High School (Varsity Boys Boys B
- asketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105702218@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T173000
-DTEND;TZID=America/New_York:20261222T193000
-SUMMARY:Seneca at TBD (Junior Varsity Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102971736@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T173000
@@ -31050,14 +31062,6 @@ SUMMARY:Seneca at Pemberton Township High School (Varsity Boys Boys Wrest
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105702059@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T183000
-DTEND;TZID=America/New_York:20261222T203000
-SUMMARY:Seneca at TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105040922@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T190000
@@ -31072,14 +31076,6 @@ DTSTART;TZID=America/New_York:20261222T190000
 DTEND;TZID=America/New_York:20261222T210000
 SUMMARY:Camden Catholic vs Cherry Hill West (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101818040@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T190000
-DTEND;TZID=America/New_York:20261222T210000
-SUMMARY:Moorestown vs Paul VI High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105439549@conference
@@ -31116,15 +31112,6 @@ DTEND;VALUE=DATE:20261223
 SUMMARY:Cherry Hill West at Pemberton Township High School (Varsity Coed 
  Bowling - Adapted)
 DESCRIPTION:Varsity Coed Bowling - Adapted - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105722161@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Winslow Township at Williamstown High School (Freshman Boys Boys 
- Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102738105@conference
@@ -32225,6 +32212,14 @@ SUMMARY:Pennsauken Tech at Bordentown Regional High School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105161405@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T154500
+DTEND;TZID=America/New_York:20270105T174500
+SUMMARY:Lenape at TBD (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104550600@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T154500
@@ -32342,14 +32337,6 @@ SUMMARY:Eastern Regional vs Saint Augustine Prep School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105161557@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T154500
-DTEND;TZID=America/New_York:20270105T174500
-SUMMARY:Lenape at Winslow Township (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105038107@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T160000
@@ -32383,6 +32370,14 @@ DTEND;TZID=America/New_York:20270105T180000
 SUMMARY:Gloucester Twp. Tech vs West Deptford High School (Varsity Coed C
  oed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105161557@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T160000
+DTEND;TZID=America/New_York:20270105T180000
+SUMMARY:Lenape at Winslow Township (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104190139@conference
@@ -32511,14 +32506,6 @@ SUMMARY:Cherry Hill West at Paul VI High School (Junior Varsity Girls Gir
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105161405@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T171500
-DTEND;TZID=America/New_York:20270105T191500
-SUMMARY:Lenape at Winslow Township (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102909340@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T173000
@@ -32542,14 +32529,6 @@ DTSTART;TZID=America/New_York:20270105T173000
 DTEND;TZID=America/New_York:20270105T193000
 SUMMARY:Cherokee at Shawnee (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105253563@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T173000
-DTEND;TZID=America/New_York:20270105T193000
-SUMMARY:Moorestown at Shawnee (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105038145@conference
@@ -32636,12 +32615,20 @@ SUMMARY:Cherry Hill West at Paul VI High School (Varsity Girls Girls Bask
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105253522@conference
+UID:arb:105253563@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270105T193000
 DTEND;TZID=America/New_York:20270105T213000
+SUMMARY:Moorestown at Shawnee (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 7:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105253522@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T193500
+DTEND;TZID=America/New_York:20270105T213500
 SUMMARY:Moorestown at Shawnee (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105722415@conference
@@ -32830,22 +32817,6 @@ SUMMARY:Eastern Regional at Moorestown (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101528829@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T153000
-DTEND;TZID=America/New_York:20270107T173000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101466530@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T153000
-DTEND;TZID=America/New_York:20270107T173000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104829079@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T153000
@@ -32885,6 +32856,22 @@ DTSTART;TZID=America/New_York:20270107T153000
 DTEND;TZID=America/New_York:20270107T173000
 SUMMARY:Lenape at Saint Augustine Prep School (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104775600@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T154500
+DTEND;TZID=America/New_York:20270107T174500
+SUMMARY:Cherry Hill East vs TBD (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104775111@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T154500
+DTEND;TZID=America/New_York:20270107T174500
+SUMMARY:Cherry Hill East vs TBD (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104921992@conference
@@ -32942,24 +32929,6 @@ DTEND;TZID=America/New_York:20270107T174500
 SUMMARY:Cherokee at Cinnaminson High School (Freshman Girls Girls Basketb
  all)
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104775600@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T154500
-DTEND;TZID=America/New_York:20270107T174500
-SUMMARY:Cherry Hill East vs Winslow Township (Freshman Boys Boys Basketba
- ll)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104775111@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T154500
-DTEND;TZID=America/New_York:20270107T174500
-SUMMARY:Cherry Hill East vs Winslow Township (Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104551888@conference
@@ -33069,23 +33038,6 @@ DTSTART;TZID=America/New_York:20270107T160000
 DTEND;TZID=America/New_York:20270107T180000
 SUMMARY:Cherokee vs TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104745277@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T160000
-DTEND;TZID=America/New_York:20270107T180000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104744779@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T160000
-DTEND;TZID=America/New_York:20270107T180000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Track & Field - Indo
- or)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104959717@conference
@@ -33203,6 +33155,14 @@ SUMMARY:Eastern Regional at Lenape (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104775339@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T171500
+DTEND;TZID=America/New_York:20270107T191500
+SUMMARY:Cherry Hill East vs TBD (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105213552@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T171500
@@ -33218,15 +33178,6 @@ DTEND;TZID=America/New_York:20270107T191500
 SUMMARY:Camden Catholic vs Moorestown (Junior Varsity Girls Girls Basketb
  all)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104775339@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T171500
-DTEND;TZID=America/New_York:20270107T191500
-SUMMARY:Cherry Hill East vs Winslow Township (Junior Varsity Boys Boys Ba
- sketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101508147@conference
@@ -34123,15 +34074,6 @@ DTEND;TZID=America/New_York:20270109T163000
 SUMMARY:Moorestown at Ocean City High School (Junior Varsity Girls Girls 
  Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104583201@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T160000
-DTEND;TZID=America/New_York:20270109T180000
-SUMMARY:Winslow Township vs Timber Creek High School (Varsity Boys Boys B
- asketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101777640@conference
@@ -35600,6 +35542,14 @@ SUMMARY:Moorestown vs Warren Hills Regional High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104344711@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T150000
+DTEND;TZID=America/New_York:20270115T170000
+SUMMARY:Pennsauken Tech vs Doane Academy (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105765845@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T150000
@@ -35607,14 +35557,6 @@ DTEND;TZID=America/New_York:20270115T170000
 SUMMARY:Shawnee at Rancocas Valley Regional High School (Unified Coed Bas
  ketball)
 DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104344711@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270115T153000
-DTEND;TZID=America/New_York:20270115T173000
-SUMMARY:Pennsauken Tech vs Doane Academy (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104343743@conference
@@ -36245,6 +36187,15 @@ SUMMARY:Eastern Regional at Washington Township High School (Freshman Boy
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101501638@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270118T100000
+DTEND;TZID=America/New_York:20270118T120000
+SUMMARY:Shawnee at Haddon Township High School (Junior Varsity Girls Girl
+ s Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102693000@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270118T103000
@@ -36252,6 +36203,15 @@ DTEND;TZID=America/New_York:20270118T123000
 SUMMARY:Eastern Regional at Washington Township High School (Junior Varsi
  ty Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101506166@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270118T113000
+DTEND;TZID=America/New_York:20270118T133000
+SUMMARY:Shawnee at Haddon Township High School (Varsity Girls Girls Baske
+ tball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102692999@conference
@@ -36286,14 +36246,6 @@ DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Cherry Hill East at TBD (Junior Varsity Boys Boys Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105076166@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Seneca at TBD (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away
 END:VEVENT
 BEGIN:VEVENT
@@ -37057,6 +37009,22 @@ SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105941277@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T130000
+SUMMARY:Pennsauken Tech vs TBD (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941237@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T130000
+SUMMARY:Pennsauken Tech at TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102801033@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T130000
@@ -37128,6 +37096,14 @@ DTSTART;TZID=America/New_York:20270121T153000
 DTEND;TZID=America/New_York:20270121T173000
 SUMMARY:Eastern Regional at Lenape (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101482291@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T154500
+DTEND;TZID=America/New_York:20270121T174500
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104343098@conference
@@ -37203,15 +37179,6 @@ DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
 SUMMARY:Cherry Hill East at Eastside (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101482291@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T154500
-DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Eastern Regional at Winslow Township (Junior Varsity Girls Girls 
- Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101460443@conference
@@ -38084,6 +38051,14 @@ SUMMARY:Pennsauken Tech vs Gloucester Catholic (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105944405@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270123T120000
+DTEND;TZID=America/New_York:20270123T140000
+SUMMARY:Shawnee at Barnegat High School (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102215926@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270123T130000
@@ -38169,6 +38144,22 @@ DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Eastern Regional vs TBD (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945588@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Moorestown vs TBD (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Home
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105944915@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Moorestown vs TBD (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105077025@conference
@@ -38356,8 +38347,8 @@ UID:arb:105161546@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T160000
 DTEND;TZID=America/New_York:20270125T180000
-SUMMARY:Winslow Township vs Williamstown High School (Varsity Girls Girls
-  Basketball)
+SUMMARY:Winslow Township vs Pleasantville High School (Varsity Girls Girl
+ s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -39164,7 +39155,7 @@ UID:arb:104949144@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball - Adapted)
+SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -39172,8 +39163,8 @@ UID:arb:102924719@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball)
-DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
+SUMMARY:Cherokee at Eastern Regional (Unified Coed Basketball)
+DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104828702@conference
@@ -39644,15 +39635,6 @@ DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T190000
 SUMMARY:Cherry Hill East at TBD (Varsity Coed Coed Track & Field - Indoor)
 DESCRIPTION:Varsity Coed Coed Track & Field - Indoor - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104746512@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270129T170000
-DTEND;TZID=America/New_York:20270129T190000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Track & Field - Indo
- or)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104745022@conference
@@ -40903,6 +40885,14 @@ DTEND;TZID=America/New_York:20270204T160000
 SUMMARY:Gloucester Twp. Tech at Delran High School (Varsity Boys Boys Bow
  ling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945800@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T150000
+DTEND;TZID=America/New_York:20270204T170000
+SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102800814@conference
@@ -42541,14 +42531,6 @@ SUMMARY:Shawnee at Sterling High School (Freshman Girls Girls Basketball)
 DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105161506@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270211T154500
-DTEND;TZID=America/New_York:20270211T174500
-SUMMARY:Shawnee at Winslow Township (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103023196@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T154500
@@ -42589,6 +42571,14 @@ DTEND;TZID=America/New_York:20270211T180000
 SUMMARY:Pennsauken Tech at Camden Academy Charter School (Junior Varsity 
  Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105161506@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270211T160000
+DTEND;TZID=America/New_York:20270211T180000
+SUMMARY:Shawnee at Winslow Township (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103023159@conference
@@ -42883,8 +42873,8 @@ UID:arb:105102883@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270213T090000
 DTEND;TZID=America/New_York:20270213T110000
-SUMMARY:Seneca vs TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+SUMMARY:Cherry Hill East at Seneca (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104190233@conference
@@ -45554,20 +45544,21 @@ SUMMARY:Bishop Eustace Prep vs Saint Augustine Prep School (Junior Varsit
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101557687@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270405T154500
-DTEND;TZID=America/New_York:20270405T174500
-SUMMARY:Eastern Regional vs TBD (Junior Varsity Boys Boys Tennis)
-DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101557706@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270405T154500
 DTEND;TZID=America/New_York:20270405T174500
 SUMMARY:Cherokee at Eastern Regional (Varsity Boys Boys Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101557687@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T154500
+DTEND;TZID=America/New_York:20270405T174500
+SUMMARY:Cherry Hill East at Eastern Regional (Junior Varsity Boys Boys Te
+ nnis)
+DESCRIPTION:Junior Varsity Boys Boys Tennis - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563936@conference
@@ -48258,6 +48249,15 @@ SUMMARY:Eastern Regional vs Paul VI High School (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101557712@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270507T154500
+DTEND;TZID=America/New_York:20270507T174500
+SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
+ s Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101557703@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270507T154500
@@ -48282,15 +48282,6 @@ DTEND;TZID=America/New_York:20270507T174500
 SUMMARY:Pennsauken Tech at Pennsauken High School (Varsity Boys Boys Voll
  eyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101557712@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270507T160000
-DTEND;TZID=America/New_York:20270507T180000
-SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
- s Boys Lacrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104411122@conference
@@ -48322,11 +48313,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557716@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270507T180000
-DTEND;TZID=America/New_York:20270507T200000
+DTSTART;TZID=America/New_York:20270507T171500
+DTEND;TZID=America/New_York:20270507T191500
 SUMMARY:Eastern Regional at Haddonfield Memorial High School (Junior Vars
  ity Boys Boys Lacrosse)
-DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105592611@conference
@@ -48742,14 +48733,6 @@ SUMMARY:Winslow Township at Lindenwold High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:103851143@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270513T160000
-DTEND;TZID=America/New_York:20270513T180000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Lacrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105110354@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T160000
@@ -48766,6 +48749,14 @@ DTEND;TZID=America/New_York:20270513T180000
 SUMMARY:Eastern Regional vs Bordentown Regional High School (Varsity Girl
  s Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103851143@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T160000
+DTEND;TZID=America/New_York:20270513T180000
+SUMMARY:Eastern Regional at Shawnee (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104150990@conference
@@ -48797,7 +48788,7 @@ UID:arb:103851188@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T173000
 DTEND;TZID=America/New_York:20270513T193000
-SUMMARY:Eastern Regional at TBD (Junior Varsity Boys Boys Lacrosse)
+SUMMARY:Eastern Regional at Shawnee (Junior Varsity Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT

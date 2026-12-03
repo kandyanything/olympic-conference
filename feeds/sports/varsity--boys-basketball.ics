@@ -566,11 +566,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104935091@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T190000
-DTEND;TZID=America/New_York:20261219T210000
+DTSTART;TZID=America/New_York:20261219T193000
+DTEND;TZID=America/New_York:20261219T213000
 SUMMARY:Eastern Regional at Middle Township High School (Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104204524@conference
@@ -614,15 +614,6 @@ DTSTART;TZID=America/New_York:20261222T171500
 DTEND;TZID=America/New_York:20261222T191500
 SUMMARY:Eastside vs Lenape (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105722143@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T171500
-DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:Winslow Township at Williamstown High School (Varsity Boys Boys B
- asketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102923980@conference
@@ -956,8 +947,7 @@ UID:arb:104775111@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
-SUMMARY:Cherry Hill East vs Winslow Township (Varsity Boys Boys Basketbal
- l)
+SUMMARY:Cherry Hill East vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -1116,15 +1106,6 @@ DTEND;TZID=America/New_York:20270109T160000
 SUMMARY:Winslow Township vs Timber Creek High School (Varsity Boys Boys B
  asketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104583201@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T160000
-DTEND;TZID=America/New_York:20270109T180000
-SUMMARY:Winslow Township vs Timber Creek High School (Varsity Boys Boys B
- asketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105288543@conference

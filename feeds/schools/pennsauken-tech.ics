@@ -1273,6 +1273,22 @@ SUMMARY:Pennsauken Tech at Cinnaminson High School (Varsity Boys Boys Bow
 DESCRIPTION:Varsity Boys Boys Bowling - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105944478@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T170000
+SUMMARY:Pennsauken Tech at Doane Academy (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105944422@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T170000
+SUMMARY:Pennsauken Tech at Doane Academy (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104292414@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T154500
@@ -1646,10 +1662,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104344711@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270115T153000
-DTEND;TZID=America/New_York:20270115T173000
+DTSTART;TZID=America/New_York:20270115T150000
+DTEND;TZID=America/New_York:20270115T170000
 SUMMARY:Pennsauken Tech vs Doane Academy (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104343743@conference
@@ -1748,6 +1764,22 @@ DTEND;TZID=America/New_York:20270120T191500
 SUMMARY:Pennsauken Tech at Burlington Township High School (Junior Varsit
  y Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941277@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T130000
+SUMMARY:Pennsauken Tech vs TBD (Varsity Girls Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105941237@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T110000
+DTEND;TZID=America/New_York:20270121T130000
+SUMMARY:Pennsauken Tech at TBD (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104890342@conference

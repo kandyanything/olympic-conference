@@ -3891,10 +3891,9 @@ UID:arb:105325251@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T093000
 DTEND;TZID=America/New_York:20261219T113000
-SUMMARY:[Canceled] Cherokee at Absegami High School (Junior Varsity Boys 
- Boys Wrestling)
+SUMMARY:Cherokee at Absegami High School (Junior Varsity Boys Boys Wrestl
+ ing)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:30 AM
-STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105325254@conference
@@ -5139,7 +5138,7 @@ UID:arb:104949144@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball - Adapted)
+SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -5147,8 +5146,8 @@ UID:arb:102924719@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball)
-DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
+SUMMARY:Cherokee at Eastern Regional (Unified Coed Basketball)
+DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104956657@conference
@@ -5419,6 +5418,14 @@ DTEND;TZID=America/New_York:20270203T210000
 SUMMARY:Cherokee at La Salle College High School (Varsity Boys Boys Track
   & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105945800@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T150000
+DTEND;TZID=America/New_York:20270204T170000
+SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104009695@conference

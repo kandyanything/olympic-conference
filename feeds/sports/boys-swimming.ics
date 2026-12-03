@@ -100,20 +100,20 @@ SUMMARY:Shawnee vs Haddon Township High School (Varsity Boys Boys Swimmin
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105427714@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T180500
-DTEND;TZID=America/New_York:20261208T200500
-SUMMARY:Eastern Regional at Moorestown (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:05 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102799193@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T191500
 DTEND;TZID=America/New_York:20261208T211500
 SUMMARY:Cherry Hill East vs Cherry Hill West (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105427714@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T191500
+DTEND;TZID=America/New_York:20261210T211500
+SUMMARY:Eastern Regional at Moorestown (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102799154@conference
@@ -161,8 +161,7 @@ UID:arb:105209658@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T193500
 DTEND;TZID=America/New_York:20261215T213500
-SUMMARY:Moorestown vs Rancocas Valley Regional High School (Varsity Boys 
- Boys Swimming)
+SUMMARY:Moorestown vs TBD (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -268,10 +267,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105253522@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270105T193000
-DTEND;TZID=America/New_York:20270105T213000
+DTSTART;TZID=America/New_York:20270105T193500
+DTEND;TZID=America/New_York:20270105T213500
 SUMMARY:Moorestown at Shawnee (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:30 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105913716@conference
@@ -490,6 +489,14 @@ DTSTART;TZID=America/New_York:20270123T100000
 DTEND;TZID=America/New_York:20270123T120000
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105944915@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Moorestown vs TBD (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105296004@conference

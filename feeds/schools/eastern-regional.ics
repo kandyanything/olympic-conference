@@ -3275,22 +3275,6 @@ SUMMARY:Eastern Regional vs Moorestown (Varsity Coed Coed Chess)
 DESCRIPTION:Varsity Coed Coed Chess - Home - 2:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105427693@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T180000
-DTEND;TZID=America/New_York:20261208T200000
-SUMMARY:Eastern Regional at Moorestown (Varsity Girls Girls Swimming)
-DESCRIPTION:Varsity Girls Girls Swimming - Away - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105427714@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T180500
-DTEND;TZID=America/New_York:20261208T200500
-SUMMARY:Eastern Regional at Moorestown (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:05 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101528826@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T153000
@@ -3334,6 +3318,14 @@ SUMMARY:Eastern Regional vs Haddonfield Memorial High School (Freshman Bo
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105427693@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T200000
+DTEND;TZID=America/New_York:20261209T220000
+SUMMARY:Eastern Regional at Moorestown (Varsity Girls Girls Swimming)
+DESCRIPTION:Varsity Girls Girls Swimming - Away - 8:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105761022@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261210T150000
@@ -3358,6 +3350,14 @@ DTEND;TZID=America/New_York:20261210T180000
 SUMMARY:Eastern Regional at Ocean City High School (Junior Varsity Girls 
  Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105427714@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261210T191500
+DTEND;TZID=America/New_York:20261210T211500
+SUMMARY:Eastern Regional at Moorestown (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103522043@conference
@@ -3679,8 +3679,7 @@ UID:arb:101508150@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T113000
 DTEND;TZID=America/New_York:20261219T133000
-SUMMARY:Eastern Regional vs Winslow Township (Junior Varsity Girls Girls 
- Basketball)
+SUMMARY:Eastern Regional vs TBD (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -3694,11 +3693,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104935091@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T190000
-DTEND;TZID=America/New_York:20261219T210000
+DTSTART;TZID=America/New_York:20261219T193000
+DTEND;TZID=America/New_York:20261219T213000
 SUMMARY:Eastern Regional at Middle Township High School (Varsity Boys Boy
  s Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101528827@conference
@@ -4129,22 +4128,6 @@ SUMMARY:Eastern Regional at Moorestown (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101528829@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T153000
-DTEND;TZID=America/New_York:20270107T173000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101466530@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T153000
-DTEND;TZID=America/New_York:20270107T173000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104829079@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270107T153000
@@ -4167,23 +4150,6 @@ DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
 SUMMARY:Eastern Regional vs Lenape (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104745277@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T160000
-DTEND;TZID=America/New_York:20270107T180000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
-DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104744779@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T160000
-DTEND;TZID=America/New_York:20270107T180000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Track & Field - Indo
- or)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104983856@conference
@@ -4807,8 +4773,7 @@ UID:arb:101482291@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
 DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Eastern Regional at Winslow Township (Junior Varsity Girls Girls 
- Basketball)
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -5059,20 +5024,12 @@ SUMMARY:Eastern Regional vs Bishop Eustace Prep (Varsity Boys Boys Wrestl
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104949144@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T150000
-DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball - Adapted)
-DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102924719@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270128T150000
 DTEND;TZID=America/New_York:20270128T170000
-SUMMARY:Cherokee vs Eastern Regional (Unified Coed Basketball)
-DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
+SUMMARY:Cherokee at Eastern Regional (Unified Coed Basketball)
+DESCRIPTION:Unified Coed Basketball - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101517775@conference
@@ -5143,15 +5100,6 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T170000
 DTEND;TZID=America/New_York:20270129T190000
 SUMMARY:Camden at TBD (Varsity Girls Girls Track & Field - Indoor)
-DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104746512@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270129T170000
-DTEND;TZID=America/New_York:20270129T190000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Track & Field - Indo
- or)
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -6321,20 +6269,21 @@ SUMMARY:Eastern Regional vs Delran High School (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 11:15 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101557687@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270405T154500
-DTEND;TZID=America/New_York:20270405T174500
-SUMMARY:Eastern Regional vs TBD (Junior Varsity Boys Boys Tennis)
-DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101557706@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270405T154500
 DTEND;TZID=America/New_York:20270405T174500
 SUMMARY:Cherokee at Eastern Regional (Varsity Boys Boys Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101557687@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T154500
+DTEND;TZID=America/New_York:20270405T174500
+SUMMARY:Cherry Hill East at Eastern Regional (Junior Varsity Boys Boys Te
+ nnis)
+DESCRIPTION:Junior Varsity Boys Boys Tennis - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563936@conference
@@ -7522,6 +7471,15 @@ SUMMARY:Eastern Regional vs Paul VI High School (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101557712@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270507T154500
+DTEND;TZID=America/New_York:20270507T174500
+SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
+ s Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101557703@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270507T154500
@@ -7530,22 +7488,13 @@ SUMMARY:Eastern Regional vs Paul VI High School (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101557712@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270507T160000
-DTEND;TZID=America/New_York:20270507T180000
-SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
- s Boys Lacrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101557716@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270507T180000
-DTEND;TZID=America/New_York:20270507T200000
+DTSTART;TZID=America/New_York:20270507T171500
+DTEND;TZID=America/New_York:20270507T191500
 SUMMARY:Eastern Regional at Haddonfield Memorial High School (Junior Vars
  ity Boys Boys Lacrosse)
-DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104548951@conference
@@ -7726,14 +7675,6 @@ SUMMARY:Eastern Regional at Shawnee (Junior Varsity Boys Boys Tennis)
 DESCRIPTION:Junior Varsity Boys Boys Tennis - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:103851143@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270513T160000
-DTEND;TZID=America/New_York:20270513T180000
-SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Lacrosse)
-DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105110354@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T160000
@@ -7752,6 +7693,14 @@ SUMMARY:Eastern Regional vs Bordentown Regional High School (Varsity Girl
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:103851143@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270513T160000
+DTEND;TZID=America/New_York:20270513T180000
+SUMMARY:Eastern Regional at Shawnee (Varsity Boys Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101557737@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T171500
@@ -7764,7 +7713,7 @@ UID:arb:103851188@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T173000
 DTEND;TZID=America/New_York:20270513T193000
-SUMMARY:Eastern Regional at TBD (Junior Varsity Boys Boys Lacrosse)
+SUMMARY:Eastern Regional at Shawnee (Junior Varsity Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
