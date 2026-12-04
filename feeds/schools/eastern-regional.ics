@@ -7742,6 +7742,22 @@ SUMMARY:Eastern Regional at Shawnee (Junior Varsity Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101557709@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270517T154500
+DTEND;TZID=America/New_York:20270517T174500
+SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Tennis)
+DESCRIPTION:Varsity Boys Boys Tennis - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101557704@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270517T154500
+DTEND;TZID=America/New_York:20270517T174500
+SUMMARY:Eastern Regional vs TBD (Junior Varsity Boys Boys Tennis)
+DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103910620@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270517T154500
@@ -7757,23 +7773,6 @@ DTSTART;TZID=America/New_York:20270517T154500
 DTEND;TZID=America/New_York:20270517T174500
 SUMMARY:Eastern Regional vs Sterling High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101557709@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270517T154500
-DTEND;TZID=America/New_York:20270517T174500
-SUMMARY:Eastern Regional at Bishop Eustace Prep (Varsity Boys Boys Tennis)
-DESCRIPTION:Varsity Boys Boys Tennis - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101557704@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270517T154500
-DTEND;TZID=America/New_York:20270517T174500
-SUMMARY:Eastern Regional vs Bishop Eustace Prep (Junior Varsity Boys Boys
-  Tennis)
-DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104193856@conference

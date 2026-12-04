@@ -114,9 +114,10 @@ UID:arb:104758988@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270416T174500
 DTEND;TZID=America/New_York:20270416T194500
-SUMMARY:Bishop Eustace Prep at Ocean City High School (Junior Varsity Gir
- ls Girls Lacrosse)
+SUMMARY:[Canceled] Bishop Eustace Prep at Ocean City High School (Junior 
+ Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104373729@conference
@@ -206,6 +207,15 @@ DTEND;TZID=America/New_York:20270429T191500
 SUMMARY:Eastern Regional vs Moorestown (Junior Varsity Girls Girls Lacros
  se)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105993784@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270430T174500
+DTEND;TZID=America/New_York:20270430T194500
+SUMMARY:Bishop Eustace Prep at Ocean City High School (Junior Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104796039@conference
