@@ -41,6 +41,24 @@ SUMMARY:Bishop Eustace Prep at Winslow Township (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101426334@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T154500
+DTEND;TZID=America/New_York:20261215T174500
+SUMMARY:Winslow Township vs Bishop Eustace Prep (Freshman Boys Boys Baske
+ tball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101460428@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T171500
+DTEND;TZID=America/New_York:20261215T191500
+SUMMARY:Winslow Township vs Bishop Eustace Prep (Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105722014@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
@@ -113,14 +131,6 @@ SUMMARY:Winslow Township vs Bridgeton High School (Varsity Boys Boys Bask
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105722285@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T143000
-DTEND;TZID=America/New_York:20261229T163000
-SUMMARY:Winslow Township at TBD (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105921649@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T144500
@@ -128,6 +138,22 @@ DTEND;TZID=America/New_York:20261229T164500
 SUMMARY:Winslow Township at Glassboro High School (Varsity Boys Boys Bask
  etball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104635438@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T160000
+DTEND;TZID=America/New_York:20270105T180000
+SUMMARY:Winslow Township at Seneca (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104464629@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270105T160000
+DTEND;TZID=America/New_York:20270105T180000
+SUMMARY:Winslow Township at Seneca (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104431831@conference

@@ -3328,8 +3328,8 @@ UID:arb:105543227@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
-SUMMARY:Bishop Eustace Prep vs Shawnee (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+SUMMARY:Shawnee at TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105695155@conference
@@ -4938,6 +4938,14 @@ DTSTART;TZID=America/New_York:20270209T173000
 DTEND;TZID=America/New_York:20270209T193000
 SUMMARY:Cherry Hill West at Shawnee (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105965445@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270210T150000
+DTEND;TZID=America/New_York:20270210T170000
+SUMMARY:Cherokee vs Shawnee (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105182376@conference

@@ -23,15 +23,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:arb:101563998@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270330T160000
-DTEND;TZID=America/New_York:20270330T180000
-SUMMARY:Eastern Regional at Bishop Eustace Prep (Varsity Girls Girls Lacr
- osse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104372929@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T160000
@@ -94,12 +85,30 @@ SUMMARY:Bishop Eustace Prep vs Paul VI High School (Varsity Girls Girls L
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105971152@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270503T160000
+DTEND;TZID=America/New_York:20270503T180000
+SUMMARY:Bishop Eustace Prep vs Holy Spirit High School (Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104398606@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270506T160000
 DTEND;TZID=America/New_York:20270506T180000
 SUMMARY:Bishop Eustace Prep vs Moorestown (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105971085@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270508T110000
+DTEND;TZID=America/New_York:20270508T130000
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104398635@conference

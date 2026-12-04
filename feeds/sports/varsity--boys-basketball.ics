@@ -364,6 +364,15 @@ SUMMARY:Cherokee vs Eastside (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101460428@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T171500
+DTEND;TZID=America/New_York:20261215T191500
+SUMMARY:Winslow Township vs Bishop Eustace Prep (Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102923979@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T173000
@@ -537,15 +546,6 @@ SUMMARY:Camden Catholic at Central Regional High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104934957@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T173000
-DTEND;TZID=America/New_York:20261219T193000
-SUMMARY:Bishop Eustace Prep at Southern Regional High School (Varsity Boy
- s Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104934615@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T173000
@@ -553,6 +553,15 @@ DTEND;TZID=America/New_York:20261219T193000
 SUMMARY:Lenape at Clearview Regional High School (Varsity Boys Boys Baske
  tball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104934957@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T180000
+DTEND;TZID=America/New_York:20261219T200000
+SUMMARY:Bishop Eustace Prep at Southern Regional High School (Varsity Boy
+ s Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105146685@conference
@@ -770,14 +779,6 @@ DTEND;TZID=America/New_York:20261229T140000
 SUMMARY:Cherry Hill East vs KIPP Cooper Norcross Academy (Varsity Boys Bo
  ys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105722285@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261229T143000
-DTEND;TZID=America/New_York:20261229T163000
-SUMMARY:Winslow Township at TBD (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104270169@conference

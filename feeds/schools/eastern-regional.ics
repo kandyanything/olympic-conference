@@ -3231,6 +3231,14 @@ SUMMARY:Cherry Hill East vs Eastern Regional (Varsity Boys Boys Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 6:05 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101487216@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T160000
+DTEND;TZID=America/New_York:20261207T180000
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105153737@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T160000
@@ -3238,15 +3246,6 @@ DTEND;TZID=America/New_York:20261207T180000
 SUMMARY:Eastern Regional at Our Lady of Mercy Academy (Varsity Girls Girl
  s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101487216@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261207T160000
-DTEND;TZID=America/New_York:20261207T180000
-SUMMARY:Eastern Regional at Our Lady of Mercy Academy (Junior Varsity Gir
- ls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101461021@conference
@@ -4769,14 +4768,6 @@ SUMMARY:Eastern Regional at Lenape (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101482291@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T154500
-DTEND;TZID=America/New_York:20270121T174500
-SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101460443@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T154500
@@ -4795,6 +4786,15 @@ SUMMARY:Eastern Regional vs Winslow Township (Freshman Boys Boys Basketba
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101515161@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T160000
+DTEND;TZID=America/New_York:20270121T180000
+SUMMARY:Eastern Regional at Winslow Township (Varsity Girls Girls Basketb
+ all)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104231753@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270121T170000
@@ -4802,15 +4802,6 @@ DTEND;TZID=America/New_York:20270121T190000
 SUMMARY:Eastern Regional at Kingsway Regional High School (Varsity Girls 
  Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101515161@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T171500
-DTEND;TZID=America/New_York:20270121T191500
-SUMMARY:Eastern Regional at Winslow Township (Varsity Girls Girls Basketb
- all)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101439436@conference
@@ -5172,6 +5163,15 @@ DTEND;TZID=America/New_York:20270130T160000
 SUMMARY:Eastern Regional vs Haddon Township High School (Varsity Boys Boy
  s Swimming)
 DESCRIPTION:Varsity Boys Boys Swimming - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105966929@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Eastern Regional vs Lindenwold High School (Varsity Girls Girls W
+ restling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Home
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104994204@conference
@@ -6039,6 +6039,23 @@ SUMMARY:Eastern Regional vs Clearview Regional High School (Freshman Boys
 DESCRIPTION:Freshman Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105959697@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270323T154500
+DTEND;TZID=America/New_York:20270323T174500
+SUMMARY:Eastern Regional vs Overbrook High School (Junior Varsity Girls S
+ oftball)
+DESCRIPTION:Junior Varsity Girls Softball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105959694@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270323T154500
+DTEND;TZID=America/New_York:20270323T174500
+SUMMARY:Eastern Regional vs Overbrook High School (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104582826@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270323T160000
@@ -6164,8 +6181,7 @@ UID:arb:101563998@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T160000
 DTEND;TZID=America/New_York:20270330T180000
-SUMMARY:Eastern Regional at Bishop Eustace Prep (Varsity Girls Girls Lacr
- osse)
+SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -6182,16 +6198,32 @@ UID:arb:101570335@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Varsity Boys Baseball)
-DESCRIPTION:Varsity Boys Baseball - Home - 10:00 AM
+SUMMARY:Eastern Regional at TBD (Varsity Boys Baseball)
+DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563929@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 10:00 AM
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101563925@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T100000
+DTEND;TZID=America/New_York:20270401T120000
+SUMMARY:Eastern Regional at TBD (Varsity Girls Softball)
+DESCRIPTION:Varsity Girls Softball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101563923@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T100000
+DTEND;TZID=America/New_York:20270401T120000
+SUMMARY:Eastern Regional at TBD (Junior Varsity Boys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563927@conference
@@ -6200,22 +6232,6 @@ DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T120000
 SUMMARY:Cherokee at Eastern Regional (Freshman Boys Baseball)
 DESCRIPTION:Freshman Boys Baseball - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101563925@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270401T100000
-DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101563923@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270401T100000
-DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101570530@conference
@@ -6824,6 +6840,14 @@ SUMMARY:Eastern Regional at TBD (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101557664@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270419T154500
+DTEND;TZID=America/New_York:20270419T174500
+SUMMARY:Eastern Regional at TBD (Freshman Boys Baseball)
+DESCRIPTION:Freshman Boys Baseball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101564006@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270419T154500
@@ -6863,14 +6887,6 @@ DTSTART;TZID=America/New_York:20270419T154500
 DTEND;TZID=America/New_York:20270419T174500
 SUMMARY:Eastern Regional vs Cherokee (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101557664@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T154500
-DTEND;TZID=America/New_York:20270419T174500
-SUMMARY:Eastern Regional at Cherokee (Freshman Boys Baseball)
-DESCRIPTION:Freshman Boys Baseball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101564030@conference
@@ -7343,6 +7359,15 @@ SUMMARY:Eastern Regional at Kingsway Regional High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105971230@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270503T174500
+DTEND;TZID=America/New_York:20270503T194500
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101752240@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270504T123000
@@ -7404,6 +7429,24 @@ SUMMARY:Bishop Eustace Prep at Eastern Regional (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Away - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105965939@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T160000
+DTEND;TZID=America/New_York:20270505T180000
+SUMMARY:Eastern Regional at Paul VI High School (Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105965984@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T171500
+DTEND;TZID=America/New_York:20270505T191500
+SUMMARY:Eastern Regional at Paul VI High School (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104262598@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270506T154500
@@ -7418,15 +7461,6 @@ DTSTART;TZID=America/New_York:20270506T154500
 DTEND;TZID=America/New_York:20270506T174500
 SUMMARY:Eastern Regional vs Shawnee (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101564005@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270506T154500
-DTEND;TZID=America/New_York:20270506T174500
-SUMMARY:Eastern Regional at Paul VI High School (Varsity Girls Girls Lacr
- osse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563966@conference
@@ -7457,8 +7491,7 @@ UID:arb:101557734@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270506T171500
 DTEND;TZID=America/New_York:20270506T191500
-SUMMARY:Eastern Regional at Paul VI High School (Junior Varsity Girls Gir
- ls Lacrosse)
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -7497,6 +7530,15 @@ SUMMARY:Eastern Regional at Haddonfield Memorial High School (Junior Vars
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105971085@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270508T110000
+DTEND;TZID=America/New_York:20270508T130000
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104548951@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270508T110000
@@ -7513,6 +7555,15 @@ DTEND;TZID=America/New_York:20270508T130000
 SUMMARY:Eastern Regional at Egg Harbor Township High School (Varsity Girl
  s Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105971121@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270508T133000
+DTEND;TZID=America/New_York:20270508T153000
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105894791@conference

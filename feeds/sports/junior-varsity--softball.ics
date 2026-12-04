@@ -68,6 +68,15 @@ SUMMARY:Eastern Regional vs Cedar Creek High School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Softball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105959697@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270323T154500
+DTEND;TZID=America/New_York:20270323T174500
+SUMMARY:Eastern Regional vs Overbrook High School (Junior Varsity Girls S
+ oftball)
+DESCRIPTION:Junior Varsity Girls Softball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103036795@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270324T154500
@@ -106,8 +115,8 @@ UID:arb:101563929@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 10:00 AM
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Softball)
+DESCRIPTION:Junior Varsity Girls Softball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563936@conference

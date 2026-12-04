@@ -97,15 +97,6 @@ SUMMARY:Cherokee at Eastern Regional (Varsity Girls Girls Bowling)
 DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105272540@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261203T153000
-DTEND;TZID=America/New_York:20261203T173000
-SUMMARY:Pennsauken Tech at LEAP Academy University Charter (Varsity Girls
-  Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104107630@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261203T154500
@@ -258,23 +249,6 @@ SUMMARY:Shawnee vs Hammonton School District (Varsity Girls Girls Bowling)
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105757286@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T033000
-DTEND;TZID=America/New_York:20261214T053000
-SUMMARY:Pennsauken Tech at Cinnaminson High School (Varsity Girls Girls B
- owling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104157533@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261214T153000
-DTEND;TZID=America/New_York:20261214T173000
-SUMMARY:Pennsauken Tech at TBD (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101521917@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261214T153000
@@ -289,6 +263,15 @@ DTSTART;TZID=America/New_York:20261214T153000
 DTEND;TZID=America/New_York:20261214T173000
 SUMMARY:Lenape vs Seneca (Varsity Girls Girls Bowling)
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105757286@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261214T153000
+DTEND;TZID=America/New_York:20261214T173000
+SUMMARY:Pennsauken Tech at Cinnaminson High School (Varsity Girls Girls B
+ owling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104342312@conference
@@ -577,6 +560,15 @@ DTEND;TZID=America/New_York:20270111T174500
 SUMMARY:Gloucester Twp. Tech at Ewing High School (Varsity Girls Girls Bo
  wling)
 DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105272540@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270112T153000
+DTEND;TZID=America/New_York:20270112T173000
+SUMMARY:Pennsauken Tech at LEAP Academy University Charter (Varsity Girls
+  Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102801180@conference

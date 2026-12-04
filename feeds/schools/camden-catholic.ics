@@ -2215,15 +2215,6 @@ SUMMARY:Camden Catholic vs Paul VI High School (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102126607@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T154500
-DTEND;TZID=America/New_York:20261217T174500
-SUMMARY:Camden Catholic at Paul VI High School (Freshman Boys Boys Basket
- ball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101817916@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
@@ -2231,15 +2222,6 @@ DTEND;TZID=America/New_York:20261217T174500
 SUMMARY:Camden Catholic vs Paul VI High School (Freshman Girls Girls Bask
  etball)
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105903079@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T171500
-DTEND;TZID=America/New_York:20261217T191500
-SUMMARY:Camden Catholic at Paul VI High School (Junior Varsity Boys Boys 
- Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101817952@conference
@@ -2664,6 +2646,15 @@ SUMMARY:Camden Catholic vs Vineland High School (Varsity Girls Girls Bask
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101777640@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T110000
+SUMMARY:Camden Catholic at Paul VI High School (Junior Varsity Boys Boys 
+ Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105500995@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T100000
@@ -2671,6 +2662,15 @@ DTEND;TZID=America/New_York:20270109T120000
 SUMMARY:Camden Catholic vs Haddonfield Memorial High School (Freshman Boy
  s Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101777623@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+SUMMARY:Camden Catholic at Paul VI High School (Varsity Boys Boys Wrestli
+ ng)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105500980@conference
@@ -2697,24 +2697,6 @@ DTEND;TZID=America/New_York:20270109T150000
 SUMMARY:Camden Catholic vs Haddonfield Memorial High School (Varsity Boys
   Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101777640@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T170000
-DTEND;TZID=America/New_York:20270109T190000
-SUMMARY:Camden Catholic at Paul VI High School (Junior Varsity Boys Boys 
- Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101777623@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T180000
-DTEND;TZID=America/New_York:20270109T200000
-SUMMARY:Camden Catholic at Paul VI High School (Varsity Boys Boys Wrestli
- ng)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104340617@conference
@@ -3390,15 +3372,6 @@ DTSTART;TZID=America/New_York:20270211T154500
 DTEND;TZID=America/New_York:20270211T174500
 SUMMARY:Camden Catholic at TBD (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105149175@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270211T154500
-DTEND;TZID=America/New_York:20270211T174500
-SUMMARY:Bishop Eustace Prep at Camden Catholic (Junior Varsity Boys Boys 
- Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105038122@conference

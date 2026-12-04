@@ -2042,6 +2042,15 @@ SUMMARY:Bishop Eustace Prep at West Deptford High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105971934@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T163000
+DTEND;TZID=America/New_York:20261207T183000
+SUMMARY:Bishop Eustace Prep at Hunterdon Central Reg. High School (Junior
+  Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105040870@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T163000
@@ -2083,14 +2092,6 @@ DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
 SUMMARY:Bishop Eustace Prep vs TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105543227@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T090000
-DTEND;TZID=America/New_York:20261212T110000
-SUMMARY:Bishop Eustace Prep vs Shawnee (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -2137,6 +2138,24 @@ SUMMARY:Bishop Eustace Prep at Winslow Township (Junior Varsity Boys Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101426334@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T154500
+DTEND;TZID=America/New_York:20261215T174500
+SUMMARY:Winslow Township vs Bishop Eustace Prep (Freshman Boys Boys Baske
+ tball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101460428@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T171500
+DTEND;TZID=America/New_York:20261215T191500
+SUMMARY:Winslow Township vs Bishop Eustace Prep (Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104629922@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261216T190000
@@ -2164,14 +2183,6 @@ SUMMARY:Bishop Eustace Prep vs Eastside (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104265960@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T140000
-DTEND;TZID=America/New_York:20261219T160000
-SUMMARY:Bishop Eustace Prep at TBD (Varsity Coed Coed Swimming)
-DESCRIPTION:Varsity Coed Coed Swimming - Away - 2:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105942525@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T140000
@@ -2192,11 +2203,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104934957@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T173000
-DTEND;TZID=America/New_York:20261219T193000
+DTSTART;TZID=America/New_York:20261219T180000
+DTEND;TZID=America/New_York:20261219T200000
 SUMMARY:Bishop Eustace Prep at Southern Regional High School (Varsity Boy
  s Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:30 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102971797@conference
@@ -2839,8 +2850,7 @@ UID:arb:105149175@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T154500
 DTEND;TZID=America/New_York:20270211T174500
-SUMMARY:Bishop Eustace Prep at Camden Catholic (Junior Varsity Boys Boys 
- Basketball)
+SUMMARY:Bishop Eustace Prep at TBD (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -2975,15 +2985,6 @@ SUMMARY:Bishop Eustace Prep vs Moorestown (Varsity Boys Boys Golf)
 DESCRIPTION:Varsity Boys Boys Golf - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101563998@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270330T160000
-DTEND;TZID=America/New_York:20270330T180000
-SUMMARY:Eastern Regional at Bishop Eustace Prep (Varsity Girls Girls Lacr
- osse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101557721@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T171500
@@ -2997,8 +2998,8 @@ UID:arb:104410892@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270331T161500
 DTEND;TZID=America/New_York:20270331T181500
-SUMMARY:[Postponed] Bishop Eustace Prep vs Cherokee (Varsity Boys Boys La
- crosse)
+SUMMARY:[Canceled] Bishop Eustace Prep vs Cherokee (Varsity Boys Boys Lac
+ rosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:15 PM
 STATUS:CANCELLED
 END:VEVENT
@@ -3313,6 +3314,24 @@ SUMMARY:Bishop Eustace Prep vs Paul VI High School (Varsity Boys Boys Gol
 DESCRIPTION:Varsity Boys Boys Golf - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105971152@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270503T160000
+DTEND;TZID=America/New_York:20270503T180000
+SUMMARY:Bishop Eustace Prep vs Holy Spirit High School (Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105971230@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270503T174500
+DTEND;TZID=America/New_York:20270503T194500
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104411028@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270504T161500
@@ -3353,6 +3372,24 @@ DTEND;TZID=America/New_York:20270507T181500
 SUMMARY:Bishop Eustace Prep vs Cherry Hill East (Varsity Boys Boys Lacros
  se)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105971085@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270508T110000
+DTEND;TZID=America/New_York:20270508T130000
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105971121@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270508T133000
+DTEND;TZID=America/New_York:20270508T153000
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104071608@conference

@@ -67,14 +67,6 @@ SUMMARY:Moorestown at Riverside High School (Middle School Boys Boys Wres
 DESCRIPTION:Middle School Boys Boys Wrestling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104398723@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261208T160000
-DTEND;TZID=America/New_York:20261208T180000
-SUMMARY:Seneca vs Cinnaminson High School (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105939097@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
@@ -91,6 +83,15 @@ DTEND;TZID=America/New_York:20261210T173000
 SUMMARY:Moorestown vs Cinnaminson High School (Varsity Boys Boys Wrestlin
  g)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105958719@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T083000
+DTEND;TZID=America/New_York:20261212T103000
+SUMMARY:Moorestown at Haddonfield Memorial High School (Junior Varsity Bo
+ ys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104629974@conference
@@ -113,16 +114,7 @@ UID:arb:105543227@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261212T090000
 DTEND;TZID=America/New_York:20261212T110000
-SUMMARY:Bishop Eustace Prep vs Shawnee (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:103571443@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261212T090000
-DTEND;TZID=America/New_York:20261212T110000
-SUMMARY:Moorestown at Haddonfield Memorial High School (Varsity Boys Boys
-  Wrestling)
+SUMMARY:Shawnee at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
@@ -140,6 +132,15 @@ DTSTART;TZID=America/New_York:20261212T103000
 DTEND;TZID=America/New_York:20261212T123000
 SUMMARY:Bishop Eustace Prep vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:103571443@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261212T110000
+DTEND;TZID=America/New_York:20261212T130000
+SUMMARY:Moorestown at Haddonfield Memorial High School (Varsity Boys Boys
+  Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104629978@conference
@@ -616,14 +617,6 @@ SUMMARY:Shawnee at Delran High School (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102385249@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Moorestown at Riverside High School (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105075822@conference
 DTSTAMP:20250801T000000Z
 DTSTART;VALUE=DATE:20261230
@@ -865,6 +858,15 @@ SUMMARY:Shawnee vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101777640@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T090000
+DTEND;TZID=America/New_York:20270109T110000
+SUMMARY:Camden Catholic at Paul VI High School (Junior Varsity Boys Boys 
+ Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104107136@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T090000
@@ -888,6 +890,15 @@ DTSTART;TZID=America/New_York:20270109T093000
 DTEND;TZID=America/New_York:20270109T113000
 SUMMARY:Shawnee vs TBD (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 9:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101777623@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+SUMMARY:Camden Catholic at Paul VI High School (Varsity Boys Boys Wrestli
+ ng)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104332871@conference
@@ -936,24 +947,6 @@ DTSTART;TZID=America/New_York:20270109T120000
 DTEND;TZID=America/New_York:20270109T140000
 SUMMARY:Shawnee vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101777640@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T170000
-DTEND;TZID=America/New_York:20270109T190000
-SUMMARY:Camden Catholic at Paul VI High School (Junior Varsity Boys Boys 
- Wrestling)
-DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101777623@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270109T180000
-DTEND;TZID=America/New_York:20270109T200000
-SUMMARY:Camden Catholic at Paul VI High School (Varsity Boys Boys Wrestli
- ng)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104411242@conference
@@ -1092,21 +1085,21 @@ SUMMARY:Cherokee at Williamstown High School (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104687802@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270115T083000
-DTEND;TZID=America/New_York:20270115T103000
-SUMMARY:Moorestown vs Warren Hills Regional High School (Varsity Boys Boy
- s Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 8:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105512591@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270115T160000
 DTEND;TZID=America/New_York:20270115T180000
 SUMMARY:Moorestown vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104687802@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T164500
+DTEND;TZID=America/New_York:20270115T184500
+SUMMARY:Moorestown vs Warren Hills Regional High School (Varsity Boys Boy
+ s Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105805657@conference
@@ -1367,14 +1360,6 @@ SUMMARY:Cherry Hill West vs Lenape (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105517507@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270122T100000
-DTEND;TZID=America/New_York:20270122T120000
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105249382@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270122T160000
@@ -1399,6 +1384,14 @@ DTEND;TZID=America/New_York:20270122T180000
 SUMMARY:Lenape vs Bordentown Regional High School (Varsity Boys Boys Wres
  tling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105517507@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270122T170000
+DTEND;TZID=America/New_York:20270122T190000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104107293@conference

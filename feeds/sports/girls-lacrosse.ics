@@ -36,8 +36,7 @@ UID:arb:101563998@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T160000
 DTEND;TZID=America/New_York:20270330T180000
-SUMMARY:Eastern Regional at Bishop Eustace Prep (Varsity Girls Girls Lacr
- osse)
+SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -474,6 +473,15 @@ SUMMARY:Eastern Regional at Seneca (Freshman Girls Girls Lacrosse)
 DESCRIPTION:Freshman Girls Girls Lacrosse - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105971152@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270503T160000
+DTEND;TZID=America/New_York:20270503T180000
+SUMMARY:Bishop Eustace Prep vs Holy Spirit High School (Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104796001@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T160000
@@ -492,13 +500,31 @@ SUMMARY:Eastern Regional at Kingsway Regional High School (Junior Varsity
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101564005@conference
+UID:arb:105971230@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270506T154500
-DTEND;TZID=America/New_York:20270506T174500
+DTSTART;TZID=America/New_York:20270503T174500
+DTEND;TZID=America/New_York:20270503T194500
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105965939@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T160000
+DTEND;TZID=America/New_York:20270505T180000
 SUMMARY:Eastern Regional at Paul VI High School (Varsity Girls Girls Lacr
  osse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105965984@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T171500
+DTEND;TZID=America/New_York:20270505T191500
+SUMMARY:Eastern Regional at Paul VI High School (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104398606@conference
@@ -513,8 +539,7 @@ UID:arb:101557734@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270506T171500
 DTEND;TZID=America/New_York:20270506T191500
-SUMMARY:Eastern Regional at Paul VI High School (Junior Varsity Girls Gir
- ls Lacrosse)
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -536,6 +561,15 @@ SUMMARY:Seneca at Mainland Regional High School (Varsity Girls Girls Lacr
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105971085@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270508T110000
+DTEND;TZID=America/New_York:20270508T130000
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104611518@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270508T113000
@@ -543,6 +577,15 @@ DTEND;TZID=America/New_York:20270508T133000
 SUMMARY:Seneca at Mainland Regional High School (Junior Varsity Girls Gir
  ls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105971121@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270508T133000
+DTEND;TZID=America/New_York:20270508T153000
+SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103441862@conference

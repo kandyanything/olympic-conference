@@ -4948,10 +4948,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105517507@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270122T100000
-DTEND;TZID=America/New_York:20270122T120000
+DTSTART;TZID=America/New_York:20270122T170000
+DTEND;TZID=America/New_York:20270122T190000
 SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105541201@conference
@@ -5718,6 +5718,14 @@ SUMMARY:Cherokee vs Seneca (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105965445@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270210T150000
+DTEND;TZID=America/New_York:20270210T170000
+SUMMARY:Cherokee vs Shawnee (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104922147@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T154500
@@ -6015,14 +6023,6 @@ SUMMARY:Cherokee at Bordentown Regional High School (Varsity Boys Basebal
 DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105520024@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270323T160000
-DTEND;TZID=America/New_York:20270323T180000
-SUMMARY:Cherokee at Paul VI High School (Varsity Boys Boys Golf)
-DESCRIPTION:Varsity Boys Boys Golf - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104368412@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T154500
@@ -6060,8 +6060,8 @@ UID:arb:104410892@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270331T161500
 DTEND;TZID=America/New_York:20270331T181500
-SUMMARY:[Postponed] Bishop Eustace Prep vs Cherokee (Varsity Boys Boys La
- crosse)
+SUMMARY:[Canceled] Bishop Eustace Prep vs Cherokee (Varsity Boys Boys Lac
+ rosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:15 PM
 STATUS:CANCELLED
 END:VEVENT
@@ -6074,44 +6074,12 @@ SUMMARY:Cherokee at Shawnee (Varsity Boys Boys Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101570335@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270401T100000
-DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Varsity Boys Baseball)
-DESCRIPTION:Varsity Boys Baseball - Home - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101563929@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270401T100000
-DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Girls Softball)
-DESCRIPTION:Junior Varsity Girls Softball - Home - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101563927@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T100000
 DTEND;TZID=America/New_York:20270401T120000
 SUMMARY:Cherokee at Eastern Regional (Freshman Boys Baseball)
 DESCRIPTION:Freshman Boys Baseball - Away - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101563925@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270401T100000
-DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Softball)
-DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101563923@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270401T100000
-DTEND;TZID=America/New_York:20270401T120000
-SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105222357@conference
@@ -6228,14 +6196,6 @@ DTSTART;TZID=America/New_York:20270419T154500
 DTEND;TZID=America/New_York:20270419T174500
 SUMMARY:Eastern Regional vs Cherokee (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101557664@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T154500
-DTEND;TZID=America/New_York:20270419T174500
-SUMMARY:Eastern Regional at Cherokee (Freshman Boys Baseball)
-DESCRIPTION:Freshman Boys Baseball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101564030@conference
