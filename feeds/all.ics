@@ -26986,6 +26986,14 @@ SUMMARY:Cherry Hill East at Haddonfield Memorial High School (Varsity Gir
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105981498@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T154500
+DTEND;TZID=America/New_York:20261207T174500
+SUMMARY:Cherry Hill West vs Lenape (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105033943@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T154500
@@ -39931,6 +39939,15 @@ SUMMARY:Shawnee vs Overbrook High School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105980396@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T110000
+DTEND;TZID=America/New_York:20270130T130000
+SUMMARY:Winslow Township at Salem High School (Junior Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105409415@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T111500
@@ -40009,6 +40026,15 @@ DTEND;TZID=America/New_York:20270130T140000
 SUMMARY:Winslow Township vs Salem High School (Varsity Boys Boys Basketba
  ll)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 12:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105980397@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T123000
+DTEND;TZID=America/New_York:20270130T143000
+SUMMARY:Winslow Township at Salem High School (Varsity Boys Boys Basketba
+ ll)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104776081@conference
@@ -45250,14 +45276,6 @@ SUMMARY:Eastern Regional vs Winslow Township (Junior Varsity Boys Boys Te
 DESCRIPTION:Junior Varsity Boys Boys Tennis - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101563998@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270330T160000
-DTEND;TZID=America/New_York:20270330T180000
-SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Lacrosse)
-DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101286667@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T160000
@@ -45274,15 +45292,6 @@ DTEND;TZID=America/New_York:20270330T191500
 SUMMARY:Cherry Hill East at Sterling High School (Varsity Boys Boys Volle
  yball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101557721@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270330T171500
-DTEND;TZID=America/New_York:20270330T191500
-SUMMARY:Eastern Regional at Bishop Eustace Prep (Junior Varsity Girls Gir
- ls Lacrosse)
-DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105296966@conference
@@ -47967,8 +47976,7 @@ UID:arb:105971230@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270503T174500
 DTEND;TZID=America/New_York:20270503T194500
-SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
- ls Lacrosse)
+SUMMARY:Bishop Eustace Prep vs TBD (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
