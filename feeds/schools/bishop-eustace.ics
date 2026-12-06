@@ -2042,6 +2042,23 @@ SUMMARY:Bishop Eustace Prep at West Deptford High School (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105040870@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T160000
+DTEND;TZID=America/New_York:20261207T180000
+SUMMARY:Bishop Eustace Prep at Hunterdon Central Reg. High School (Varsit
+ y Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106005821@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261207T163000
+DTEND;TZID=America/New_York:20261207T183000
+SUMMARY:Bishop Eustace Prep at TBD (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105971934@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261207T163000
@@ -2049,15 +2066,6 @@ DTEND;TZID=America/New_York:20261207T183000
 SUMMARY:Bishop Eustace Prep at Hunterdon Central Reg. High School (Junior
   Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105040870@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261207T163000
-DTEND;TZID=America/New_York:20261207T183000
-SUMMARY:Bishop Eustace Prep at Hunterdon Central Reg. High School (Varsit
- y Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105072153@conference
@@ -2085,6 +2093,15 @@ DTEND;TZID=America/New_York:20261210T200000
 SUMMARY:Bishop Eustace Prep vs Moorestown Friends School (Varsity Coed Co
  ed Swimming)
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106010027@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T160000
+DTEND;TZID=America/New_York:20261211T180000
+SUMMARY:Bishop Eustace Prep vs Piscataway High School (Varsity Girls Girl
+ s Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104629974@conference
@@ -2214,9 +2231,10 @@ UID:arb:102971797@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T160000
 DTEND;TZID=America/New_York:20261222T180000
-SUMMARY:Bishop Eustace Prep at Camden (Junior Varsity Girls Girls Basketb
- all)
+SUMMARY:[Canceled] Bishop Eustace Prep at Camden (Junior Varsity Girls Gi
+ rls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102971736@conference
@@ -2844,6 +2862,15 @@ DTSTART;TZID=America/New_York:20270209T180000
 DTEND;TZID=America/New_York:20270209T200000
 SUMMARY:Bishop Eustace Prep vs Cherokee (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106008731@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270211T154500
+DTEND;TZID=America/New_York:20270211T174500
+SUMMARY:Bishop Eustace Prep at Camden Catholic (Varsity Boys Boys Basketb
+ all)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105038122@conference

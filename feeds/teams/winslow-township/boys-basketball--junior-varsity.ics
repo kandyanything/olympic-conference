@@ -36,9 +36,10 @@ UID:arb:105722014@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T154500
 DTEND;TZID=America/New_York:20261217T174500
-SUMMARY:Winslow Township vs LEAP Academy University Charter (Junior Varsi
- ty Boys Boys Basketball)
+SUMMARY:[Canceled] Winslow Township vs LEAP Academy University Charter (J
+ unior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105161766@conference
@@ -73,6 +74,15 @@ DTSTART;TZID=America/New_York:20270106T154500
 DTEND;TZID=America/New_York:20270106T174500
 SUMMARY:Winslow Township at TBD (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104775339@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T171500
+DTEND;TZID=America/New_York:20270107T191500
+SUMMARY:Cherry Hill East vs Winslow Township (Junior Varsity Boys Boys Ba
+ sketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105161780@conference
