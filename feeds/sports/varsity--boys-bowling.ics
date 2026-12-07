@@ -156,6 +156,14 @@ SUMMARY:Shawnee vs Saint Augustine Prep School (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101466529@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261208T153000
+DTEND;TZID=America/New_York:20261208T173000
+SUMMARY:Eastern Regional vs Lenape (Varsity Boys Boys Bowling)
+DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102737026@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261208T154500
@@ -189,14 +197,6 @@ DTSTART;TZID=America/New_York:20261209T140000
 DTEND;TZID=America/New_York:20261209T160000
 SUMMARY:Seneca vs Shawnee (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 2:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101466529@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261209T153000
-DTEND;TZID=America/New_York:20261209T173000
-SUMMARY:Eastern Regional vs Lenape (Varsity Boys Boys Bowling)
-DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104223390@conference

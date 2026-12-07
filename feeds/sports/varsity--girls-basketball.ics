@@ -1574,11 +1574,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:104455935@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270125T170000
-DTEND;TZID=America/New_York:20270125T190000
+DTSTART;TZID=America/New_York:20270125T161500
+DTEND;TZID=America/New_York:20270125T181500
 SUMMARY:Pennsauken Tech at Pemberton Township High School (Varsity Girls 
  Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104022823@conference
@@ -1910,6 +1910,15 @@ SUMMARY:Cherry Hill West vs Bishop Eustace Prep (Varsity Girls Girls Bask
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105343903@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270204T154500
+DTEND;TZID=America/New_York:20270204T174500
+SUMMARY:Pennsauken Tech vs Pemberton Township High School (Varsity Girls 
+ Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104684112@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270204T160000
@@ -1917,15 +1926,6 @@ DTEND;TZID=America/New_York:20270204T180000
 SUMMARY:Gloucester Twp. Tech at Oakcrest High School (Varsity Girls Girls
   Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105343903@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270204T171500
-DTEND;TZID=America/New_York:20270204T191500
-SUMMARY:Pennsauken Tech vs Pemberton Township High School (Varsity Girls 
- Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104559974@conference
@@ -2416,14 +2416,6 @@ DTEND;TZID=America/New_York:20270220T133000
 SUMMARY:Cherokee at Rancocas Valley Regional High School (Varsity Girls G
  irls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105723300@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270220T154500
-DTEND;TZID=America/New_York:20270220T174500
-SUMMARY:Winslow Township at TBD (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105252283@conference
