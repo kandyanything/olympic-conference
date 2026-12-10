@@ -180,6 +180,15 @@ SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104442882@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261209T154500
+DTEND;TZID=America/New_York:20261209T174500
+SUMMARY:Seneca at Florence Township Memorial High School (Varsity Boys Bo
+ ys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104842087@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261209T160000
@@ -445,8 +454,8 @@ UID:arb:104431830@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T190000
-SUMMARY:Seneca vs Moorestown (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
+SUMMARY:Moorestown at Seneca (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104589541@conference
@@ -536,21 +545,21 @@ SUMMARY:Pennsauken Tech vs Gateway Regional High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104934692@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T143000
-DTEND;TZID=America/New_York:20261219T163000
-SUMMARY:Moorestown vs Mainland Regional High School (Varsity Boys Boys Ba
- sketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104919684@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T150000
 DTEND;TZID=America/New_York:20261219T170000
 SUMMARY:Cherokee vs Deptford Township High School (Varsity Boys Boys Bask
  etball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104934692@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T150000
+DTEND;TZID=America/New_York:20261219T170000
+SUMMARY:Moorestown vs Mainland Regional High School (Varsity Boys Boys Ba
+ sketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -708,6 +717,15 @@ DTEND;TZID=America/New_York:20261223T210000
 SUMMARY:Camden vs Roman Catholic High School (Varsity Boys Boys Basketbal
  l)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106086706@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T100000
+DTEND;TZID=America/New_York:20261228T120000
+SUMMARY:Gloucester Twp. Tech at Paulsboro High School (Varsity Boys Boys 
+ Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105574973@conference
@@ -2096,15 +2114,6 @@ DTEND;TZID=America/New_York:20270206T140000
 SUMMARY:Cherry Hill East at Cedar Creek High School (Varsity Boys Boys Ba
  sketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105248069@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270206T140000
-DTEND;TZID=America/New_York:20270206T160000
-SUMMARY:Moorestown at Ocean City High School (Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104098892@conference

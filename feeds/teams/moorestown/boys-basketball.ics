@@ -111,21 +111,37 @@ SUMMARY:Moorestown at Rancocas Valley Regional High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:104635437@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T154500
+DTEND;TZID=America/New_York:20261217T174500
+SUMMARY:Moorestown at Seneca (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104464628@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261217T154500
+DTEND;TZID=America/New_York:20261217T174500
+SUMMARY:Moorestown at Seneca (Junior Varsity Boys Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104431830@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261217T170000
 DTEND;TZID=America/New_York:20261217T190000
-SUMMARY:Seneca vs Moorestown (Varsity Boys Boys Basketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:00 PM
+SUMMARY:Moorestown at Seneca (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104934692@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T143000
-DTEND;TZID=America/New_York:20261219T163000
+DTSTART;TZID=America/New_York:20261219T150000
+DTEND;TZID=America/New_York:20261219T170000
 SUMMARY:Moorestown vs Mainland Regional High School (Varsity Boys Boys Ba
  sketball)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 2:30 PM
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104921279@conference
@@ -204,11 +220,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:105085662@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T160000
-DTEND;TZID=America/New_York:20270108T180000
+DTSTART;TZID=America/New_York:20270108T154500
+DTEND;TZID=America/New_York:20270108T174500
 SUMMARY:Moorestown vs Haddon Heights Jr/Sr High School (Junior Varsity Bo
  ys Boys Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:00 PM
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105085861@conference
@@ -454,33 +470,6 @@ SUMMARY:Moorestown vs Delran High School (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105273022@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270206T110000
-DTEND;TZID=America/New_York:20270206T130000
-SUMMARY:Moorestown at Ocean City High School (Freshman Boys Boys Basketba
- ll)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 11:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105272887@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270206T123000
-DTEND;TZID=America/New_York:20270206T143000
-SUMMARY:Moorestown at Ocean City High School (Junior Varsity Boys Boys Ba
- sketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 12:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105248069@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270206T140000
-DTEND;TZID=America/New_York:20270206T160000
-SUMMARY:Moorestown at Ocean City High School (Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Varsity Boys Boys Basketball - Away - 2:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106010704@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270208T154500
@@ -512,14 +501,6 @@ DTSTART;TZID=America/New_York:20270209T171500
 DTEND;TZID=America/New_York:20270209T191500
 SUMMARY:Moorestown at Winslow Township (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:104097396@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270210T160000
-DTEND;TZID=America/New_York:20270210T180000
-SUMMARY:Moorestown at Delran High School (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104689746@conference

@@ -450,8 +450,8 @@ UID:arb:101557712@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270507T154500
 DTEND;TZID=America/New_York:20270507T174500
-SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
- s Boys Lacrosse)
+SUMMARY:Eastern Regional at Washington Township High School (Varsity Boys
+  Boys Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -468,8 +468,8 @@ UID:arb:101557716@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270507T171500
 DTEND;TZID=America/New_York:20270507T191500
-SUMMARY:Eastern Regional at Haddonfield Memorial High School (Junior Vars
- ity Boys Boys Lacrosse)
+SUMMARY:Eastern Regional at Washington Township High School (Junior Varsi
+ ty Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -506,6 +506,24 @@ SUMMARY:Eastern Regional at Shawnee (Junior Varsity Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106071610@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270514T163000
+DTEND;TZID=America/New_York:20270514T183000
+SUMMARY:Camden Catholic at Cedar Creek High School (Varsity Boys Boys Lac
+ rosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070857@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T160000
+DTEND;TZID=America/New_York:20270518T180000
+SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
+ s Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104371226@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T161500
@@ -522,6 +540,15 @@ DTEND;TZID=America/New_York:20270518T194500
 SUMMARY:Shawnee vs Kingsway Regional High School (Junior Varsity Boys Boy
  s Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070858@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T180000
+DTEND;TZID=America/New_York:20270518T200000
+SUMMARY:Eastern Regional at Haddonfield Memorial High School (Junior Vars
+ ity Boys Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105564569@conference

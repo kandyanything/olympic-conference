@@ -3477,6 +3477,15 @@ SUMMARY:Cherry Hill East at Eastern Regional (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106078228@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T170000
+DTEND;TZID=America/New_York:20261215T190000
+SUMMARY:Eastern Regional vs Delran High School (Junior Varsity Girls Girl
+ s Wrestling)
+DESCRIPTION:Junior Varsity Girls Girls Wrestling - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101508141@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T171500
@@ -7490,8 +7499,8 @@ UID:arb:101557712@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270507T154500
 DTEND;TZID=America/New_York:20270507T174500
-SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
- s Boys Lacrosse)
+SUMMARY:Eastern Regional at Washington Township High School (Varsity Boys
+  Boys Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -7507,8 +7516,8 @@ UID:arb:101557716@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270507T171500
 DTEND;TZID=America/New_York:20270507T191500
-SUMMARY:Eastern Regional at Haddonfield Memorial High School (Junior Vars
- ity Boys Boys Lacrosse)
+SUMMARY:Eastern Regional at Washington Township High School (Junior Varsi
+ ty Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -7791,12 +7800,30 @@ SUMMARY:Eastern Regional vs TBD (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106070857@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T160000
+DTEND;TZID=America/New_York:20270518T180000
+SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
+ s Boys Lacrosse)
+DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105917233@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270518T163000
 DTEND;TZID=America/New_York:20270518T183000
 SUMMARY:Eastern Regional vs Bayonne High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106070858@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T180000
+DTEND;TZID=America/New_York:20270518T200000
+SUMMARY:Eastern Regional at Haddonfield Memorial High School (Junior Vars
+ ity Boys Boys Lacrosse)
+DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101564010@conference

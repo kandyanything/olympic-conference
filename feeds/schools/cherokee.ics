@@ -3602,6 +3602,14 @@ SUMMARY:Cherokee at Riverside High School (Varsity Girls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106069601@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261211T154500
+DTEND;TZID=America/New_York:20261211T174500
+SUMMARY:Cherokee at Moorestown (Freshman Girls Girls Basketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104921714@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261211T154500
@@ -6024,6 +6032,14 @@ DTEND;TZID=America/New_York:20270320T120000
 SUMMARY:Cherokee at Bordentown Regional High School (Varsity Boys Basebal
  l)
 DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106081911@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270320T104500
+DTEND;TZID=America/New_York:20270320T124500
+SUMMARY:Cherokee at Westfield High School (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 10:45 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106022877@conference
