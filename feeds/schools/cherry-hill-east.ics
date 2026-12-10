@@ -4915,6 +4915,22 @@ SUMMARY:Eastern Regional vs Cherry Hill East (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089603@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T154500
+DTEND;TZID=America/New_York:20270406T174500
+SUMMARY:Cherry Hill East at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089604@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T170000
+DTEND;TZID=America/New_York:20270406T190000
+SUMMARY:Cherry Hill East at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104262001@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270408T154500

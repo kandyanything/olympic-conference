@@ -671,15 +671,6 @@ SUMMARY:Moorestown vs Rancocas Valley Regional High School (Freshman Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106087317@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T154500
-DTEND;TZID=America/New_York:20261215T174500
-SUMMARY:Shawnee at Toms River High School North (Junior Varsity Boys Boys
-  Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101426334@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T154500
@@ -4351,9 +4342,10 @@ UID:arb:104973547@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T154500
 DTEND;TZID=America/New_York:20270203T174500
-SUMMARY:Cherokee at Moorestown Friends School (Junior Varsity Boys Boys B
- asketball)
+SUMMARY:[Canceled] Cherokee at Moorestown Friends School (Junior Varsity 
+ Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102807307@conference
@@ -4369,9 +4361,10 @@ UID:arb:104973655@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T171500
 DTEND;TZID=America/New_York:20270203T191500
-SUMMARY:Cherokee at Moorestown Friends School (Varsity Boys Boys Basketba
- ll)
+SUMMARY:[Canceled] Cherokee at Moorestown Friends School (Varsity Boys Bo
+ ys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102807305@conference
@@ -5099,15 +5092,6 @@ SUMMARY:Cherry Hill West vs Moorestown (Junior Varsity Boys Boys Basketba
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104231210@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270212T160000
-DTEND;TZID=America/New_York:20270212T180000
-SUMMARY:Seneca at Audubon High School (Junior Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105033949@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270212T180000
@@ -5383,8 +5367,8 @@ UID:arb:105085880@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270220T100000
 DTEND;TZID=America/New_York:20270220T120000
-SUMMARY:Bishop Eustace Prep at Moorestown (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
+SUMMARY:Bishop Eustace Prep vs Moorestown (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105798084@conference

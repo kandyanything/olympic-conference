@@ -3673,9 +3673,10 @@ UID:arb:101570421@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T103000
 DTEND;TZID=America/New_York:20261219T123000
-SUMMARY:Moorestown vs Audubon High School (Junior Varsity Girls Girls Bas
- ketball)
+SUMMARY:[Canceled] Moorestown vs Audubon High School (Junior Varsity Girl
+ s Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 10:30 AM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101517161@conference
@@ -4853,8 +4854,8 @@ UID:arb:105085880@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270220T100000
 DTEND;TZID=America/New_York:20270220T120000
-SUMMARY:Bishop Eustace Prep at Moorestown (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
+SUMMARY:Bishop Eustace Prep vs Moorestown (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105087765@conference
@@ -5043,6 +5044,14 @@ SUMMARY:Eastern Regional vs Moorestown (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089605@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T154500
+DTEND;TZID=America/New_York:20270420T174500
+SUMMARY:Moorestown at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105005337@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270420T160000
@@ -5050,6 +5059,14 @@ DTEND;TZID=America/New_York:20270420T180000
 SUMMARY:Moorestown at Haddonfield Memorial High School (Varsity Boys Boys
   Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089606@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T170000
+DTEND;TZID=America/New_York:20270420T190000
+SUMMARY:Moorestown at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105005344@conference

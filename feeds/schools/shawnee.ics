@@ -3406,15 +3406,6 @@ SUMMARY:Camden Catholic at Shawnee (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106087317@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T154500
-DTEND;TZID=America/New_York:20261215T174500
-SUMMARY:Shawnee at Toms River High School North (Junior Varsity Boys Boys
-  Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103023074@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T160000
@@ -5214,6 +5205,24 @@ SUMMARY:Shawnee at Haddon Heights Jr/Sr High School (Varsity Girls Softba
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089433@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T161500
+DTEND;TZID=America/New_York:20270318T181500
+SUMMARY:Shawnee vs Oak Knoll School of the Holy Child (Varsity Girls Girl
+ s Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089439@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T173000
+DTEND;TZID=America/New_York:20270318T193000
+SUMMARY:Shawnee vs Oak Knoll School of the Holy Child (Junior Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106022820@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270322T154500
@@ -5245,6 +5254,23 @@ DTSTART;TZID=America/New_York:20270323T154500
 DTEND;TZID=America/New_York:20270323T174500
 SUMMARY:Shawnee vs Delsea Regional High School (Varsity Girls Girls Golf)
 DESCRIPTION:Varsity Girls Girls Golf - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089597@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270323T160000
+DTEND;TZID=America/New_York:20270323T180000
+SUMMARY:Shawnee vs Manasquan High School (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089598@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270323T171500
+DTEND;TZID=America/New_York:20270323T191500
+SUMMARY:Shawnee vs Manasquan High School (Junior Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106023074@conference
@@ -5311,6 +5337,23 @@ SUMMARY:Shawnee vs Nottingham High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089630@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T163000
+DTEND;TZID=America/New_York:20270325T183000
+SUMMARY:Shawnee vs Montgomery High School (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089633@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T174500
+DTEND;TZID=America/New_York:20270325T194500
+SUMMARY:Shawnee vs Montgomery High School (Junior Varsity Girls Girls Lac
+ rosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104368448@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270330T100000
@@ -5336,6 +5379,14 @@ SUMMARY:Cherokee at Shawnee (Varsity Boys Boys Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089599@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T100000
+DTEND;TZID=America/New_York:20270401T120000
+SUMMARY:Shawnee vs Trinity Hall (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104382382@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T100000
@@ -5359,6 +5410,14 @@ DTSTART;TZID=America/New_York:20270401T111500
 DTEND;TZID=America/New_York:20270401T131500
 SUMMARY:Cherokee at Shawnee (Junior Varsity Boys Boys Volleyball)
 DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 11:15 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089600@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T111500
+DTEND;TZID=America/New_York:20270401T131500
+SUMMARY:Shawnee vs Trinity Hall (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 11:15 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103703521@conference
@@ -5428,12 +5487,38 @@ SUMMARY:Shawnee at Haddonfield Memorial High School (Freshman Girls Girls
 DESCRIPTION:Freshman Girls Girls Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089601@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T161500
+DTEND;TZID=America/New_York:20270405T181500
+SUMMARY:Shawnee vs Haddonfield Memorial High School (Varsity Girls Girls 
+ Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089602@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T173000
+DTEND;TZID=America/New_York:20270405T193000
+SUMMARY:Shawnee vs Haddonfield Memorial High School (Junior Varsity Girls
+  Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106022936@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270406T153000
 DTEND;TZID=America/New_York:20270406T173000
 SUMMARY:Shawnee vs Seneca (Varsity Girls Girls Golf)
 DESCRIPTION:Varsity Girls Girls Golf - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089603@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T154500
+DTEND;TZID=America/New_York:20270406T174500
+SUMMARY:Cherry Hill East at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104367649@conference
@@ -5466,6 +5551,14 @@ DTSTART;TZID=America/New_York:20270406T154500
 DTEND;TZID=America/New_York:20270406T174500
 SUMMARY:Moorestown at Shawnee (Junior Varsity Boys Baseball)
 DESCRIPTION:Junior Varsity Boys Baseball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089604@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T170000
+DTEND;TZID=America/New_York:20270406T190000
+SUMMARY:Cherry Hill East at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104613194@conference
@@ -5603,10 +5696,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:101274117@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270412T154500
-DTEND;TZID=America/New_York:20270412T174500
+DTSTART;TZID=America/New_York:20270412T160000
+DTEND;TZID=America/New_York:20270412T180000
 SUMMARY:Shawnee vs Sterling High School (Varsity Boys Boys Volleyball)
-DESCRIPTION:Varsity Boys Boys Volleyball - Home - 3:45 PM
+DESCRIPTION:Varsity Boys Boys Volleyball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101286808@conference
@@ -5706,6 +5799,22 @@ SUMMARY:Cherry Hill East at Shawnee (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089605@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T154500
+DTEND;TZID=America/New_York:20270420T174500
+SUMMARY:Moorestown at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089606@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T170000
+DTEND;TZID=America/New_York:20270420T190000
+SUMMARY:Moorestown at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104367861@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270422T154500
@@ -5736,6 +5845,22 @@ DTSTART;TZID=America/New_York:20270422T154500
 DTEND;TZID=America/New_York:20270422T174500
 SUMMARY:Cherokee at Shawnee (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089607@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T154500
+DTEND;TZID=America/New_York:20270422T174500
+SUMMARY:Shawnee vs Seneca (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089608@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T170000
+DTEND;TZID=America/New_York:20270422T190000
+SUMMARY:Shawnee vs Seneca (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106023204@conference
@@ -5885,12 +6010,28 @@ SUMMARY:Shawnee at Haddonfield Memorial High School (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089609@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T154500
+DTEND;TZID=America/New_York:20270428T174500
+SUMMARY:Cherokee at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106023234@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T154500
 DTEND;TZID=America/New_York:20270428T174500
 SUMMARY:Eastern Regional at Shawnee (Varsity Boys Boys Golf)
 DESCRIPTION:Varsity Boys Boys Golf - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089610@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T170000
+DTEND;TZID=America/New_York:20270428T190000
+SUMMARY:Cherokee at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104367896@conference
@@ -6070,6 +6211,24 @@ DTSTART;TZID=America/New_York:20270505T123000
 DTEND;TZID=America/New_York:20270505T143000
 SUMMARY:Bishop Eustace Prep at Eastern Regional (Varsity Boys Boys Tennis)
 DESCRIPTION:Varsity Boys Boys Tennis - Away - 12:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089611@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T161500
+DTEND;TZID=America/New_York:20270505T181500
+SUMMARY:Shawnee vs Southern Regional High School (Varsity Girls Girls Lac
+ rosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089612@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T173000
+DTEND;TZID=America/New_York:20270505T193000
+SUMMARY:Shawnee vs Southern Regional High School (Junior Varsity Girls Gi
+ rls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104262598@conference
@@ -6306,6 +6465,23 @@ DTEND;TZID=America/New_York:20270518T194500
 SUMMARY:Shawnee vs Kingsway Regional High School (Junior Varsity Boys Boy
  s Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089613@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270519T154500
+DTEND;TZID=America/New_York:20270519T174500
+SUMMARY:Bishop Eustace Prep at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089614@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270519T170000
+DTEND;TZID=America/New_York:20270519T190000
+SUMMARY:Bishop Eustace Prep at Shawnee (Junior Varsity Girls Girls Lacros
+ se)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104262672@conference

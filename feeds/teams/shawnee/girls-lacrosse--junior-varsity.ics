@@ -23,6 +23,74 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:arb:106089439@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T173000
+DTEND;TZID=America/New_York:20270318T193000
+SUMMARY:Shawnee vs Oak Knoll School of the Holy Child (Junior Varsity Gir
+ ls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089598@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270323T171500
+DTEND;TZID=America/New_York:20270323T191500
+SUMMARY:Shawnee vs Manasquan High School (Junior Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089633@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T174500
+DTEND;TZID=America/New_York:20270325T194500
+SUMMARY:Shawnee vs Montgomery High School (Junior Varsity Girls Girls Lac
+ rosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089600@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270401T111500
+DTEND;TZID=America/New_York:20270401T131500
+SUMMARY:Shawnee vs Trinity Hall (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 11:15 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089602@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270405T173000
+DTEND;TZID=America/New_York:20270405T193000
+SUMMARY:Shawnee vs Haddonfield Memorial High School (Junior Varsity Girls
+  Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089604@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270406T170000
+DTEND;TZID=America/New_York:20270406T190000
+SUMMARY:Cherry Hill East at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089606@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270420T170000
+DTEND;TZID=America/New_York:20270420T190000
+SUMMARY:Moorestown at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089608@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T170000
+DTEND;TZID=America/New_York:20270422T190000
+SUMMARY:Shawnee vs Seneca (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105364089@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270426T173000
@@ -41,11 +109,37 @@ SUMMARY:Shawnee at Paul VI High School (Junior Varsity Girls Girls Lacros
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089610@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T170000
+DTEND;TZID=America/New_York:20270428T190000
+SUMMARY:Cherokee at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089612@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270505T173000
+DTEND;TZID=America/New_York:20270505T193000
+SUMMARY:Shawnee vs Southern Regional High School (Junior Varsity Girls Gi
+ rls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101557737@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270513T171500
 DTEND;TZID=America/New_York:20270513T191500
 SUMMARY:Eastern Regional vs Shawnee (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089614@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270519T170000
+DTEND;TZID=America/New_York:20270519T190000
+SUMMARY:Bishop Eustace Prep at Shawnee (Junior Varsity Girls Girls Lacros
+ se)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 END:VCALENDAR

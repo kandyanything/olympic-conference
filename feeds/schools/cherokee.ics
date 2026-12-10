@@ -5372,9 +5372,10 @@ UID:arb:104973547@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T154500
 DTEND;TZID=America/New_York:20270203T174500
-SUMMARY:Cherokee at Moorestown Friends School (Junior Varsity Boys Boys B
- asketball)
+SUMMARY:[Canceled] Cherokee at Moorestown Friends School (Junior Varsity 
+ Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 3:45 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105518613@conference
@@ -5399,9 +5400,10 @@ UID:arb:104973655@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270203T171500
 DTEND;TZID=America/New_York:20270203T191500
-SUMMARY:Cherokee at Moorestown Friends School (Varsity Boys Boys Basketba
- ll)
+SUMMARY:[Canceled] Cherokee at Moorestown Friends School (Varsity Boys Bo
+ ys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105518594@conference
@@ -6298,6 +6300,14 @@ SUMMARY:Eastern Regional vs Cherokee (Junior Varsity Girls Softball)
 DESCRIPTION:Junior Varsity Girls Softball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089609@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T154500
+DTEND;TZID=America/New_York:20270428T174500
+SUMMARY:Cherokee at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105519976@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T160000
@@ -6312,6 +6322,14 @@ DTSTART;TZID=America/New_York:20270428T160000
 DTEND;TZID=America/New_York:20270428T180000
 SUMMARY:Cherokee at Paul VI High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089610@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T170000
+DTEND;TZID=America/New_York:20270428T190000
+SUMMARY:Cherokee at Shawnee (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104371108@conference

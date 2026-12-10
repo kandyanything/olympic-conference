@@ -4985,15 +4985,6 @@ SUMMARY:Seneca at Burlington Township High School (Varsity Boys Boys Bask
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 6:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104231210@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270212T160000
-DTEND;TZID=America/New_York:20270212T180000
-SUMMARY:Seneca at Audubon High School (Junior Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 4:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105890644@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270212T163000
@@ -5306,6 +5297,14 @@ SUMMARY:Seneca at Paul VI High School (Varsity Girls Girls Golf)
 DESCRIPTION:Varsity Girls Girls Golf - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089607@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T154500
+DTEND;TZID=America/New_York:20270422T174500
+SUMMARY:Shawnee vs Seneca (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104637392@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270422T160000
@@ -5328,6 +5327,14 @@ DTSTART;TZID=America/New_York:20270422T160000
 DTEND;TZID=America/New_York:20270422T180000
 SUMMARY:Seneca at Barnegat High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089608@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T170000
+DTEND;TZID=America/New_York:20270422T190000
+SUMMARY:Shawnee vs Seneca (Junior Varsity Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105366101@conference

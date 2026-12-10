@@ -2919,8 +2919,8 @@ UID:arb:105085880@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270220T100000
 DTEND;TZID=America/New_York:20270220T120000
-SUMMARY:Bishop Eustace Prep at Moorestown (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
+SUMMARY:Bishop Eustace Prep vs Moorestown (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104160290@conference
@@ -3522,6 +3522,14 @@ SUMMARY:Bishop Eustace Prep at Maple Shade High School (Varsity Girls Sof
 DESCRIPTION:Varsity Girls Softball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106089613@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270519T154500
+DTEND;TZID=America/New_York:20270519T174500
+SUMMARY:Bishop Eustace Prep at Shawnee (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104071072@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270519T160000
@@ -3529,6 +3537,15 @@ DTEND;TZID=America/New_York:20270519T180000
 SUMMARY:Bishop Eustace Prep at Camden Catholic (Varsity Boys Boys Lacross
  e)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106089614@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270519T170000
+DTEND;TZID=America/New_York:20270519T190000
+SUMMARY:Bishop Eustace Prep at Shawnee (Junior Varsity Girls Girls Lacros
+ se)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103668947@conference
