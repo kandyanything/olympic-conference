@@ -135,12 +135,20 @@ SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106113434@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T170000
+DTEND;TZID=America/New_York:20270510T190000
+SUMMARY:Eastern Regional at Cinnaminson High School (Junior Varsity Girls
+  Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103441863@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T173000
 DTEND;TZID=America/New_York:20270510T193000
-SUMMARY:Eastern Regional at Cinnaminson High School (Junior Varsity Girls
-  Girls Lacrosse)
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT

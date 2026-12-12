@@ -456,6 +456,14 @@ SUMMARY:Bishop Eustace Prep at Clearview Regional High School (Junior Var
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106113210@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T154500
+DTEND;TZID=America/New_York:20270422T174500
+SUMMARY:Lenape at Cinnaminson High School (Varsity Girls Girls Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106089607@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270422T154500
@@ -470,6 +478,15 @@ DTSTART;TZID=America/New_York:20270422T160000
 DTEND;TZID=America/New_York:20270422T180000
 SUMMARY:Cherokee at Paul VI High School (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106113226@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270422T170000
+DTEND;TZID=America/New_York:20270422T190000
+SUMMARY:Lenape at Cinnaminson High School (Junior Varsity Girls Girls Lac
+ rosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106089608@conference
@@ -766,21 +783,37 @@ SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106113411@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T154500
+DTEND;TZID=America/New_York:20270510T174500
+SUMMARY:Eastern Regional at Cinnaminson High School (Varsity Girls Girls 
+ Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103441862@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T160000
 DTEND;TZID=America/New_York:20270510T180000
-SUMMARY:Eastern Regional at Cinnaminson High School (Varsity Girls Girls 
- Lacrosse)
+SUMMARY:Eastern Regional at TBD (Varsity Girls Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106113434@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T170000
+DTEND;TZID=America/New_York:20270510T190000
+SUMMARY:Eastern Regional at Cinnaminson High School (Junior Varsity Girls
+  Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103441863@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T173000
 DTEND;TZID=America/New_York:20270510T193000
-SUMMARY:Eastern Regional at Cinnaminson High School (Junior Varsity Girls
-  Girls Lacrosse)
+SUMMARY:Eastern Regional at TBD (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT

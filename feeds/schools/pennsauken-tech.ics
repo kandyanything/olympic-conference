@@ -1341,6 +1341,15 @@ SUMMARY:Pennsauken Tech vs Maple Shade High School (Varsity Girls Girls B
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106123218@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T171500
+DTEND;TZID=America/New_York:20261218T191500
+SUMMARY:Pennsauken Tech vs Maple Shade High School (Junior Varsity Girls 
+ Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104980709@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T171500
@@ -1862,14 +1871,6 @@ DTEND;TZID=America/New_York:20270123T153000
 SUMMARY:Pennsauken Tech vs Gloucester Catholic (Varsity Boys Boys Basketb
  all)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 1:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:106095339@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270125T153000
-DTEND;TZID=America/New_York:20270125T173000
-SUMMARY:Pennsauken Tech at Ewing High School (Varsity Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106095302@conference
