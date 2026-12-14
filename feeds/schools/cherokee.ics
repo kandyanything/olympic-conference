@@ -3734,20 +3734,20 @@ SUMMARY:Cherokee vs Eastside (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105529798@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261215T184500
-DTEND;TZID=America/New_York:20261215T204500
-SUMMARY:Cherokee at Shawnee (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104263845@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T184500
 DTEND;TZID=America/New_York:20261215T204500
 SUMMARY:Cherokee at Shawnee (Varsity Girls Girls Swimming)
 DESCRIPTION:Varsity Girls Girls Swimming - Away - 6:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105529798@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261215T185000
+DTEND;TZID=America/New_York:20261215T205000
+SUMMARY:Cherokee at Shawnee (Varsity Boys Boys Swimming)
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 6:50 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101746812@conference
@@ -3859,10 +3859,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:102799167@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261217T173000
-DTEND;TZID=America/New_York:20261217T193000
+DTSTART;TZID=America/New_York:20261217T173500
+DTEND;TZID=America/New_York:20261217T193500
 SUMMARY:Cherokee at Cherry Hill East (Varsity Boys Boys Swimming)
-DESCRIPTION:Varsity Boys Boys Swimming - Away - 5:30 PM
+DESCRIPTION:Varsity Boys Boys Swimming - Away - 5:35 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104913609@conference
@@ -4158,12 +4158,13 @@ SUMMARY:Cherokee at TBD (Varsity Girls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105518534@conference
+UID:arb:106150709@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T183000
-SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Girls Wrestling)
-DESCRIPTION:Varsity Girls Girls Wrestling - Home - 4:30 PM
+SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Girls Girls Wrestlin
+ g)
+DESCRIPTION:Junior Varsity Girls Girls Wrestling - Home - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105518334@conference
@@ -4172,6 +4173,14 @@ DTSTART;TZID=America/New_York:20270104T163000
 DTEND;TZID=America/New_York:20270104T183000
 SUMMARY:Cherokee vs Eastern Regional (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106150784@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270104T180000
+DTEND;TZID=America/New_York:20270104T200000
+SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105517042@conference
