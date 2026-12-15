@@ -3554,13 +3554,13 @@ SUMMARY:Moorestown vs Rancocas Valley Regional High School (Freshman Boys
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104537899@conference
+UID:arb:104560028@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T154500
 DTEND;TZID=America/New_York:20261215T174500
-SUMMARY:Moorestown at Rancocas Valley Regional High School (Junior Varsit
- y Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
+SUMMARY:Moorestown at Rancocas Valley Regional High School (Varsity Girls
+  Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106011241@conference
@@ -3572,13 +3572,13 @@ SUMMARY:Moorestown at Rancocas Valley Regional High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104560028@conference
+UID:arb:104537899@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261215T171500
 DTEND;TZID=America/New_York:20261215T191500
-SUMMARY:Moorestown at Rancocas Valley Regional High School (Varsity Girls
-  Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
+SUMMARY:Moorestown at Rancocas Valley Regional High School (Junior Varsit
+ y Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105209658@conference
@@ -3696,6 +3696,14 @@ DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 10:30 AM
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101517161@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T130000
+SUMMARY:Moorestown vs Audubon High School (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106130371@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T120000
@@ -3703,14 +3711,6 @@ DTEND;TZID=America/New_York:20261219T140000
 SUMMARY:Moorestown vs Bridgewater-Raritan High School (Varsity Boys Boys 
  Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101517161@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261219T120000
-DTEND;TZID=America/New_York:20261219T140000
-SUMMARY:Moorestown vs Audubon High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105439297@conference
@@ -4358,10 +4358,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:102971740@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270121T173000
-DTEND;TZID=America/New_York:20270121T193000
+DTSTART;TZID=America/New_York:20270121T171500
+DTEND;TZID=America/New_York:20270121T191500
 SUMMARY:Camden vs Moorestown (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105263425@conference
@@ -4630,6 +4630,14 @@ DTSTART;TZID=America/New_York:20270201T150000
 DTEND;TZID=America/New_York:20270201T170000
 SUMMARY:Cherokee at Moorestown (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106152754@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T161500
+DTEND;TZID=America/New_York:20270201T181500
+SUMMARY:Moorestown vs Seneca (Freshman Girls Girls Basketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Home - 4:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105085903@conference
