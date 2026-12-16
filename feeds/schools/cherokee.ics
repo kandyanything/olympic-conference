@@ -4040,20 +4040,20 @@ SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106170287@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T110000
+SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105520473@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T090000
 DTEND;TZID=America/New_York:20261228T110000
 SUMMARY:Cherokee at TBD (Varsity Girls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105516886@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261228T090000
-DTEND;TZID=America/New_York:20261228T110000
-SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105897572@conference
@@ -4289,6 +4289,14 @@ SUMMARY:Cherokee vs Shawnee (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105538386@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T150000
+DTEND;TZID=America/New_York:20270106T170000
+SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
+DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105518363@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T163000
@@ -4303,14 +4311,6 @@ DTSTART;TZID=America/New_York:20270106T180000
 DTEND;TZID=America/New_York:20270106T200000
 SUMMARY:Cherokee vs Moorestown (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105538386@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270107T150000
-DTEND;TZID=America/New_York:20270107T170000
-SUMMARY:Cherokee vs TBD (Unified Coed Basketball - Adapted)
-DESCRIPTION:Unified Coed Basketball - Adapted - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104921992@conference
@@ -5140,12 +5140,20 @@ SUMMARY:Cherokee at Paul VI High School (Junior Varsity Boys Boys Wrestli
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106169973@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T200000
+SUMMARY:Cherokee at Paul VI High School (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101778472@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270127T170000
-DTEND;TZID=America/New_York:20270127T190000
+DTSTART;TZID=America/New_York:20270127T180000
+DTEND;TZID=America/New_York:20270127T200000
 SUMMARY:Cherokee at Paul VI High School (Varsity Boys Boys Wrestling)
-DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104949144@conference
