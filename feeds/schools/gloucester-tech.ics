@@ -1714,6 +1714,15 @@ SUMMARY:Gloucester Twp. Tech at Paulsboro High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106192855@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T140000
+DTEND;TZID=America/New_York:20261228T160000
+SUMMARY:Camden Catholic vs Gloucester Twp. Tech (Junior Varsity Girls Gir
+ ls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104551278@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T120000
@@ -1784,6 +1793,15 @@ SUMMARY:Gloucester Twp. Tech vs West Deptford High School (Varsity Coed C
 DESCRIPTION:Varsity Coed Coed Swimming - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106193017@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T154500
+DTEND;TZID=America/New_York:20270106T174500
+SUMMARY:Gloucester Twp. Tech at Willingboro High School (Junior Varsity G
+ irls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102807279@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T154500
@@ -1793,15 +1811,6 @@ SUMMARY:Gloucester Twp. Tech vs Willingboro High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102801969@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270106T154500
-DTEND;TZID=America/New_York:20270106T174500
-SUMMARY:Gloucester Twp. Tech at Willingboro High School (Varsity Girls Gi
- rls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102807278@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T171500
@@ -1809,6 +1818,15 @@ DTEND;TZID=America/New_York:20270106T191500
 SUMMARY:Gloucester Twp. Tech vs Willingboro High School (Junior Varsity B
  oys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:102801969@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T171500
+DTEND;TZID=America/New_York:20270106T191500
+SUMMARY:Gloucester Twp. Tech at Willingboro High School (Varsity Girls Gi
+ rls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102805570@conference
