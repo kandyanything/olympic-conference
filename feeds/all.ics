@@ -32292,6 +32292,15 @@ SUMMARY:Eastern Regional at Bishop Eustace Prep (Freshman Boys Boys Baske
 DESCRIPTION:Freshman Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208816@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T120000
+SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Junior Varsity Boys
+  Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105690100@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270102T113000
@@ -32308,6 +32317,15 @@ DTEND;TZID=America/New_York:20270102T133000
 SUMMARY:Eastern Regional at Bishop Eustace Prep (Junior Varsity Boys Boys
   Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208824@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T113000
+DTEND;TZID=America/New_York:20270102T133000
+SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104853800@conference
@@ -33169,6 +33187,15 @@ SUMMARY:Camden Catholic vs Seneca (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:99647552@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270106T180000
+DTEND;TZID=America/New_York:20270106T200000
+SUMMARY:Camden Catholic at Don Bosco Preparatory High School (Varsity Boy
+ s Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105517127@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T180000
@@ -33653,6 +33680,14 @@ DTEND;TZID=America/New_York:20270107T191500
 SUMMARY:Shawnee at Rancocas Valley Regional High School (Varsity Boys Boy
  s Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106205931@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T173000
+DTEND;TZID=America/New_York:20270107T193000
+SUMMARY:Camden at Palmyra High School (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105085391@conference
@@ -39547,9 +39582,8 @@ UID:arb:104892716@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270127T150000
 DTEND;TZID=America/New_York:20270127T170000
-SUMMARY:Shawnee vs West Deptford High School (Junior Varsity Coed Coed Ba
- sketball)
-DESCRIPTION:Junior Varsity Coed Coed Basketball - Home - 3:00 PM
+SUMMARY:Shawnee vs West Deptford High School (Unified Coed Basketball)
+DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104009137@conference
@@ -44662,18 +44696,20 @@ UID:arb:102807345@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270222T160000
 DTEND;TZID=America/New_York:20270222T180000
-SUMMARY:Gloucester Twp. Tech vs Oakcrest High School (Varsity Boys Boys B
- asketball)
+SUMMARY:[Canceled] Gloucester Twp. Tech vs Oakcrest High School (Varsity 
+ Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102807344@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270222T173000
 DTEND;TZID=America/New_York:20270222T193000
-SUMMARY:Gloucester Twp. Tech vs Oakcrest High School (Junior Varsity Boys
-  Boys Basketball)
+SUMMARY:[Canceled] Gloucester Twp. Tech vs Oakcrest High School (Junior V
+ arsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105252288@conference
@@ -45771,6 +45807,32 @@ SUMMARY:Eastern Regional vs TBD (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Home
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208936@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at TBD (Freshman Boys Baseball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106209102@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208913@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional vs Saint Augustine Prep School (Junior Varsity B
+ oys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105924730@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T140000
@@ -45984,6 +46046,14 @@ DTEND;TZID=America/New_York:20270330T133000
 SUMMARY:Eastern Regional vs Mainland Regional High School (Junior Varsity
   Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101564050@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T153000
+DTEND;TZID=America/New_York:20270330T173000
+SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Girls Golf)
+DESCRIPTION:Varsity Girls Girls Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557769@conference
@@ -46995,6 +47065,14 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Eastern Regional at TBD (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106205099@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T153000
+DTEND;TZID=America/New_York:20270412T173000
+SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Golf)
+DESCRIPTION:Varsity Boys Boys Golf - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557727@conference
@@ -48138,6 +48216,15 @@ DTEND;TZID=America/New_York:20270424T183000
 SUMMARY:Bishop Eustace Prep vs Holy Ghost Preparatory School (Varsity Boy
  s Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106207255@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270426T153000
+DTEND;TZID=America/New_York:20270426T173000
+SUMMARY:Eastern Regional vs Kingsway Regional High School (Varsity Boys B
+ oys Golf)
+DESCRIPTION:Varsity Boys Boys Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101752237@conference
@@ -49436,6 +49523,15 @@ SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208952@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T154500
+DTEND;TZID=America/New_York:20270510T174500
+SUMMARY:Eastern Regional vs Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106113411@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T154500
@@ -50023,6 +50119,15 @@ DTEND;TZID=America/New_York:20270518T174500
 SUMMARY:Shawnee vs Rancocas Valley Regional High School (Varsity Boys Boy
  s Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208969@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T160000
+DTEND;TZID=America/New_York:20270518T180000
+SUMMARY:Eastern Regional at Saint Augustine Prep School (Junior Varsity B
+ oys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106070857@conference

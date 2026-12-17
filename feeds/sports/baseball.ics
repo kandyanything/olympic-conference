@@ -259,6 +259,32 @@ SUMMARY:Eastern Regional at Haddonfield Memorial High School (Varsity Boy
 DESCRIPTION:Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208936@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at TBD (Freshman Boys Baseball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106209102@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208913@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional vs Saint Augustine Prep School (Junior Varsity B
+ oys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105924730@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T140000
@@ -1078,6 +1104,15 @@ SUMMARY:Camden Catholic at Washington Township High School (Varsity Boys
 DESCRIPTION:Varsity Boys Baseball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208952@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T154500
+DTEND;TZID=America/New_York:20270510T174500
+SUMMARY:Eastern Regional vs Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105894791@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T160000
@@ -1193,6 +1228,15 @@ DTSTART;TZID=America/New_York:20270517T154500
 DTEND;TZID=America/New_York:20270517T174500
 SUMMARY:Camden Catholic vs Palmyra High School (Varsity Boys Baseball)
 DESCRIPTION:Varsity Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208969@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T160000
+DTEND;TZID=America/New_York:20270518T180000
+SUMMARY:Eastern Regional at Saint Augustine Prep School (Junior Varsity B
+ oys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105917233@conference

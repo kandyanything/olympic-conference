@@ -1739,6 +1739,24 @@ SUMMARY:Gloucester Twp. Tech at TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208816@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T120000
+SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Junior Varsity Boys
+  Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208824@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T113000
+DTEND;TZID=America/New_York:20270102T133000
+SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102801098@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270104T153000
@@ -2719,18 +2737,20 @@ UID:arb:102807345@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270222T160000
 DTEND;TZID=America/New_York:20270222T180000
-SUMMARY:Gloucester Twp. Tech vs Oakcrest High School (Varsity Boys Boys B
- asketball)
+SUMMARY:[Canceled] Gloucester Twp. Tech vs Oakcrest High School (Varsity 
+ Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 4:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102807344@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270222T173000
 DTEND;TZID=America/New_York:20270222T193000
-SUMMARY:Gloucester Twp. Tech vs Oakcrest High School (Junior Varsity Boys
-  Boys Basketball)
+SUMMARY:[Canceled] Gloucester Twp. Tech vs Oakcrest High School (Junior V
+ arsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102801777@conference

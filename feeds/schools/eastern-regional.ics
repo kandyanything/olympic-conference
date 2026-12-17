@@ -6128,6 +6128,32 @@ SUMMARY:Eastern Regional vs TBD (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Home
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208936@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at TBD (Freshman Boys Baseball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106209102@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208913@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional vs Saint Augustine Prep School (Junior Varsity B
+ oys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Home - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105924730@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270325T140000
@@ -6187,6 +6213,14 @@ DTEND;TZID=America/New_York:20270330T133000
 SUMMARY:Eastern Regional vs Mainland Regional High School (Junior Varsity
   Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 11:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:101564050@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T153000
+DTEND;TZID=America/New_York:20270330T173000
+SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Girls Golf)
+DESCRIPTION:Varsity Girls Girls Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557769@conference
@@ -6563,6 +6597,14 @@ DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:Eastern Regional at TBD (Varsity Coed Other)
 DESCRIPTION:Varsity Coed Other - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106205099@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T153000
+DTEND;TZID=America/New_York:20270412T173000
+SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Golf)
+DESCRIPTION:Varsity Boys Boys Golf - Away - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557727@conference
@@ -7022,6 +7064,15 @@ DTEND;TZID=America/New_York:20270423T193000
 SUMMARY:Eastern Regional at Camden Catholic (Junior Varsity Boys Boys Lac
  rosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106207255@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270426T153000
+DTEND;TZID=America/New_York:20270426T173000
+SUMMARY:Eastern Regional vs Kingsway Regional High School (Varsity Boys B
+ oys Golf)
+DESCRIPTION:Varsity Boys Boys Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101752237@conference
@@ -7585,6 +7636,15 @@ SUMMARY:Bishop Eustace Prep vs Eastern Regional (Junior Varsity Girls Gir
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208952@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T154500
+DTEND;TZID=America/New_York:20270510T174500
+SUMMARY:Eastern Regional vs Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106113411@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270510T154500
@@ -7842,6 +7902,15 @@ DTSTART;TZID=America/New_York:20270518T154500
 DTEND;TZID=America/New_York:20270518T174500
 SUMMARY:Eastern Regional vs TBD (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208969@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270518T160000
+DTEND;TZID=America/New_York:20270518T180000
+SUMMARY:Eastern Regional at Saint Augustine Prep School (Junior Varsity B
+ oys Baseball)
+DESCRIPTION:Junior Varsity Boys Baseball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106070857@conference

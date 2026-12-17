@@ -50,6 +50,23 @@ SUMMARY:Eastern Regional vs Haddonfield Memorial High School (Freshman Bo
 DESCRIPTION:Freshman Boys Baseball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208936@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at TBD (Freshman Boys Baseball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106209102@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270325T140000
+DTEND;TZID=America/New_York:20270325T160000
+SUMMARY:Eastern Regional at Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Away - 2:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101563927@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270401T100000
@@ -154,6 +171,15 @@ DTSTART;TZID=America/New_York:20270506T154500
 DTEND;TZID=America/New_York:20270506T174500
 SUMMARY:Eastern Regional at Shawnee (Freshman Boys Baseball)
 DESCRIPTION:Freshman Boys Baseball - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106208952@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270510T154500
+DTEND;TZID=America/New_York:20270510T174500
+SUMMARY:Eastern Regional vs Saint Augustine Prep School (Freshman Boys Ba
+ seball)
+DESCRIPTION:Freshman Boys Baseball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557679@conference

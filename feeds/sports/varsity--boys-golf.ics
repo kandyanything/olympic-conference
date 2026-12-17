@@ -114,6 +114,14 @@ SUMMARY:Shawnee vs Hammonton School District (Varsity Boys Boys Golf)
 DESCRIPTION:Varsity Boys Boys Golf - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106205099@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270412T153000
+DTEND;TZID=America/New_York:20270412T173000
+SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Golf)
+DESCRIPTION:Varsity Boys Boys Golf - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104790998@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270413T154500
@@ -161,6 +169,15 @@ DTSTART;TZID=America/New_York:20270423T154500
 DTEND;TZID=America/New_York:20270423T174500
 SUMMARY:Shawnee vs Clearview Regional High School (Varsity Boys Boys Golf)
 DESCRIPTION:Varsity Boys Boys Golf - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106207255@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270426T153000
+DTEND;TZID=America/New_York:20270426T173000
+SUMMARY:Eastern Regional vs Kingsway Regional High School (Varsity Boys B
+ oys Golf)
+DESCRIPTION:Varsity Boys Boys Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106023220@conference

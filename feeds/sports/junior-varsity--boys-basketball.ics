@@ -421,6 +421,15 @@ SUMMARY:Cherokee vs Wildwood Catholic Academy (Junior Varsity Boys Boys B
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106208816@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270102T100000
+DTEND;TZID=America/New_York:20270102T120000
+SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Junior Varsity Boys
+  Boys Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101439447@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270102T113000
@@ -1754,9 +1763,10 @@ UID:arb:102807344@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270222T173000
 DTEND;TZID=America/New_York:20270222T193000
-SUMMARY:Gloucester Twp. Tech vs Oakcrest High School (Junior Varsity Boys
-  Boys Basketball)
+SUMMARY:[Canceled] Gloucester Twp. Tech vs Oakcrest High School (Junior V
+ arsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:30 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105288987@conference
