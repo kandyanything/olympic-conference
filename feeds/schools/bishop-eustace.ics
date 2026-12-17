@@ -2305,14 +2305,6 @@ SUMMARY:Bishop Eustace Prep at TBD (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105570768@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261226T123000
-DTEND;TZID=America/New_York:20261226T143000
-SUMMARY:Bishop Eustace Prep at TBD (Junior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Away - 12:30 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105895714@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261227T103000
@@ -2345,6 +2337,15 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Bishop Eustace Prep at TBD (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105512310@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T120000
+SUMMARY:Bishop Eustace Prep at Overbrook High School (Varsity Boys Boys W
+ restling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102215014@conference

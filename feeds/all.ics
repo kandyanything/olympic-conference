@@ -29981,6 +29981,15 @@ SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106211639@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T170000
+DTEND;TZID=America/New_York:20261218T190000
+SUMMARY:Eastern Regional vs Pennsauken High School (Junior Varsity Girls 
+ Girls Wrestling)
+DESCRIPTION:Junior Varsity Girls Girls Wrestling - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101455695@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T170000
@@ -30650,14 +30659,6 @@ SUMMARY:Seneca vs Camden Catholic (Varsity Girls Girls Bowling)
 DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104108052@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261221T154500
-DTEND;TZID=America/New_York:20261221T174500
-SUMMARY:Lenape at TBD (Varsity Coed Coed Bowling)
-DESCRIPTION:Varsity Coed Coed Bowling - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105290268@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T154500
@@ -30828,6 +30829,14 @@ SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Track & Field - Indoor)
 DESCRIPTION:Varsity Boys Boys Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106213019@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T163000
+DTEND;TZID=America/New_York:20261221T183000
+SUMMARY:Seneca at TBD (Varsity Girls Girls Wrestling)
+DESCRIPTION:Varsity Girls Girls Wrestling - Away - 4:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105668504@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261221T163000
@@ -30903,6 +30912,14 @@ DTEND;TZID=America/New_York:20261221T190000
 SUMMARY:Cherry Hill West at Rancocas Valley Regional High School (Varsity
   Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106211737@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261221T170000
+DTEND;TZID=America/New_York:20261221T190000
+SUMMARY:Eastern Regional vs Lenape (Junior Varsity Girls Girls Wrestling)
+DESCRIPTION:Junior Varsity Girls Girls Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101852462@conference
@@ -31479,9 +31496,10 @@ UID:arb:104551453@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T170000
-SUMMARY:Winslow Township vs Cedar Creek High School (Varsity Boys Boys Wr
- estling)
+SUMMARY:[Canceled] Winslow Township vs Cedar Creek High School (Varsity B
+ oys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:100492004@conference
@@ -31599,12 +31617,12 @@ SUMMARY:Bishop Eustace Prep at TBD (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105570768@conference
+UID:arb:106212941@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261226T123000
-DTEND;TZID=America/New_York:20261226T143000
-SUMMARY:Bishop Eustace Prep at TBD (Junior Varsity Boys Baseball)
-DESCRIPTION:Junior Varsity Boys Baseball - Away - 12:30 PM
+DTSTART;TZID=America/New_York:20261226T140000
+DTEND;TZID=America/New_York:20261226T160000
+SUMMARY:Seneca at TBD (Varsity Girls Girls Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 2:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105516878@conference
@@ -31914,6 +31932,15 @@ DTEND;TZID=America/New_York:20261229T103000
 SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
  or)
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 8:30 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105512310@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T120000
+SUMMARY:Bishop Eustace Prep at Overbrook High School (Varsity Boys Boys W
+ restling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104775546@conference
@@ -33452,6 +33479,14 @@ DTSTART;TZID=America/New_York:20270107T154500
 DTEND;TZID=America/New_York:20270107T174500
 SUMMARY:Pennsauken Tech at Delran High School (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106216556@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270107T154500
+DTEND;TZID=America/New_York:20270107T174500
+SUMMARY:Seneca at BCIT-Westampton (Freshman Girls Girls Basketball)
+DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105160335@conference

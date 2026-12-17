@@ -385,9 +385,10 @@ UID:arb:104551453@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261223T150000
 DTEND;TZID=America/New_York:20261223T170000
-SUMMARY:Winslow Township vs Cedar Creek High School (Varsity Boys Boys Wr
- estling)
+SUMMARY:[Canceled] Winslow Township vs Cedar Creek High School (Varsity B
+ oys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 3:00 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105691335@conference
@@ -438,6 +439,15 @@ DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Eastern Regional at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105512310@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T120000
+SUMMARY:Bishop Eustace Prep at Overbrook High School (Varsity Boys Boys W
+ restling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105250025@conference
