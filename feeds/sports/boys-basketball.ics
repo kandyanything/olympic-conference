@@ -1008,6 +1008,14 @@ SUMMARY:Winslow Township vs Bridgeton High School (Freshman Boys Boys Bas
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106199882@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261219T110000
+DTEND;TZID=America/New_York:20261219T130000
+SUMMARY:Camden vs Camden Prep High School (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105881627@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261219T110000
@@ -1532,6 +1540,14 @@ DTEND;TZID=America/New_York:20261229T210000
 SUMMARY:Camden Catholic at Middle Township High School (Varsity Boys Boys
   Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 7:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106199885@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T130000
+SUMMARY:Camden vs Willingboro High School (Freshman Boys Boys Basketball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105885535@conference
