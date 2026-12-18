@@ -2631,10 +2631,9 @@ UID:arb:105161546@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270125T160000
 DTEND;TZID=America/New_York:20270125T180000
-SUMMARY:[Canceled] Winslow Township vs Pleasantville High School (Varsity
-  Girls Girls Basketball)
+SUMMARY:Winslow Township vs Pleasantville High School (Varsity Girls Girl
+ s Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 4:00 PM
-STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105161796@conference
@@ -2984,15 +2983,6 @@ SUMMARY:Shawnee vs Winslow Township (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:105161468@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270211T171500
-DTEND;TZID=America/New_York:20270211T191500
-SUMMARY:Shawnee at Winslow Township (Junior Varsity Girls Girls Basketbal
- l)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102924006@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270211T173000
@@ -3033,15 +3023,6 @@ DTEND;TZID=America/New_York:20270213T140000
 SUMMARY:Winslow Township vs Rancocas Valley Regional High School (Varsity
   Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 12:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105161476@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270213T133000
-DTEND;TZID=America/New_York:20270213T153000
-SUMMARY:Winslow Township vs Rancocas Valley Regional High School (Junior 
- Varsity Girls Girls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 1:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104550857@conference
