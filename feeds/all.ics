@@ -30008,15 +30008,6 @@ SUMMARY:Eastern Regional vs Pennsauken High School (Junior Varsity Boys B
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104773786@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261218T170000
-DTEND;TZID=America/New_York:20261218T190000
-SUMMARY:Lenape vs Hun School of Princeton\, The (Junior Varsity Boys Boys
-  Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106123218@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261218T171500
@@ -30087,6 +30078,15 @@ DTEND;TZID=America/New_York:20261218T200000
 SUMMARY:Eastern Regional vs Pennsauken High School (Varsity Boys Boys Wre
  stling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104773786@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261218T180000
+DTEND;TZID=America/New_York:20261218T200000
+SUMMARY:Lenape vs Hun School of Princeton\, The (Junior Varsity Boys Boys
+  Basketball)
+DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105784353@conference
@@ -31725,6 +31725,14 @@ SUMMARY:Cherokee at TBD (Varsity Girls Girls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106254367@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261228T090000
+DTEND;TZID=America/New_York:20261228T110000
+SUMMARY:Lenape vs TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105805823@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T090000
@@ -31942,6 +31950,14 @@ SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 8:30 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106254368@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261229T090000
+DTEND;TZID=America/New_York:20261229T110000
+SUMMARY:Lenape vs TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105512310@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261229T100000
@@ -32129,6 +32145,15 @@ DTSTART;TZID=America/New_York:20261230T133000
 DTEND;TZID=America/New_York:20261230T153000
 SUMMARY:Shawnee at Gloucester Catholic (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106254359@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T153000
+DTEND;TZID=America/New_York:20261230T173000
+SUMMARY:Lenape vs Mastery High School of Camden (Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105474069@conference
@@ -36981,14 +37006,6 @@ DTSTART;TZID=America/New_York:20270119T153000
 DTEND;TZID=America/New_York:20270119T173000
 SUMMARY:Shawnee at Saint Augustine Prep School (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105040893@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270119T154500
-DTEND;TZID=America/New_York:20270119T174500
-SUMMARY:Camden Catholic at TBD (Freshman Boys Boys Basketball)
-DESCRIPTION:Freshman Boys Boys Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:103023426@conference
@@ -45384,6 +45401,15 @@ SUMMARY:Bishop Eustace Prep at Williamstown High School (Varsity Boys Boy
 DESCRIPTION:Varsity Boys Boys Golf - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106253975@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T154500
+DTEND;TZID=America/New_York:20270318T174500
+SUMMARY:Cherry Hill West vs Triton Regional High School (Varsity Boys Boy
+ s Volleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104226989@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270318T154500
@@ -45442,6 +45468,15 @@ DTEND;TZID=America/New_York:20270318T181500
 SUMMARY:Shawnee vs Oak Knoll School of the Holy Child (Varsity Girls Girl
  s Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Home - 4:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106253979@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270318T170000
+DTEND;TZID=America/New_York:20270318T190000
+SUMMARY:Cherry Hill West vs Triton Regional High School (Junior Varsity B
+ oys Boys Volleyball)
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Home - 5:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106089439@conference
