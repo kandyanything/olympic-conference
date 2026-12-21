@@ -31068,6 +31068,24 @@ SUMMARY:Moorestown vs Woodstown High School (Varsity Girls Girls Basketba
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106273419@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Eastern Regional vs Burlington Township High School (Junior Varsi
+ ty Girls Girls Bowling)
+DESCRIPTION:Junior Varsity Girls Girls Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106273417@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Eastern Regional vs Burlington Township High School (Varsity Girl
+ s Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105034147@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
@@ -31155,13 +31173,13 @@ SUMMARY:Eastside vs Lenape (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102737925@conference
+UID:arb:102737955@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
 DTEND;TZID=America/New_York:20261222T174500
-SUMMARY:Gloucester Twp. Tech vs Pennsauken Tech (Junior Varsity Girls Gir
- ls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:45 PM
+SUMMARY:Gloucester Twp. Tech vs Pennsauken Tech (Varsity Girls Girls Bask
+ etball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105087834@conference
@@ -31295,14 +31313,13 @@ SUMMARY:Eastside vs Lenape (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102737955@conference
+UID:arb:102737925@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T171500
 DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:[Canceled] Gloucester Twp. Tech vs Pennsauken Tech (Varsity Girls
-  Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
-STATUS:CANCELLED
+SUMMARY:Gloucester Twp. Tech vs Pennsauken Tech (Junior Varsity Girls Gir
+ ls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102971736@conference
@@ -32088,6 +32105,15 @@ SUMMARY:Shawnee at Delran High School (Junior Varsity Boys Boys Wrestling)
 DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106275273@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T103000
+DTEND;TZID=America/New_York:20261230T123000
+SUMMARY:Camden Catholic vs Paul VI High School (Freshman Boys Boys Basket
+ ball)
+DESCRIPTION:Freshman Boys Boys Basketball - Home - 10:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105325417@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T103000
@@ -32179,15 +32205,6 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Bishop Eustace Prep at TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:105786853@conference
-DTSTAMP:20250801T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Cherry Hill East at Holy Cross High School (Varsity Girls Girls B
- asketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105250063@conference
@@ -33282,15 +33299,6 @@ SUMMARY:Lenape vs Rancocas Valley Regional High School (Varsity Boys Boys
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101777495@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270106T180000
-DTEND;TZID=America/New_York:20270106T200000
-SUMMARY:Winslow Township vs Paul VI High School (Varsity Boys Boys Wrestl
- ing)
-DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104629927@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270106T190000
@@ -33905,15 +33913,6 @@ SUMMARY:[Canceled] Cherry Hill West at Gloucester County Institute of Tec
  hnology (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:45 PM
 STATUS:CANCELLED
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:102801117@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270108T154500
-DTEND;TZID=America/New_York:20270108T174500
-SUMMARY:Gloucester Twp. Tech at Bordentown Regional High School (Varsity 
- Girls Girls Bowling)
-DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105085662@conference
@@ -35110,14 +35109,6 @@ SUMMARY:Cherry Hill West at Seneca (Junior Varsity Girls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101818205@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T154500
-DTEND;TZID=America/New_York:20270112T174500
-SUMMARY:Eastside at Paul VI High School (Freshman Girls Girls Basketball)
-DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102801180@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T154500
@@ -35281,15 +35272,6 @@ SUMMARY:Cherry Hill East vs Lenape (Junior Varsity Boys Boys Basketball)
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:101818219@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T171500
-DTEND;TZID=America/New_York:20270112T191500
-SUMMARY:Eastside at Paul VI High School (Junior Varsity Girls Girls Baske
- tball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:103023088@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270112T171500
@@ -35431,14 +35413,6 @@ DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:Camden Catholic vs Eastern Regional (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101818230@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270112T190000
-DTEND;TZID=America/New_York:20270112T210000
-SUMMARY:Eastside at Paul VI High School (Varsity Girls Girls Basketball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104089681@conference
@@ -35879,6 +35853,15 @@ SUMMARY:Cherry Hill East at Our Lady of Mercy Academy (Varsity Girls Girl
 DESCRIPTION:Varsity Girls Girls Bowling - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106270555@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T154500
+DTEND;TZID=America/New_York:20270114T174500
+SUMMARY:Cherry Hill West vs Eastern Regional (Varsity Boys Boys Basketbal
+ l)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:103669325@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
@@ -35902,15 +35885,6 @@ DTEND;TZID=America/New_York:20270114T174500
 SUMMARY:Cherry Hill West at Eastern Regional (Varsity Girls Girls Basketb
  all)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101460439@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T154500
-DTEND;TZID=America/New_York:20270114T174500
-SUMMARY:Cherry Hill West vs Eastern Regional (Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101432627@conference
@@ -38924,6 +38898,15 @@ SUMMARY:Winslow Township at Central Regional High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106270426@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270124T130000
+DTEND;TZID=America/New_York:20270124T150000
+SUMMARY:Camden Catholic vs Atlantic City High School (Varsity Girls Girls
+  Basketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 1:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105065299@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270124T150000
@@ -39254,24 +39237,6 @@ SUMMARY:Camden Catholic vs Paul VI High School (Junior Varsity Girls Girl
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102127243@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T154500
-DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Camden Catholic vs Paul VI High School (Freshman Boys Boys Basket
- ball)
-DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101818537@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T154500
-DTEND;TZID=America/New_York:20270126T174500
-SUMMARY:Camden Catholic at Paul VI High School (Freshman Girls Girls Bask
- etball)
-DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:104929142@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T154500
@@ -39466,15 +39431,6 @@ SUMMARY:Camden vs Cherry Hill West (Varsity Girls Girls Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102127210@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T171500
-DTEND;TZID=America/New_York:20270126T191500
-SUMMARY:Camden Catholic vs Paul VI High School (Junior Varsity Boys Boys 
- Basketball)
-DESCRIPTION:Junior Varsity Boys Boys Basketball - Home - 5:15 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101818541@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270126T171500
@@ -39595,15 +39551,6 @@ DTEND;TZID=America/New_York:20270126T210000
 SUMMARY:Camden Catholic vs Paul VI High School (Varsity Boys Boys Basketb
  all)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 7:00 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101818552@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270126T190000
-DTEND;TZID=America/New_York:20270126T210000
-SUMMARY:Camden Catholic at Paul VI High School (Varsity Girls Girls Baske
- tball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 7:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105515601@conference
@@ -40061,15 +40008,6 @@ DTSTART;TZID=America/New_York:20270128T154500
 DTEND;TZID=America/New_York:20270128T174500
 SUMMARY:Moorestown vs Winslow Township (Freshman Boys Boys Basketball)
 DESCRIPTION:Freshman Boys Boys Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101818610@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270128T154500
-DTEND;TZID=America/New_York:20270128T174500
-SUMMARY:Moorestown at Paul VI High School (Freshman Girls Girls Basketbal
- l)
-DESCRIPTION:Freshman Girls Girls Basketball - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105038120@conference
@@ -40685,6 +40623,15 @@ SUMMARY:Shawnee vs Overbrook High School (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 11:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106267986@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270130T110000
+DTEND;TZID=America/New_York:20270130T130000
+SUMMARY:Winslow Township vs Bridgeton High School (Varsity Girls Girls Ba
+ sketball)
+DESCRIPTION:Varsity Girls Girls Basketball - Home - 11:00 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105980396@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270130T110000
@@ -41090,6 +41037,15 @@ SUMMARY:Winslow Township at TBD (Varsity Girls Girls Track & Field - Indo
 DESCRIPTION:Varsity Girls Girls Track & Field - Indoor - Away - 4:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106275583@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T170000
+DTEND;TZID=America/New_York:20270201T190000
+SUMMARY:Camden at Lindenwold High School (Junior Varsity Boys Boys Wrestl
+ ing)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:102807780@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270201T171500
@@ -41114,6 +41070,14 @@ DTEND;TZID=America/New_York:20270201T193000
 SUMMARY:Gloucester Twp. Tech vs Palmyra High School (Varsity Girls Girls 
  Basketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106275592@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270201T180000
+DTEND;TZID=America/New_York:20270201T200000
+SUMMARY:Camden at Lindenwold High School (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104917813@conference
@@ -45489,6 +45453,24 @@ SUMMARY:Cherry Hill East at Gateway Regional High School (Varsity Girls G
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106268185@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270319T160000
+DTEND;TZID=America/New_York:20270319T180000
+SUMMARY:Cherry Hill East at Kingsway Regional High School (Junior Varsity
+  Boys Boys Volleyball)
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106267544@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270319T160000
+DTEND;TZID=America/New_York:20270319T180000
+SUMMARY:Cherry Hill East at Kingsway Regional High School (Freshman Boys 
+ Boys Volleyball)
+DESCRIPTION:Freshman Boys Boys Volleyball - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104636990@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270319T160000
@@ -45504,6 +45486,15 @@ DTSTART;TZID=America/New_York:20270319T160000
 DTEND;TZID=America/New_York:20270319T180000
 SUMMARY:Seneca vs Barnegat High School (Varsity Boys Boys Lacrosse)
 DESCRIPTION:Varsity Boys Boys Lacrosse - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106267594@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270319T171500
+DTEND;TZID=America/New_York:20270319T191500
+SUMMARY:Cherry Hill East at Kingsway Regional High School (Varsity Boys B
+ oys Volleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104193525@conference
@@ -46133,14 +46124,6 @@ DTEND;TZID=America/New_York:20270330T133000
 SUMMARY:Eastern Regional vs Mainland Regional High School (Junior Varsity
   Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101564050@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270330T153000
-DTEND;TZID=America/New_York:20270330T173000
-SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Girls Golf)
-DESCRIPTION:Varsity Girls Girls Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557769@conference

@@ -3802,6 +3802,24 @@ SUMMARY:Eastern Regional vs Lenape (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106273419@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Eastern Regional vs Burlington Township High School (Junior Varsi
+ ty Girls Girls Bowling)
+DESCRIPTION:Junior Varsity Girls Girls Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106273417@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Eastern Regional vs Burlington Township High School (Varsity Girl
+ s Girls Bowling)
+DESCRIPTION:Varsity Girls Girls Bowling - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101508143@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
@@ -4542,6 +4560,15 @@ SUMMARY:Cherokee vs Eastern Regional (Varsity Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106270555@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270114T154500
+DTEND;TZID=America/New_York:20270114T174500
+SUMMARY:Cherry Hill West vs Eastern Regional (Varsity Boys Boys Basketbal
+ l)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101515163@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270114T154500
@@ -4549,15 +4576,6 @@ DTEND;TZID=America/New_York:20270114T174500
 SUMMARY:Cherry Hill West at Eastern Regional (Varsity Girls Girls Basketb
  all)
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101460439@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270114T154500
-DTEND;TZID=America/New_York:20270114T174500
-SUMMARY:Cherry Hill West vs Eastern Regional (Varsity Boys Boys Basketbal
- l)
-DESCRIPTION:Varsity Boys Boys Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101432627@conference
@@ -6238,14 +6256,6 @@ DTEND;TZID=America/New_York:20270330T133000
 SUMMARY:Eastern Regional vs Mainland Regional High School (Junior Varsity
   Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 11:30 AM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101564050@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270330T153000
-DTEND;TZID=America/New_York:20270330T173000
-SUMMARY:Cherokee vs Eastern Regional (Varsity Girls Girls Golf)
-DESCRIPTION:Varsity Girls Girls Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101557769@conference
