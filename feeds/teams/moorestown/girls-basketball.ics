@@ -215,6 +215,15 @@ SUMMARY:Moorestown vs Woodstown High School (Varsity Girls Girls Basketba
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:101818016@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261222T153000
+DTEND;TZID=America/New_York:20261222T173000
+SUMMARY:Moorestown vs Cinnaminson High School (Freshman Girls Girls Baske
+ tball)
+DESCRIPTION:Freshman Girls Girls Basketball - Home - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105087834@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T154500
@@ -222,15 +231,6 @@ DTEND;TZID=America/New_York:20261222T174500
 SUMMARY:Moorestown vs Paul VI High School (Junior Varsity Girls Girls Bas
  ketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
-UID:arb:101818016@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261222T154500
-DTEND;TZID=America/New_York:20261222T174500
-SUMMARY:Moorestown vs Paul VI High School (Freshman Girls Girls Basketbal
- l)
-DESCRIPTION:Freshman Girls Girls Basketball - Home - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105087310@conference

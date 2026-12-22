@@ -5735,14 +5735,6 @@ SUMMARY:Cherry Hill East at Shawnee (Junior Varsity Boys Boys Lacrosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106022964@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T154500
-DTEND;TZID=America/New_York:20270419T174500
-SUMMARY:Cherry Hill West at Shawnee (Varsity Girls Girls Golf)
-DESCRIPTION:Varsity Girls Girls Golf - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101563975@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270419T154500
@@ -6026,12 +6018,36 @@ SUMMARY:Eastern Regional at Shawnee (Varsity Boys Boys Golf)
 DESCRIPTION:Varsity Boys Boys Golf - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106284498@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T154500
+DTEND;TZID=America/New_York:20270428T174500
+SUMMARY:Moorestown vs Shawnee (Junior Varsity Boys Boys Volleyball)
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106089610@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T170000
 DTEND;TZID=America/New_York:20270428T190000
 SUMMARY:Cherokee at Shawnee (Junior Varsity Girls Girls Lacrosse)
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106284441@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270428T170000
+DTEND;TZID=America/New_York:20270428T190000
+SUMMARY:Moorestown vs Shawnee (Varsity Boys Boys Volleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Home - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106022964@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270430T154500
+DTEND;TZID=America/New_York:20270430T174500
+SUMMARY:Cherry Hill West at Shawnee (Varsity Girls Girls Golf)
+DESCRIPTION:Varsity Girls Girls Golf - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104367896@conference

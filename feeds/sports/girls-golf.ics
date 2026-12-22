@@ -72,14 +72,6 @@ SUMMARY:Shawnee vs Seneca (Varsity Girls Girls Golf)
 DESCRIPTION:Varsity Girls Girls Golf - Home - 3:30 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106022964@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T154500
-DTEND;TZID=America/New_York:20270419T174500
-SUMMARY:Cherry Hill West at Shawnee (Varsity Girls Girls Golf)
-DESCRIPTION:Varsity Girls Girls Golf - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:106022975@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270420T153000
@@ -103,6 +95,14 @@ DTEND;TZID=America/New_York:20270423T174500
 SUMMARY:Shawnee vs Clearview Regional High School (Varsity Girls Girls Go
  lf)
 DESCRIPTION:Varsity Girls Girls Golf - Home - 3:45 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106022964@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270430T154500
+DTEND;TZID=America/New_York:20270430T174500
+SUMMARY:Cherry Hill West at Shawnee (Varsity Girls Girls Golf)
+DESCRIPTION:Varsity Girls Girls Golf - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:106023030@conference

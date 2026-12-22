@@ -3265,9 +3265,10 @@ UID:arb:105034227@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261222T171500
 DTEND;TZID=America/New_York:20261222T191500
-SUMMARY:Camden Catholic at Cherry Hill West (Junior Varsity Girls Girls B
- asketball)
+SUMMARY:[Canceled] Camden Catholic at Cherry Hill West (Junior Varsity Gi
+ rls Girls Basketball)
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 5:15 PM
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104204134@conference
@@ -5004,14 +5005,6 @@ SUMMARY:Eastern Regional at Cherry Hill West (Junior Varsity Girls Girls
 DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:15 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106022964@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270419T154500
-DTEND;TZID=America/New_York:20270419T174500
-SUMMARY:Cherry Hill West at Shawnee (Varsity Girls Girls Golf)
-DESCRIPTION:Varsity Girls Girls Golf - Away - 3:45 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:101570338@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270428T154500
@@ -5060,6 +5053,14 @@ DTSTART;TZID=America/New_York:20270428T160000
 DTEND;TZID=America/New_York:20270428T180000
 SUMMARY:Cherry Hill West vs Audubon High School (Varsity Boys Boys Golf)
 DESCRIPTION:Varsity Boys Boys Golf - Home - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106022964@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270430T154500
+DTEND;TZID=America/New_York:20270430T174500
+SUMMARY:Cherry Hill West at Shawnee (Varsity Girls Girls Golf)
+DESCRIPTION:Varsity Girls Girls Golf - Away - 3:45 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105222461@conference

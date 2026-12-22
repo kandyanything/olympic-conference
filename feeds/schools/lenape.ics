@@ -3443,6 +3443,15 @@ SUMMARY:Lenape vs TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106287620@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261230T151500
+DTEND;TZID=America/New_York:20261230T171500
+SUMMARY:Lenape at Mastery High School of Camden (Varsity Boys Boys Basket
+ ball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 3:15 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:106254359@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261230T153000
@@ -4838,6 +4847,22 @@ DTSTART;TZID=America/New_York:20270327T100000
 DTEND;TZID=America/New_York:20270327T120000
 SUMMARY:Lenape vs Audubon High School (Varsity Girls Softball)
 DESCRIPTION:Varsity Girls Softball - Home - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106284017@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T100000
+DTEND;TZID=America/New_York:20270330T120000
+SUMMARY:Lenape at Moorestown (Junior Varsity Boys Boys Volleyball)
+DESCRIPTION:Junior Varsity Boys Boys Volleyball - Away - 10:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106283806@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270330T111500
+DTEND;TZID=America/New_York:20270330T131500
+SUMMARY:Lenape at Moorestown (Varsity Boys Boys Volleyball)
+DESCRIPTION:Varsity Boys Boys Volleyball - Away - 11:15 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101563974@conference
