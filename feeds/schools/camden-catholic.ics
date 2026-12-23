@@ -2431,6 +2431,22 @@ SUMMARY:Camden Catholic at Haddonfield Memorial High School (Varsity Boys
 DESCRIPTION:Varsity Boys Boys Swimming - Away - 7:20 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106291043@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20261226T230100
+DTEND;TZID=America/New_York:20261226T010100
+SUMMARY:Camden Catholic at TBD (Junior Varsity Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 11:01 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106291042@conference
+DTSTAMP:20250801T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Camden Catholic at TBD (Varsity Boys Boys Wrestling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105790704@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T080000
