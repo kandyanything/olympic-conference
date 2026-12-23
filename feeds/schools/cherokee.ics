@@ -4423,6 +4423,14 @@ SUMMARY:Cherokee at TBD (Varsity Boys Boys Wrestling)
 DESCRIPTION:Varsity Boys Boys Wrestling - Away - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:105194402@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T093000
+DTEND;TZID=America/New_York:20270109T113000
+SUMMARY:Cherokee at Shawnee (Junior Varsity Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:30 AM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:104922011@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270109T100000
@@ -5648,6 +5656,14 @@ DTSTART;TZID=America/New_York:20270208T150000
 DTEND;TZID=America/New_York:20270208T170000
 SUMMARY:Cherokee at Lenape (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104774188@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270208T150000
+DTEND;TZID=America/New_York:20270208T170000
+SUMMARY:Lenape vs Cherokee (Unified Coed Basketball)
+DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:105690126@conference

@@ -1748,7 +1748,7 @@ SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Junior Varsity Boys
 DESCRIPTION:Junior Varsity Boys Boys Basketball - Away - 10:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106208824@conference
+UID:arb:106300919@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270102T113000
 DTEND;TZID=America/New_York:20270102T133000
@@ -1889,6 +1889,15 @@ DTEND;TZID=America/New_York:20270108T173000
 SUMMARY:Gloucester Twp. Tech at Bordentown Regional High School (Varsity 
  Boys Boys Bowling)
 DESCRIPTION:Varsity Boys Boys Bowling - Away - 3:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106303649@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270108T160000
+DTEND;TZID=America/New_York:20270108T180000
+SUMMARY:Gloucester Twp. Tech vs Camden Academy Charter School (Junior Var
+ sity Girls Girls Basketball)
+DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102807476@conference
@@ -2208,13 +2217,22 @@ SUMMARY:Gloucester Twp. Tech at Moorestown Friends School (Varsity Girls
 DESCRIPTION:Varsity Girls Girls Basketball - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102807746@conference
+UID:arb:106303569@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T171500
 DTEND;TZID=America/New_York:20270120T191500
 SUMMARY:Gloucester Twp. Tech at Riverside High School (Varsity Boys Boys 
  Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106300912@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T113000
+DTEND;TZID=America/New_York:20270121T133000
+SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102801033@conference

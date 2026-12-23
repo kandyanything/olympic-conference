@@ -3681,7 +3681,7 @@ UID:arb:104774152@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270108T150000
 DTEND;TZID=America/New_York:20270108T170000
-SUMMARY:Lenape vs TBD (Unified Coed Basketball)
+SUMMARY:Lenape vs Shawnee (Unified Coed Basketball)
 DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -3700,6 +3700,14 @@ DTEND;TZID=America/New_York:20270109T110000
 SUMMARY:Lenape at Hamilton High School East (Steinert) (Varsity Girls Gir
  ls Wrestling)
 DESCRIPTION:Varsity Girls Girls Wrestling - Away - 9:00 AM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:105194402@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270109T093000
+DTEND;TZID=America/New_York:20270109T113000
+SUMMARY:Cherokee at Shawnee (Junior Varsity Boys Boys Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 9:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104332871@conference
@@ -4353,7 +4361,7 @@ UID:arb:104774172@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270129T123000
 DTEND;TZID=America/New_York:20270129T143000
-SUMMARY:Lenape vs TBD (Unified Coed Basketball)
+SUMMARY:Lenape vs Seneca (Unified Coed Basketball)
 DESCRIPTION:Unified Coed Basketball - Home - 12:30 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -4553,20 +4561,20 @@ SUMMARY:Lenape vs Haddonfield Memorial High School (Freshman Girls Girls
 DESCRIPTION:Freshman Girls Girls Basketball - Home - 9:00 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:104774188@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20270208T150000
-DTEND;TZID=America/New_York:20270208T170000
-SUMMARY:Lenape vs TBD (Unified Coed Basketball)
-DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:105899570@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270208T150000
 DTEND;TZID=America/New_York:20270208T170000
 SUMMARY:Cherokee at Lenape (Unified Coed Basketball - Adapted)
 DESCRIPTION:Unified Coed Basketball - Adapted - Away - 3:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:104774188@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270208T150000
+DTEND;TZID=America/New_York:20270208T170000
+SUMMARY:Lenape vs Cherokee (Unified Coed Basketball)
+DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101819049@conference
@@ -4746,7 +4754,7 @@ UID:arb:104774195@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270219T150000
 DTEND;TZID=America/New_York:20270219T170000
-SUMMARY:Lenape vs TBD (Unified Coed Basketball)
+SUMMARY:Lenape vs Moorestown (Unified Coed Basketball)
 DESCRIPTION:Unified Coed Basketball - Home - 3:00 PM
 END:VEVENT
 BEGIN:VEVENT

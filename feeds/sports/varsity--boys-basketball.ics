@@ -904,7 +904,7 @@ SUMMARY:Cherokee vs Wildwood Catholic Academy (Varsity Boys Boys Basketba
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:106208824@conference
+UID:arb:106300919@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270102T113000
 DTEND;TZID=America/New_York:20270102T133000
@@ -1354,6 +1354,14 @@ SUMMARY:Camden vs Universal Audenried Charter High School (Varsity Boys B
 DESCRIPTION:Varsity Boys Boys Basketball - Home - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106247969@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270115T180000
+DTEND;TZID=America/New_York:20270115T200000
+SUMMARY:Seneca vs Hightstown High School (Varsity Boys Boys Basketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Home - 6:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:101014253@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270116T100000
@@ -1517,7 +1525,7 @@ SUMMARY:Camden vs TBD (Varsity Boys Boys Basketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Home
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:102807746@conference
+UID:arb:106303569@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270120T171500
 DTEND;TZID=America/New_York:20270120T191500
@@ -1533,6 +1541,15 @@ DTEND;TZID=America/New_York:20270120T191500
 SUMMARY:Pennsauken Tech at Moorestown Friends School (Varsity Boys Boys B
  asketball)
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 5:15 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106300912@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270121T113000
+DTEND;TZID=America/New_York:20270121T133000
+SUMMARY:Gloucester Twp. Tech at Saint Joseph Academy (Varsity Boys Boys B
+ asketball)
+DESCRIPTION:Varsity Boys Boys Basketball - Away - 11:30 AM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:101460443@conference
