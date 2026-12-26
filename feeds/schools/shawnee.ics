@@ -4043,6 +4043,15 @@ SUMMARY:Shawnee vs Egg Harbor Township High School (Junior Varsity Girls
 DESCRIPTION:Junior Varsity Girls Girls Basketball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106329237@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T170000
+DTEND;TZID=America/New_York:20270111T190000
+SUMMARY:Shawnee at Highland Regional High School (Junior Varsity Boys Boy
+ s Wrestling)
+DESCRIPTION:Junior Varsity Boys Boys Wrestling - Away - 5:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105175390@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270111T171500
@@ -4059,6 +4068,15 @@ DTEND;TZID=America/New_York:20270111T193000
 SUMMARY:Shawnee vs Egg Harbor Township High School (Varsity Girls Girls B
  asketball)
 DESCRIPTION:Varsity Girls Girls Basketball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106329250@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270111T180000
+DTEND;TZID=America/New_York:20270111T200000
+SUMMARY:Shawnee at Highland Regional High School (Varsity Boys Boys Wrest
+ ling)
+DESCRIPTION:Varsity Boys Boys Wrestling - Away - 6:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:102634467@conference
