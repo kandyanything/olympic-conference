@@ -31786,15 +31786,6 @@ SUMMARY:Cherry Hill West at KIPP Cooper Norcross Academy (Varsity Boys Bo
 DESCRIPTION:Varsity Boys Boys Basketball - Away - 10:30 AM
 END:VEVENT
 BEGIN:VEVENT
-UID:arb:103659985@conference
-DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261228T103000
-DTEND;TZID=America/New_York:20261228T123000
-SUMMARY:Lenape at Mainland Regional High School (Junior Varsity Girls Gir
- ls Basketball)
-DESCRIPTION:Junior Varsity Girls Girls Basketball - Away - 10:30 AM
-END:VEVENT
-BEGIN:VEVENT
 UID:arb:102640845@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20261228T103000
@@ -31876,11 +31867,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:arb:103659981@conference
 DTSTAMP:20250801T000000Z
-DTSTART;TZID=America/New_York:20261228T120000
-DTEND;TZID=America/New_York:20261228T140000
+DTSTART;TZID=America/New_York:20261228T130000
+DTEND;TZID=America/New_York:20261228T150000
 SUMMARY:Lenape at Mainland Regional High School (Varsity Girls Girls Bask
  etball)
-DESCRIPTION:Varsity Girls Girls Basketball - Away - 12:00 PM
+DESCRIPTION:Varsity Girls Girls Basketball - Away - 1:00 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104270124@conference
@@ -50082,6 +50073,15 @@ SUMMARY:Eastern Regional vs Cumberland Regional High School (Varsity Girl
 DESCRIPTION:Varsity Girls Softball - Home - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
+UID:arb:106354228@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270511T160000
+DTEND;TZID=America/New_York:20270511T180000
+SUMMARY:Lenape at Kingsway Regional High School (Varsity Girls Girls Lacr
+ osse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
 UID:arb:105365598@conference
 DTSTAMP:20250801T000000Z
 DTSTART;TZID=America/New_York:20270511T160000
@@ -50122,6 +50122,15 @@ DTEND;TZID=America/New_York:20270511T193000
 SUMMARY:Eastern Regional vs Cherry Hill West (Junior Varsity Boys Boys La
  crosse)
 DESCRIPTION:Junior Varsity Boys Boys Lacrosse - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106354229@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270511T173000
+DTEND;TZID=America/New_York:20270511T193000
+SUMMARY:Lenape at Kingsway Regional High School (Junior Varsity Girls Gir
+ ls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104071608@conference
@@ -50424,6 +50433,15 @@ DTSTART;TZID=America/New_York:20270514T160000
 DTEND;TZID=America/New_York:20270514T180000
 SUMMARY:Bishop Eustace Prep at Woodstown High School (Varsity Girls Girls
   Lacrosse)
+DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106354230@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270514T160000
+DTEND;TZID=America/New_York:20270514T180000
+SUMMARY:Cherry Hill West at Kingsway Regional High School (Varsity Girls 
+ Girls Lacrosse)
 DESCRIPTION:Varsity Girls Girls Lacrosse - Away - 4:00 PM
 END:VEVENT
 BEGIN:VEVENT
@@ -50871,6 +50889,15 @@ DTEND;TZID=America/New_York:20270524T193000
 SUMMARY:Moorestown vs Washington Township High School (Varsity Boys Boys 
  Volleyball)
 DESCRIPTION:Varsity Boys Boys Volleyball - Home - 5:30 PM
+END:VEVENT
+BEGIN:VEVENT
+UID:arb:106354231@conference
+DTSTAMP:20250801T000000Z
+DTSTART;TZID=America/New_York:20270527T173000
+DTEND;TZID=America/New_York:20270527T193000
+SUMMARY:Cherry Hill West at Kingsway Regional High School (Junior Varsity
+  Girls Girls Lacrosse)
+DESCRIPTION:Junior Varsity Girls Girls Lacrosse - Away - 5:30 PM
 END:VEVENT
 BEGIN:VEVENT
 UID:arb:104829425@conference
